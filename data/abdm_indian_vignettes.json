@@ -1,0 +1,130 @@
+[
+  {
+    "vignette_id": "IN_NCG_01",
+    "title": "Stage IIIB Never-Smoker Female \u2014 Uncommon EGFR G719S & Low B2M",
+    "clinical_note": "58-year-old female from Pune, Maharashtra, never-smoker (0 pack-years), ECOG PS 1. CT thorax shows 4.8 cm right upper lobe spiculated mass with ipsilateral mediastinal (4R) and subcarinal (7) nodes (cT2bN2M0, AJCC Stage IIIB). Bronchoscopic biopsy: invasive lung adenocarcinoma (TTF-1+, Napsin A+). NGS panel: EGFR exon 18 p.G719S mutation detected; ALK/ROS1 negative; PD-L1 TPS 5%. Translational IHC shows markedly reduced tumor B2M expression. Creatinine 0.8 mg/dL, Hb 12.1 g/dL. Refers to NCG India NSCLC guidelines for systemic TKI selection and ABDM discharge structuring.",
+    "expected_fields": {
+      "age": 58,
+      "gender": "female",
+      "smoking_status": "never-smoker",
+      "icd10": "C34",
+      "histology": "lung adenocarcinoma",
+      "stage": "IIIB",
+      "driver_mutation": "EGFR G719S",
+      "pdl1_tps": "5%",
+      "recommended_guideline_class": "Afatinib (2nd-gen covalent EGFR TKI preferred for uncommon exon 18 G719X per NCG/NCCN)"
+    }
+  },
+  {
+    "vignette_id": "IN_NCG_02",
+    "title": "Stage IV Metastatic Male Smoker \u2014 KRAS G12C + STK11 Co-Mutation",
+    "clinical_note": "64-year-old male from Nagpur, former bidi/cigarette smoker (35 pack-years), ECOG PS 1. PET-CT demonstrates left lower lobe primary (5.2 cm) with bilateral adrenal metastases (cT3N2M1c, Stage IVB). Core biopsy: poorly differentiated LUAD. Molecular panel: EGFR/ALK/ROS1 wild-type, KRAS p.G12C positive, STK11 loss-of-function mutation, PD-L1 TPS 0%. Prior carboplatin-pemetrexed + pembrolizumab progressed at 10 weeks. Tumor board reviewing preclinical immuno-sensitization options and risk of PAI-1/SERPINE1 fibrotic escape in STK11-mutant disease.",
+    "expected_fields": {
+      "age": 64,
+      "gender": "male",
+      "smoking_status": "former",
+      "icd10": "C34",
+      "histology": "lung adenocarcinoma",
+      "stage": "IVB",
+      "driver_mutation": "KRAS G12C + STK11",
+      "pdl1_tps": "0%",
+      "recommended_guideline_class": "KRAS G12C inhibitor (Sotorasib/Adagrasib) or clinical trial; avoid unstratified statin/anesthetic repurposing given STK11-low SERPINE1 escape risk"
+    }
+  },
+  {
+    "vignette_id": "IN_NCG_03",
+    "title": "Stage IV Never-Smoker Male \u2014 BRAF V600E Metastatic LUAD",
+    "clinical_note": "52-year-old male from Mumbai, never-smoker, ECOG PS 0, presenting with persistent cough and right pleural effusion (cytology positive for adenocarcinoma, Stage IVA). NGS confirms BRAF p.V600E mutation; EGFR, ALK, ROS1, RET, MET wild-type; PD-L1 TPS 20%. LVEF 62% on 2D Echo, normal baseline LFTs and ophthalmologic exam. Prepare ABDM FHIR summary and cite NCG/NCCN targeted BRAF+MEK therapy options.",
+    "expected_fields": {
+      "age": 52,
+      "gender": "male",
+      "smoking_status": "never-smoker",
+      "icd10": "C34",
+      "histology": "lung adenocarcinoma",
+      "stage": "IVA",
+      "driver_mutation": "BRAF V600E",
+      "pdl1_tps": "20%",
+      "recommended_guideline_class": "Dabrafenib + Trametinib or Encorafenib + Binimetinib (Category 1 per NCCN/NCG)"
+    }
+  },
+  {
+    "vignette_id": "IN_NCG_04",
+    "title": "Stage IIIA Resectable LUAD \u2014 Perioperative Analgesia & Neoadjuvant Chemo-IO",
+    "clinical_note": "61-year-old female from Nashik, former smoker (12 pack-years), ECOG PS 1. Staging PET-CT and EBUS confirm right middle lobe LUAD (3.8 cm) with single-station N2 nodal involvement (cT2aN2M0, Stage IIIA), resectable on multidisciplinary thoracic assessment. EGFR and ALK wild-type; PD-L1 TPS 45%. Planned for neoadjuvant platinum doublet + nivolumab followed by VATS lobectomy. Anesthesiology asks whether perioperative ropivacaine has proven anti-tumor MHC-I benefits or potential PD-L1 induction caveats.",
+    "expected_fields": {
+      "age": 61,
+      "gender": "female",
+      "smoking_status": "former",
+      "icd10": "C34",
+      "histology": "lung adenocarcinoma",
+      "stage": "IIIA",
+      "driver_mutation": "EGFR/ALK wild-type",
+      "pdl1_tps": "45%",
+      "recommended_guideline_class": "Neoadjuvant chemo-immunotherapy (CheckMate-816); use ropivacaine strictly for analgesia, not as anti-tumor immuno-sensitizer"
+    }
+  },
+  {
+    "vignette_id": "IN_NCG_05",
+    "title": "Stage IV Never-Smoker Female \u2014 EML4-ALK Rearrangement with Brain Oligometastasis",
+    "clinical_note": "44-year-old female from Aurangabad, never-smoker, ECOG PS 1. MRI brain shows two asymptomatic 6 mm frontal metastases; CT chest shows 3.5 cm left upper lobe primary (Stage IVB). IHC D5F3 strongly positive for ALK rearrangement, confirmed by FISH. EGFR wild-type; PD-L1 TPS 15%. Normal CBC, bilirubin 0.6 mg/dL, ALT 24 U/L. Generate ABDM FHIR record and first-line CNS-penetrant NCG/NCCN TKI recommendation.",
+    "expected_fields": {
+      "age": 44,
+      "gender": "female",
+      "smoking_status": "never-smoker",
+      "icd10": "C34",
+      "histology": "lung adenocarcinoma",
+      "stage": "IVB",
+      "driver_mutation": "ALK rearrangement",
+      "pdl1_tps": "15%",
+      "recommended_guideline_class": "Alectinib, Brigatinib, or Lorlatinib (CNS-penetrant next-gen ALK TKI; avoid frontline ICI)"
+    }
+  },
+  {
+    "vignette_id": "IN_NCG_06",
+    "title": "Stage IV Post-Osimertinib Progression \u2014 Acquired MET Amplification & Macrophage-Rich TME",
+    "clinical_note": "56-year-old male from Thane, never-smoker, ECOG PS 1, originally diagnosed with Stage IV EGFR exon 19 deletion LUAD. Progressed after 18 months on osimertinib with enlarging liver lesions. Repeat biopsy confirms adenocarcinoma without small-cell transformation; NGS detects acquired MET amplification (GCN 8) with retained EGFR ex19del. Translational multiplex IHC notes dense CD68+/SPP1+ macrophage infiltrate. Generate ABDM summary and evidence-based next-line options.",
+    "expected_fields": {
+      "age": 56,
+      "gender": "male",
+      "smoking_status": "never-smoker",
+      "icd10": "C34",
+      "histology": "lung adenocarcinoma",
+      "stage": "IV",
+      "driver_mutation": "EGFR exon 19 del + MET amplification",
+      "pdl1_tps": "Not reported",
+      "recommended_guideline_class": "Osimertinib + MET TKI (savolitinib/tepotinib/capmatinib) or amivantamab + chemotherapy (MARIPOSA-2)"
+    }
+  },
+  {
+    "vignette_id": "IN_NCG_07",
+    "title": "Stage IIB Resected LUAD \u2014 ERBB2 (HER2) Exon 20 Insertion",
+    "clinical_note": "67-year-old female from Solapur, never-smoker, ECOG PS 1, status post left upper lobectomy for pT2bN1M0 (Stage IIB) invasive mucinous-predominant LUAD, R0 resection. Molecular testing reveals ERBB2 (HER2) exon 20 insertion (p.Y772_A775dup); EGFR/ALK negative; PD-L1 TPS 1%. Medical oncology reviewing adjuvant platinum chemotherapy per NCG guidelines and documenting ERBB2 biomarker for future relapse (trastuzumab deruxtecan vs TKI).",
+    "expected_fields": {
+      "age": 67,
+      "gender": "female",
+      "smoking_status": "never-smoker",
+      "icd10": "C34",
+      "histology": "lung adenocarcinoma",
+      "stage": "IIB",
+      "driver_mutation": "ERBB2 exon 20 insertion",
+      "pdl1_tps": "1%",
+      "recommended_guideline_class": "Adjuvant cisplatin-pemetrexed (Stage IIB R0); T-DXd reserved for metastatic recurrence"
+    }
+  },
+  {
+    "vignette_id": "IN_NCG_08",
+    "title": "Stage IV Heavy Smoker Male \u2014 High PD-L1 (TPS 80%), Driver-Negative, Renal Impairment",
+    "clinical_note": "70-year-old male from Dhule, Maharashtra, current smoker (45 pack-years), ECOG PS 1, weight 62 kg. CT chest/abdomen: 6.1 cm right lower lobe mass with multiple bone metastases (Stage IVB). Biopsy: LUAD, EGFR/ALK/ROS1/BRAF/KRAS negative on NGS, PD-L1 TPS 80% (22C3). Serum creatinine 1.9 mg/dL (eGFR ~37 mL/min/1.73m2), avoiding cisplatin. Generate ABDM FHIR R4 summary, check renal dosing constraints, and cite NCG/NCCN first-line immunotherapy standard.",
+    "expected_fields": {
+      "age": 70,
+      "gender": "male",
+      "smoking_status": "current",
+      "icd10": "C34",
+      "histology": "lung adenocarcinoma",
+      "stage": "IVB",
+      "driver_mutation": "Driver-negative",
+      "pdl1_tps": "80%",
+      "recommended_guideline_class": "Single-agent Pembrolizumab (PD-L1 >=50%, driver-negative; avoids cisplatin nephrotoxicity)"
+    }
+  }
+]

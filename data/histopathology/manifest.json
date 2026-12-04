@@ -1,0 +1,151 @@
+{
+  "dataset": "NCI GDC TCGA-LUAD Open-Access Diagnostic & Normal Lung H&E Histopathology Tiles",
+  "n_tumor": 4,
+  "n_normal": 4,
+  "records": [
+    {
+      "image_id": "luad_tumor_01",
+      "file": "luad_tumor_01.png",
+      "ground_truth_label": "LUAD_Primary_Tumor",
+      "sample_type": "Primary Tumor",
+      "tcga_case_id": "TCGA-38-4631",
+      "ajcc_stage": "Stage IB",
+      "gdc_file_id": "f28b9a47-68b8-4549-abfd-06e3038dad7b",
+      "gdc_slide_name": "TCGA-38-4631-01Z-00-DX1.5e0c873a-9c4c-4e0b-bf2e-e3cd8b760761.svs",
+      "tile_level": 13,
+      "tile_xy": [
+        2,
+        2
+      ],
+      "he_tissue_fraction": 0.7427,
+      "source_url": "https://api.gdc.cancer.gov/tile/f28b9a47-68b8-4549-abfd-06e3038dad7b?level=13&x=2&y=2",
+      "license": "NCI GDC / TCGA Open-Access Public Data"
+    },
+    {
+      "image_id": "luad_tumor_02",
+      "file": "luad_tumor_02.png",
+      "ground_truth_label": "LUAD_Primary_Tumor",
+      "sample_type": "Primary Tumor",
+      "tcga_case_id": "TCGA-49-6742",
+      "ajcc_stage": "Stage IIA",
+      "gdc_file_id": "284ce9f3-c904-498e-8b33-778505364e5a",
+      "gdc_slide_name": "TCGA-49-6742-01Z-00-DX4.a11201e1-9eeb-40ea-9c88-28de847ef7d8.svs",
+      "tile_level": 13,
+      "tile_xy": [
+        2,
+        2
+      ],
+      "he_tissue_fraction": 0.9193,
+      "source_url": "https://api.gdc.cancer.gov/tile/284ce9f3-c904-498e-8b33-778505364e5a?level=13&x=2&y=2",
+      "license": "NCI GDC / TCGA Open-Access Public Data"
+    },
+    {
+      "image_id": "luad_tumor_03",
+      "file": "luad_tumor_03.png",
+      "ground_truth_label": "LUAD_Primary_Tumor",
+      "sample_type": "Primary Tumor",
+      "tcga_case_id": "TCGA-95-7948",
+      "ajcc_stage": "Stage I",
+      "gdc_file_id": "442f22c3-2eb6-4f62-9ef1-21115f907c6a",
+      "gdc_slide_name": "TCGA-95-7948-01Z-00-DX1.FF1AEF38-19E5-4475-87C8-B318204FEF1D.svs",
+      "tile_level": 13,
+      "tile_xy": [
+        2,
+        2
+      ],
+      "he_tissue_fraction": 0.8514,
+      "source_url": "https://api.gdc.cancer.gov/tile/442f22c3-2eb6-4f62-9ef1-21115f907c6a?level=13&x=2&y=2",
+      "license": "NCI GDC / TCGA Open-Access Public Data"
+    },
+    {
+      "image_id": "luad_tumor_04",
+      "file": "luad_tumor_04.png",
+      "ground_truth_label": "LUAD_Primary_Tumor",
+      "sample_type": "Primary Tumor",
+      "tcga_case_id": "TCGA-73-4676",
+      "ajcc_stage": "Stage IIA",
+      "gdc_file_id": "13039d38-d25f-4bd3-b4c8-0efcc4aa606a",
+      "gdc_slide_name": "TCGA-73-4676-01Z-00-DX1.4d781bbc-a45e-4f9d-b6b6-2265282dff99.svs",
+      "tile_level": 13,
+      "tile_xy": [
+        2,
+        2
+      ],
+      "he_tissue_fraction": 0.9476,
+      "source_url": "https://api.gdc.cancer.gov/tile/13039d38-d25f-4bd3-b4c8-0efcc4aa606a?level=13&x=2&y=2",
+      "license": "NCI GDC / TCGA Open-Access Public Data"
+    },
+    {
+      "image_id": "normal_lung_01",
+      "file": "normal_lung_01.png",
+      "ground_truth_label": "Normal_Lung_Parenchyma",
+      "sample_type": "Solid Tissue Normal",
+      "tcga_case_id": "TCGA-73-4670",
+      "ajcc_stage": "Stage IV",
+      "gdc_file_id": "635a3d68-bea1-4259-afb8-e2edb274aa8b",
+      "gdc_slide_name": "TCGA-73-4670-11A-01-TS1.0866a46d-4d80-4b4c-9d53-885fa73e13db.svs",
+      "tile_level": 13,
+      "tile_xy": [
+        4,
+        3
+      ],
+      "he_tissue_fraction": 0.5572,
+      "source_url": "https://api.gdc.cancer.gov/tile/635a3d68-bea1-4259-afb8-e2edb274aa8b?level=13&x=4&y=3",
+      "license": "NCI GDC / TCGA Open-Access Public Data"
+    },
+    {
+      "image_id": "normal_lung_02",
+      "file": "normal_lung_02.png",
+      "ground_truth_label": "Normal_Lung_Parenchyma",
+      "sample_type": "Solid Tissue Normal",
+      "tcga_case_id": "TCGA-73-4677",
+      "ajcc_stage": "Unknown",
+      "gdc_file_id": "dff91919-efe7-4886-b777-777f1d0c23a1",
+      "gdc_slide_name": "TCGA-73-4677-11A-01-BS1.4e3902aa-fbb2-426c-8124-7f826b36d869.svs",
+      "tile_level": 13,
+      "tile_xy": [
+        3,
+        3
+      ],
+      "he_tissue_fraction": 0.8041,
+      "source_url": "https://api.gdc.cancer.gov/tile/dff91919-efe7-4886-b777-777f1d0c23a1?level=13&x=3&y=3",
+      "license": "NCI GDC / TCGA Open-Access Public Data"
+    },
+    {
+      "image_id": "normal_lung_03",
+      "file": "normal_lung_03.png",
+      "ground_truth_label": "Normal_Lung_Parenchyma",
+      "sample_type": "Solid Tissue Normal",
+      "tcga_case_id": "TCGA-44-6776",
+      "ajcc_stage": "Stage IA",
+      "gdc_file_id": "f25f059b-43de-4f45-8cde-935f3fddfcd8",
+      "gdc_slide_name": "TCGA-44-6776-11A-01-TS1.699a84f4-0579-43e3-b3cd-434e6fd27071.svs",
+      "tile_level": 13,
+      "tile_xy": [
+        2,
+        2
+      ],
+      "he_tissue_fraction": 0.4411,
+      "source_url": "https://api.gdc.cancer.gov/tile/f25f059b-43de-4f45-8cde-935f3fddfcd8?level=13&x=2&y=2",
+      "license": "NCI GDC / TCGA Open-Access Public Data"
+    },
+    {
+      "image_id": "normal_lung_04",
+      "file": "normal_lung_04.png",
+      "ground_truth_label": "Normal_Lung_Parenchyma",
+      "sample_type": "Solid Tissue Normal",
+      "tcga_case_id": "TCGA-44-7670",
+      "ajcc_stage": "Stage IIA",
+      "gdc_file_id": "c172a90e-c3e9-47ef-ad92-6bd59b0e3bf1",
+      "gdc_slide_name": "TCGA-44-7670-11A-01-TS1.08182a0f-aecf-4805-aef2-0912747c7061.svs",
+      "tile_level": 13,
+      "tile_xy": [
+        3,
+        4
+      ],
+      "he_tissue_fraction": 0.6045,
+      "source_url": "https://api.gdc.cancer.gov/tile/c172a90e-c3e9-47ef-ad92-6bd59b0e3bf1?level=13&x=3&y=4",
+      "license": "NCI GDC / TCGA Open-Access Public Data"
+    }
+  ]
+}

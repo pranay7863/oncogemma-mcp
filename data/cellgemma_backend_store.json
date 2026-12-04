@@ -1,0 +1,8003 @@
+{
+  "metadata": {
+    "source_paper": "DOI: 10.5281/zenodo.24782920 (bioRxiv MS BIORXIV/2026/771068)",
+    "cohort": "Memorial Sloan Kettering HTAN Human LUAD (Nature Immunology 2023, 82,991 cells, n=8 curated patients)",
+    "simulation_engine": "google/cellgemma-e4b (192 verified NVIDIA L4 runs: 40 Stage-0 gate + 128 malignant + 24 TME cytokine)",
+    "caveat": "All perturbation scores are preclinical in silico single-cell predictions requiring wet-lab validation and oncologist oversight."
+  },
+  "patients": {
+    "HTA8_1029": {
+      "donor_id": "HTA8_1029",
+      "sample": "Ru1426B_T_1",
+      "stage": "IIIB",
+      "tissue_type": "Primary",
+      "treatment": "Naive",
+      "smoking": "Never",
+      "pack_years": "0.0",
+      "sex": "male",
+      "n_total": "12405",
+      "n_mal_epi": "6503",
+      "n_caf": "24",
+      "n_tam_spp1": "8",
+      "n_tam_cxcl9": "6",
+      "n_cd8": "709",
+      "n_treg": "122",
+      "cd8_to_epi": "0.109",
+      "epi_B2M": "0.801",
+      "epi_HLAA": "1.075",
+      "epi_CALR": "1.091",
+      "epi_SMAD3": "0.05",
+      "epi_SERPINE1": "0.0",
+      "epi_STK11": "0.028",
+      "epi_CD274": "0.002",
+      "caf_COL1A1": "2.201",
+      "caf_SERPINE1": "0.233",
+      "tam_SPP1": "0.0",
+      "cd8_GZMB": "0.054",
+      "donor": "HTA8_1029",
+      "is_metastasis": "0",
+      "is_treated": "0",
+      "baseline_B2M": "0.728",
+      "baseline_STK11": "0.025",
+      "baseline_SMAD3": "0.051",
+      "baseline_SERPINE1": "0.0",
+      "n_B2M_up": "11",
+      "n_HLA_up": "8",
+      "n_TGFB1_dn": "2",
+      "n_SMAD3_dn": "0",
+      "n_SERPINE1_up": "4",
+      "n_CD274_up": "2"
+    },
+    "HTA8_1031": {
+      "donor_id": "HTA8_1031",
+      "sample": "Ru222b_T_1",
+      "stage": "IIIA",
+      "tissue_type": "Metastasis",
+      "treatment": "Treated",
+      "smoking": "Former",
+      "pack_years": "5.0",
+      "sex": "female",
+      "n_total": "7865",
+      "n_mal_epi": "5735",
+      "n_caf": "14",
+      "n_tam_spp1": "20",
+      "n_tam_cxcl9": "0",
+      "n_cd8": "516",
+      "n_treg": "82",
+      "cd8_to_epi": "0.09",
+      "epi_B2M": "1.316",
+      "epi_HLAA": "1.161",
+      "epi_CALR": "1.031",
+      "epi_SMAD3": "0.166",
+      "epi_SERPINE1": "0.128",
+      "epi_STK11": "0.152",
+      "epi_CD274": "0.034",
+      "caf_COL1A1": "3.07",
+      "caf_SERPINE1": "0.263",
+      "tam_SPP1": "1.348",
+      "cd8_GZMB": "1.478",
+      "donor": "HTA8_1031",
+      "is_metastasis": "1",
+      "is_treated": "1",
+      "baseline_B2M": "1.281",
+      "baseline_STK11": "0.153",
+      "baseline_SMAD3": "0.171",
+      "baseline_SERPINE1": "0.134",
+      "n_B2M_up": "7",
+      "n_HLA_up": "5",
+      "n_TGFB1_dn": "1",
+      "n_SMAD3_dn": "0",
+      "n_SERPINE1_up": "1",
+      "n_CD274_up": "2"
+    },
+    "HTA8_1028": {
+      "donor_id": "HTA8_1028",
+      "sample": "Ru1419b_T_2",
+      "stage": "IV",
+      "tissue_type": "Metastasis",
+      "treatment": "Treated",
+      "smoking": "Former",
+      "pack_years": "10.0",
+      "sex": "female",
+      "n_total": "3759",
+      "n_mal_epi": "473",
+      "n_caf": "81",
+      "n_tam_spp1": "1592",
+      "n_tam_cxcl9": "6",
+      "n_cd8": "97",
+      "n_treg": "0",
+      "cd8_to_epi": "0.205",
+      "epi_B2M": "1.516",
+      "epi_HLAA": "1.017",
+      "epi_CALR": "1.027",
+      "epi_SMAD3": "0.071",
+      "epi_SERPINE1": "0.082",
+      "epi_STK11": "0.111",
+      "epi_CD274": "0.033",
+      "caf_COL1A1": "1.665",
+      "caf_SERPINE1": "0.135",
+      "tam_SPP1": "0.039",
+      "cd8_GZMB": "1.749",
+      "donor": "HTA8_1028",
+      "is_metastasis": "1",
+      "is_treated": "1",
+      "baseline_B2M": "1.035",
+      "baseline_STK11": "0.114",
+      "baseline_SMAD3": "0.078",
+      "baseline_SERPINE1": "0.108",
+      "n_B2M_up": "6",
+      "n_HLA_up": "5",
+      "n_TGFB1_dn": "1",
+      "n_SMAD3_dn": "1",
+      "n_SERPINE1_up": "2",
+      "n_CD274_up": "2"
+    },
+    "HTA8_1030": {
+      "donor_id": "HTA8_1030",
+      "sample": "Ru1477a_T_1",
+      "stage": "IV",
+      "tissue_type": "Metastasis",
+      "treatment": "Treated",
+      "smoking": "Never",
+      "pack_years": "0.0",
+      "sex": "male",
+      "n_total": "4423",
+      "n_mal_epi": "2915",
+      "n_caf": "33",
+      "n_tam_spp1": "162",
+      "n_tam_cxcl9": "1",
+      "n_cd8": "207",
+      "n_treg": "94",
+      "cd8_to_epi": "0.071",
+      "epi_B2M": "1.965",
+      "epi_HLAA": "1.743",
+      "epi_CALR": "1.581",
+      "epi_SMAD3": "0.266",
+      "epi_SERPINE1": "0.176",
+      "epi_STK11": "0.239",
+      "epi_CD274": "0.07",
+      "caf_COL1A1": "2.619",
+      "caf_SERPINE1": "0.046",
+      "tam_SPP1": "1.663",
+      "cd8_GZMB": "1.231",
+      "donor": "HTA8_1030",
+      "is_metastasis": "1",
+      "is_treated": "1",
+      "baseline_B2M": "1.979",
+      "baseline_STK11": "0.245",
+      "baseline_SMAD3": "0.268",
+      "baseline_SERPINE1": "0.174",
+      "n_B2M_up": "2",
+      "n_HLA_up": "2",
+      "n_TGFB1_dn": "1",
+      "n_SMAD3_dn": "1",
+      "n_SERPINE1_up": "1",
+      "n_CD274_up": "2"
+    },
+    "HTA8_1023": {
+      "donor_id": "HTA8_1023",
+      "sample": "1262C",
+      "stage": "IIB",
+      "tissue_type": "Primary",
+      "treatment": "Treated",
+      "smoking": "Former",
+      "pack_years": "7.5",
+      "sex": "female",
+      "n_total": "3795",
+      "n_mal_epi": "1355",
+      "n_caf": "312",
+      "n_tam_spp1": "44",
+      "n_tam_cxcl9": "8",
+      "n_cd8": "227",
+      "n_treg": "49",
+      "cd8_to_epi": "0.168",
+      "epi_B2M": "3.173",
+      "epi_HLAA": "1.958",
+      "epi_CALR": "1.219",
+      "epi_SMAD3": "0.353",
+      "epi_SERPINE1": "0.008",
+      "epi_STK11": "0.226",
+      "epi_CD274": "0.023",
+      "caf_COL1A1": "3.928",
+      "caf_SERPINE1": "0.709",
+      "tam_SPP1": "0.409",
+      "cd8_GZMB": "1.565",
+      "donor": "HTA8_1023",
+      "is_metastasis": "0",
+      "is_treated": "1",
+      "baseline_B2M": "2.97",
+      "baseline_STK11": "0.264",
+      "baseline_SMAD3": "0.474",
+      "baseline_SERPINE1": "0.01",
+      "n_B2M_up": "5",
+      "n_HLA_up": "6",
+      "n_TGFB1_dn": "1",
+      "n_SMAD3_dn": "1",
+      "n_SERPINE1_up": "1",
+      "n_CD274_up": "2"
+    },
+    "HTA8_1016": {
+      "donor_id": "HTA8_1016",
+      "sample": "RU675_TUMOR",
+      "stage": "IV",
+      "tissue_type": "Primary",
+      "treatment": "Naive",
+      "smoking": "Never",
+      "pack_years": "0.0",
+      "sex": "female",
+      "n_total": "3000",
+      "n_mal_epi": "238",
+      "n_caf": "294",
+      "n_tam_spp1": "860",
+      "n_tam_cxcl9": "7",
+      "n_cd8": "269",
+      "n_treg": "68",
+      "cd8_to_epi": "1.13",
+      "epi_B2M": "3.521",
+      "epi_HLAA": "2.831",
+      "epi_CALR": "1.534",
+      "epi_SMAD3": "0.136",
+      "epi_SERPINE1": "0.019",
+      "epi_STK11": "0.118",
+      "epi_CD274": "0.007",
+      "caf_COL1A1": "4.101",
+      "caf_SERPINE1": "0.142",
+      "tam_SPP1": "2.229",
+      "cd8_GZMB": "1.321",
+      "donor": "HTA8_1016",
+      "is_metastasis": "0",
+      "is_treated": "0",
+      "baseline_B2M": "3.512",
+      "baseline_STK11": "0.118",
+      "baseline_SMAD3": "0.132",
+      "baseline_SERPINE1": "0.019",
+      "n_B2M_up": "2",
+      "n_HLA_up": "2",
+      "n_TGFB1_dn": "1",
+      "n_SMAD3_dn": "1",
+      "n_SERPINE1_up": "1",
+      "n_CD274_up": "2"
+    },
+    "HTA8_1005": {
+      "donor_id": "HTA8_1005",
+      "sample": "Ru1134_Freeze_thaw",
+      "stage": "IIB",
+      "tissue_type": "Primary",
+      "treatment": "Treated",
+      "smoking": "Former",
+      "pack_years": "25.5",
+      "sex": "male",
+      "n_total": "6651",
+      "n_mal_epi": "652",
+      "n_caf": "536",
+      "n_tam_spp1": "130",
+      "n_tam_cxcl9": "19",
+      "n_cd8": "686",
+      "n_treg": "142",
+      "cd8_to_epi": "1.052",
+      "epi_B2M": "3.088",
+      "epi_HLAA": "1.942",
+      "epi_CALR": "1.173",
+      "epi_SMAD3": "0.096",
+      "epi_SERPINE1": "0.008",
+      "epi_STK11": "0.101",
+      "epi_CD274": "0.008",
+      "caf_COL1A1": "3.179",
+      "caf_SERPINE1": "0.8",
+      "tam_SPP1": "0.508",
+      "cd8_GZMB": "0.785",
+      "donor": "HTA8_1005",
+      "is_metastasis": "0",
+      "is_treated": "1",
+      "baseline_B2M": "3.179",
+      "baseline_STK11": "0.099",
+      "baseline_SMAD3": "0.089",
+      "baseline_SERPINE1": "0.007",
+      "n_B2M_up": "4",
+      "n_HLA_up": "1",
+      "n_TGFB1_dn": "1",
+      "n_SMAD3_dn": "0",
+      "n_SERPINE1_up": "1",
+      "n_CD274_up": "2"
+    },
+    "HTA8_1027": {
+      "donor_id": "HTA8_1027",
+      "sample": "Ru1378",
+      "stage": "IIIA",
+      "tissue_type": "Primary",
+      "treatment": "Treated",
+      "smoking": "Former",
+      "pack_years": "20.0",
+      "sex": "male",
+      "n_total": "1907",
+      "n_mal_epi": "399",
+      "n_caf": "99",
+      "n_tam_spp1": "135",
+      "n_tam_cxcl9": "23",
+      "n_cd8": "346",
+      "n_treg": "13",
+      "cd8_to_epi": "0.867",
+      "epi_B2M": "4.177",
+      "epi_HLAA": "2.851",
+      "epi_CALR": "1.492",
+      "epi_SMAD3": "0.151",
+      "epi_SERPINE1": "0.011",
+      "epi_STK11": "0.117",
+      "epi_CD274": "0.011",
+      "caf_COL1A1": "2.26",
+      "caf_SERPINE1": "0.557",
+      "tam_SPP1": "0.811",
+      "cd8_GZMB": "1.365",
+      "donor": "HTA8_1027",
+      "is_metastasis": "0",
+      "is_treated": "1",
+      "baseline_B2M": "4.323",
+      "baseline_STK11": "0.019",
+      "baseline_SMAD3": "0.102",
+      "baseline_SERPINE1": "0.01",
+      "n_B2M_up": "3",
+      "n_HLA_up": "4",
+      "n_TGFB1_dn": "0",
+      "n_SMAD3_dn": "0",
+      "n_SERPINE1_up": "2",
+      "n_CD274_up": "0"
+    }
+  },
+  "cohort_drug_leaderboard": {
+    "Trametinib": {
+      "drug": "Trametinib",
+      "class": "MEK1/2",
+      "B2M_up": 1,
+      "HLA_up": 1,
+      "TGFB1_dn": 6,
+      "SMAD3_dn": 0,
+      "SERPINE1_up": 0,
+      "CD274_up": 0,
+      "j_vs_aspirin": 0.015,
+      "mean_up_down_ratio": 1.04
+    },
+    "Binimetinib": {
+      "drug": "Binimetinib",
+      "class": "MEK1/2",
+      "B2M_up": 5,
+      "HLA_up": 5,
+      "TGFB1_dn": 0,
+      "SMAD3_dn": 4,
+      "SERPINE1_up": 1,
+      "CD274_up": 0,
+      "j_vs_aspirin": 0.027,
+      "mean_up_down_ratio": 1.05
+    },
+    "Dabrafenib": {
+      "drug": "Dabrafenib",
+      "class": "BRAF/RAF1",
+      "B2M_up": 4,
+      "HLA_up": 0,
+      "TGFB1_dn": 0,
+      "SMAD3_dn": 0,
+      "SERPINE1_up": 1,
+      "CD274_up": 0,
+      "j_vs_aspirin": 0.104,
+      "mean_up_down_ratio": 2.16
+    },
+    "Pitavastatin": {
+      "drug": "Pitavastatin",
+      "class": "HMGCR/NR4A2",
+      "B2M_up": 7,
+      "HLA_up": 0,
+      "TGFB1_dn": 0,
+      "SMAD3_dn": 0,
+      "SERPINE1_up": 7,
+      "CD274_up": 0,
+      "j_vs_aspirin": 0.066,
+      "mean_up_down_ratio": 3.29
+    },
+    "Pravastatin": {
+      "drug": "Pravastatin",
+      "class": "HMGCR",
+      "B2M_up": 1,
+      "HLA_up": 3,
+      "TGFB1_dn": 0,
+      "SMAD3_dn": 0,
+      "SERPINE1_up": 0,
+      "CD274_up": 0,
+      "j_vs_aspirin": 0.217,
+      "mean_up_down_ratio": 5.02
+    },
+    "Ropivacaine": {
+      "drug": "Ropivacaine",
+      "class": "SCN-Amide",
+      "B2M_up": 0,
+      "HLA_up": 0,
+      "TGFB1_dn": 0,
+      "SMAD3_dn": 0,
+      "SERPINE1_up": 1,
+      "CD274_up": 7,
+      "j_vs_aspirin": 0.039,
+      "mean_up_down_ratio": 1.38
+    },
+    "Levobupivacaine": {
+      "drug": "Levobupivacaine",
+      "class": "SCN-Amide",
+      "B2M_up": 0,
+      "HLA_up": 0,
+      "TGFB1_dn": 0,
+      "SMAD3_dn": 0,
+      "SERPINE1_up": 1,
+      "CD274_up": 7,
+      "j_vs_aspirin": 0.04,
+      "mean_up_down_ratio": 1.42
+    },
+    "Tucatinib": {
+      "drug": "Tucatinib",
+      "class": "ERBB2",
+      "B2M_up": 1,
+      "HLA_up": 0,
+      "TGFB1_dn": 0,
+      "SMAD3_dn": 0,
+      "SERPINE1_up": 1,
+      "CD274_up": 0,
+      "j_vs_aspirin": 0.082,
+      "mean_up_down_ratio": 1.58
+    },
+    "Afatinib": {
+      "drug": "Afatinib",
+      "class": "EGFR/ERBB2",
+      "B2M_up": 5,
+      "HLA_up": 5,
+      "TGFB1_dn": 1,
+      "SMAD3_dn": 0,
+      "SERPINE1_up": 0,
+      "CD274_up": 0,
+      "j_vs_aspirin": 0.059,
+      "mean_up_down_ratio": 0.99
+    },
+    "Abemaciclib": {
+      "drug": "Abemaciclib",
+      "class": "CDK4/6",
+      "B2M_up": 5,
+      "HLA_up": 1,
+      "TGFB1_dn": 1,
+      "SMAD3_dn": 0,
+      "SERPINE1_up": 0,
+      "CD274_up": 0,
+      "j_vs_aspirin": 0.077,
+      "mean_up_down_ratio": 1.08
+    },
+    "Decitabine": {
+      "drug": "Decitabine",
+      "class": "DNMT",
+      "B2M_up": 0,
+      "HLA_up": 5,
+      "TGFB1_dn": 0,
+      "SMAD3_dn": 0,
+      "SERPINE1_up": 0,
+      "CD274_up": 0,
+      "j_vs_aspirin": 0.271,
+      "mean_up_down_ratio": 3.91
+    },
+    "Panobinostat": {
+      "drug": "Panobinostat",
+      "class": "HDAC",
+      "B2M_up": 0,
+      "HLA_up": 1,
+      "TGFB1_dn": 0,
+      "SMAD3_dn": 0,
+      "SERPINE1_up": 0,
+      "CD274_up": 0,
+      "j_vs_aspirin": 0.072,
+      "mean_up_down_ratio": 1.52
+    },
+    "Everolimus": {
+      "drug": "Everolimus",
+      "class": "mTOR",
+      "B2M_up": 2,
+      "HLA_up": 0,
+      "TGFB1_dn": 0,
+      "SMAD3_dn": 0,
+      "SERPINE1_up": 0,
+      "CD274_up": 0,
+      "j_vs_aspirin": 0.04,
+      "mean_up_down_ratio": 1.05
+    },
+    "Tofacitinib": {
+      "drug": "Tofacitinib",
+      "class": "JAK1/2/3",
+      "B2M_up": 6,
+      "HLA_up": 5,
+      "TGFB1_dn": 0,
+      "SMAD3_dn": 0,
+      "SERPINE1_up": 1,
+      "CD274_up": 0,
+      "j_vs_aspirin": 0.086,
+      "mean_up_down_ratio": 1.12
+    },
+    "Dexamethasone": {
+      "drug": "Dexamethasone",
+      "class": "NR3C1",
+      "B2M_up": 2,
+      "HLA_up": 2,
+      "TGFB1_dn": 0,
+      "SMAD3_dn": 0,
+      "SERPINE1_up": 0,
+      "CD274_up": 0,
+      "j_vs_aspirin": 0.126,
+      "mean_up_down_ratio": 2.46
+    },
+    "Aspirin": {
+      "drug": "Aspirin",
+      "class": "PTGS1/2",
+      "B2M_up": 1,
+      "HLA_up": 7,
+      "TGFB1_dn": 0,
+      "SMAD3_dn": 0,
+      "SERPINE1_up": 0,
+      "CD274_up": 0,
+      "j_vs_aspirin": 1.0,
+      "mean_up_down_ratio": 6.08
+    }
+  },
+  "aspirin_subtracted_specific_hits": {
+    "Trametinib": [
+      {
+        "gene": "TGFB1",
+        "dir": "down",
+        "drug_hits": "6/8",
+        "aspirin_hits": "0/8",
+        "fisher_p": 0.0035
+      },
+      {
+        "gene": "EGR1",
+        "dir": "down",
+        "drug_hits": "7/8",
+        "aspirin_hits": "2/8",
+        "fisher_p": 0.02028
+      }
+    ],
+    "Binimetinib": [
+      {
+        "gene": "B2M",
+        "dir": "up",
+        "drug_hits": "5/8",
+        "aspirin_hits": "1/8",
+        "fisher_p": 0.05944
+      },
+      {
+        "gene": "HLA-A",
+        "dir": "up",
+        "drug_hits": "5/8",
+        "aspirin_hits": "1/8",
+        "fisher_p": 0.05944
+      },
+      {
+        "gene": "HLA-B",
+        "dir": "up",
+        "drug_hits": "5/8",
+        "aspirin_hits": "2/8",
+        "fisher_p": 0.15734
+      },
+      {
+        "gene": "IFITM1",
+        "dir": "up",
+        "drug_hits": "6/8",
+        "aspirin_hits": "0/8",
+        "fisher_p": 0.0035
+      },
+      {
+        "gene": "IFITM3",
+        "dir": "up",
+        "drug_hits": "8/8",
+        "aspirin_hits": "0/8",
+        "fisher_p": 8e-05
+      },
+      {
+        "gene": "ISG15",
+        "dir": "up",
+        "drug_hits": "6/8",
+        "aspirin_hits": "0/8",
+        "fisher_p": 0.0035
+      },
+      {
+        "gene": "IFI6",
+        "dir": "up",
+        "drug_hits": "4/8",
+        "aspirin_hits": "0/8",
+        "fisher_p": 0.03846
+      },
+      {
+        "gene": "SMAD3",
+        "dir": "down",
+        "drug_hits": "4/8",
+        "aspirin_hits": "0/8",
+        "fisher_p": 0.03846
+      }
+    ],
+    "Dabrafenib": [
+      {
+        "gene": "B2M",
+        "dir": "up",
+        "drug_hits": "4/8",
+        "aspirin_hits": "1/8",
+        "fisher_p": 0.14103
+      }
+    ],
+    "Pitavastatin": [
+      {
+        "gene": "B2M",
+        "dir": "up",
+        "drug_hits": "7/8",
+        "aspirin_hits": "1/8",
+        "fisher_p": 0.00505
+      },
+      {
+        "gene": "SERPINE1",
+        "dir": "up",
+        "drug_hits": "7/8",
+        "aspirin_hits": "0/8",
+        "fisher_p": 0.0007
+      },
+      {
+        "gene": "NR4A2",
+        "dir": "up",
+        "drug_hits": "6/8",
+        "aspirin_hits": "0/8",
+        "fisher_p": 0.0035
+      },
+      {
+        "gene": "CCND1",
+        "dir": "down",
+        "drug_hits": "6/8",
+        "aspirin_hits": "0/8",
+        "fisher_p": 0.0035
+      }
+    ],
+    "Pravastatin": [
+      {
+        "gene": "NR4A2",
+        "dir": "up",
+        "drug_hits": "6/8",
+        "aspirin_hits": "0/8",
+        "fisher_p": 0.0035
+      }
+    ],
+    "Ropivacaine": [
+      {
+        "gene": "CD274",
+        "dir": "up",
+        "drug_hits": "7/8",
+        "aspirin_hits": "0/8",
+        "fisher_p": 0.0007
+      }
+    ],
+    "Levobupivacaine": [
+      {
+        "gene": "CD274",
+        "dir": "up",
+        "drug_hits": "7/8",
+        "aspirin_hits": "0/8",
+        "fisher_p": 0.0007
+      }
+    ],
+    "Tucatinib": [
+      {
+        "gene": "CCND1",
+        "dir": "down",
+        "drug_hits": "7/8",
+        "aspirin_hits": "0/8",
+        "fisher_p": 0.0007
+      }
+    ],
+    "Afatinib": [
+      {
+        "gene": "B2M",
+        "dir": "up",
+        "drug_hits": "5/8",
+        "aspirin_hits": "1/8",
+        "fisher_p": 0.05944
+      },
+      {
+        "gene": "IFITM1",
+        "dir": "up",
+        "drug_hits": "7/8",
+        "aspirin_hits": "0/8",
+        "fisher_p": 0.0007
+      },
+      {
+        "gene": "IFITM3",
+        "dir": "up",
+        "drug_hits": "6/8",
+        "aspirin_hits": "0/8",
+        "fisher_p": 0.0035
+      },
+      {
+        "gene": "ISG15",
+        "dir": "up",
+        "drug_hits": "6/8",
+        "aspirin_hits": "0/8",
+        "fisher_p": 0.0035
+      },
+      {
+        "gene": "IFI6",
+        "dir": "up",
+        "drug_hits": "5/8",
+        "aspirin_hits": "0/8",
+        "fisher_p": 0.01282
+      },
+      {
+        "gene": "CCND1",
+        "dir": "down",
+        "drug_hits": "6/8",
+        "aspirin_hits": "0/8",
+        "fisher_p": 0.0035
+      }
+    ],
+    "Abemaciclib": [
+      {
+        "gene": "B2M",
+        "dir": "up",
+        "drug_hits": "5/8",
+        "aspirin_hits": "1/8",
+        "fisher_p": 0.05944
+      }
+    ],
+    "Decitabine": [
+      {
+        "gene": "NR4A2",
+        "dir": "up",
+        "drug_hits": "5/8",
+        "aspirin_hits": "0/8",
+        "fisher_p": 0.01282
+      },
+      {
+        "gene": "EGR1",
+        "dir": "down",
+        "drug_hits": "5/8",
+        "aspirin_hits": "2/8",
+        "fisher_p": 0.15734
+      }
+    ],
+    "Panobinostat": [
+      {
+        "gene": "EGR1",
+        "dir": "down",
+        "drug_hits": "6/8",
+        "aspirin_hits": "2/8",
+        "fisher_p": 0.06597
+      }
+    ],
+    "Tofacitinib": [
+      {
+        "gene": "B2M",
+        "dir": "up",
+        "drug_hits": "6/8",
+        "aspirin_hits": "1/8",
+        "fisher_p": 0.02028
+      },
+      {
+        "gene": "HLA-A",
+        "dir": "up",
+        "drug_hits": "4/8",
+        "aspirin_hits": "1/8",
+        "fisher_p": 0.14103
+      },
+      {
+        "gene": "IFITM1",
+        "dir": "up",
+        "drug_hits": "6/8",
+        "aspirin_hits": "0/8",
+        "fisher_p": 0.0035
+      },
+      {
+        "gene": "IFITM3",
+        "dir": "up",
+        "drug_hits": "4/8",
+        "aspirin_hits": "0/8",
+        "fisher_p": 0.03846
+      },
+      {
+        "gene": "ISG15",
+        "dir": "up",
+        "drug_hits": "4/8",
+        "aspirin_hits": "0/8",
+        "fisher_p": 0.03846
+      },
+      {
+        "gene": "IFI6",
+        "dir": "up",
+        "drug_hits": "4/8",
+        "aspirin_hits": "0/8",
+        "fisher_p": 0.03846
+      }
+    ],
+    "Dexamethasone": [
+      {
+        "gene": "NR4A2",
+        "dir": "up",
+        "drug_hits": "4/8",
+        "aspirin_hits": "0/8",
+        "fisher_p": 0.03846
+      },
+      {
+        "gene": "CCND1",
+        "dir": "down",
+        "drug_hits": "5/8",
+        "aspirin_hits": "0/8",
+        "fisher_p": 0.01282
+      }
+    ]
+  },
+  "malignant_16x8": {
+    "HTA8_1029": {
+      "Trametinib": {
+        "drug": "Trametinib",
+        "drug_class": "MEK1/2",
+        "dose": "0.5 uM",
+        "n_up": 236,
+        "n_down": 213,
+        "up_down_ratio": 1.11,
+        "j_vs_aspirin": 0.015,
+        "specificity_status": "PASS_SPECIFIC",
+        "markers": {
+          "B2M": {
+            "dir": "UP",
+            "rank": 6
+          },
+          "HLA-A": {
+            "dir": "UP",
+            "rank": 17
+          },
+          "HLA-B": {
+            "dir": "UP",
+            "rank": 8
+          },
+          "HLA-E": {
+            "dir": "UP",
+            "rank": 60
+          },
+          "IFITM3": {
+            "dir": "UP",
+            "rank": 173
+          },
+          "IFI6": {
+            "dir": "UP",
+            "rank": 182
+          },
+          "IRF1": {
+            "dir": "UP",
+            "rank": 59
+          },
+          "EGR1": {
+            "dir": "DOWN",
+            "rank": 25
+          },
+          "DUSP6": {
+            "dir": "DOWN",
+            "rank": 26
+          }
+        },
+        "top5_up": [
+          "HSPA1A",
+          "NFKBIA",
+          "PPP1R15A",
+          "UBC",
+          "HSPA1B"
+        ],
+        "top5_down": [
+          "TIMP1",
+          "TFPI2",
+          "GPX1",
+          "TMSB10",
+          "IER3"
+        ]
+      },
+      "Binimetinib": {
+        "drug": "Binimetinib",
+        "drug_class": "MEK1/2",
+        "dose": "0.5 uM",
+        "n_up": 256,
+        "n_down": 234,
+        "up_down_ratio": 1.09,
+        "j_vs_aspirin": 0.027,
+        "specificity_status": "PASS_SPECIFIC",
+        "markers": {
+          "B2M": {
+            "dir": "UP",
+            "rank": 3
+          },
+          "HLA-A": {
+            "dir": "UP",
+            "rank": 8
+          },
+          "HLA-B": {
+            "dir": "UP",
+            "rank": 4
+          },
+          "HLA-E": {
+            "dir": "UP",
+            "rank": 11
+          },
+          "IFITM3": {
+            "dir": "UP",
+            "rank": 229
+          },
+          "ISG15": {
+            "dir": "UP",
+            "rank": 141
+          },
+          "IFI6": {
+            "dir": "UP",
+            "rank": 157
+          },
+          "IRF1": {
+            "dir": "UP",
+            "rank": 189
+          },
+          "SERPINE1": {
+            "dir": "UP",
+            "rank": 28
+          },
+          "VIM": {
+            "dir": "UP",
+            "rank": 7
+          }
+        },
+        "top5_up": [
+          "MT2A",
+          "MT1X",
+          "B2M",
+          "HLA-B",
+          "MT-ATP8"
+        ],
+        "top5_down": [
+          "MT-CO2",
+          "MT-CO1",
+          "MT-ATP6",
+          "TIMP1",
+          "FTH1"
+        ]
+      },
+      "Dabrafenib": {
+        "drug": "Dabrafenib",
+        "drug_class": "BRAF/RAF1",
+        "dose": "0.5 uM",
+        "n_up": 253,
+        "n_down": 242,
+        "up_down_ratio": 1.05,
+        "j_vs_aspirin": 0.104,
+        "specificity_status": "PASS_SPECIFIC",
+        "markers": {
+          "B2M": {
+            "dir": "UP",
+            "rank": 2
+          },
+          "SERPINE1": {
+            "dir": "UP",
+            "rank": 98
+          }
+        },
+        "top5_up": [
+          "RSRC2",
+          "B2M",
+          "NFKBIA",
+          "PPP1R15A",
+          "SON"
+        ],
+        "top5_down": [
+          "S100A6",
+          "MT-CYB",
+          "MT-CO3",
+          "MT-CO2",
+          "MT-ATP6"
+        ]
+      },
+      "Pitavastatin": {
+        "drug": "Pitavastatin",
+        "drug_class": "HMGCR/NR4A2",
+        "dose": "0.5 uM",
+        "n_up": 242,
+        "n_down": 223,
+        "up_down_ratio": 1.09,
+        "j_vs_aspirin": 0.066,
+        "specificity_status": "PASS_SPECIFIC",
+        "markers": {
+          "B2M": {
+            "dir": "UP",
+            "rank": 1
+          },
+          "IFI6": {
+            "dir": "UP",
+            "rank": 138
+          },
+          "STAT1": {
+            "dir": "UP",
+            "rank": 21
+          },
+          "CCND1": {
+            "dir": "DOWN",
+            "rank": 25
+          },
+          "EGR1": {
+            "dir": "DOWN",
+            "rank": 167
+          },
+          "SERPINE1": {
+            "dir": "UP",
+            "rank": 68
+          },
+          "COL6A3": {
+            "dir": "UP",
+            "rank": 84
+          },
+          "FN1": {
+            "dir": "UP",
+            "rank": 92
+          }
+        },
+        "top5_up": [
+          "B2M",
+          "HNRNPH1",
+          "PCBP2",
+          "FXR1",
+          "MATR3"
+        ],
+        "top5_down": [
+          "FTH1",
+          "MT-ATP6",
+          "MT-CO3",
+          "MT-CO1",
+          "S100A10"
+        ]
+      },
+      "Pravastatin": {
+        "drug": "Pravastatin",
+        "drug_class": "HMGCR",
+        "dose": "0.5 uM",
+        "n_up": 363,
+        "n_down": 120,
+        "up_down_ratio": 3.02,
+        "j_vs_aspirin": 0.217,
+        "specificity_status": "DISQUALIFIED_ASPIRIN_DRIFT",
+        "markers": {
+          "HLA-A": {
+            "dir": "UP",
+            "rank": 256
+          },
+          "HLA-E": {
+            "dir": "UP",
+            "rank": 252
+          },
+          "IFITM3": {
+            "dir": "DOWN",
+            "rank": 92
+          },
+          "EGR1": {
+            "dir": "DOWN",
+            "rank": 40
+          }
+        },
+        "top5_up": [
+          "RPL17",
+          "PIP5K1A",
+          "DIDO1",
+          "MT-ND6",
+          "SUPT5H"
+        ],
+        "top5_down": [
+          "S100A6",
+          "CALM1",
+          "S100A10",
+          "FTH1",
+          "PRDX2"
+        ]
+      },
+      "Ropivacaine": {
+        "drug": "Ropivacaine",
+        "drug_class": "SCN-Amide",
+        "dose": "0.5 uM",
+        "n_up": 238,
+        "n_down": 251,
+        "up_down_ratio": 0.95,
+        "j_vs_aspirin": 0.039,
+        "specificity_status": "PASS_SPECIFIC",
+        "markers": {
+          "HLA-E": {
+            "dir": "DOWN",
+            "rank": 139
+          },
+          "CALR": {
+            "dir": "DOWN",
+            "rank": 169
+          },
+          "IFI6": {
+            "dir": "DOWN",
+            "rank": 188
+          },
+          "STAT1": {
+            "dir": "DOWN",
+            "rank": 103
+          },
+          "CCND1": {
+            "dir": "DOWN",
+            "rank": 120
+          },
+          "EGR1": {
+            "dir": "DOWN",
+            "rank": 101
+          },
+          "DUSP6": {
+            "dir": "DOWN",
+            "rank": 126
+          },
+          "CD274": {
+            "dir": "UP",
+            "rank": 139
+          }
+        },
+        "top5_up": [
+          "NAV3",
+          "RAP1GAP2",
+          "UAP1",
+          "CREB5",
+          "USP53"
+        ],
+        "top5_down": [
+          "TIMP1",
+          "NQO1",
+          "RPS2",
+          "RPS18",
+          "RPL28"
+        ]
+      },
+      "Levobupivacaine": {
+        "drug": "Levobupivacaine",
+        "drug_class": "SCN-Amide",
+        "dose": "0.5 uM",
+        "n_up": 238,
+        "n_down": 251,
+        "up_down_ratio": 0.95,
+        "j_vs_aspirin": 0.04,
+        "specificity_status": "PASS_SPECIFIC",
+        "markers": {
+          "HLA-E": {
+            "dir": "DOWN",
+            "rank": 135
+          },
+          "CALR": {
+            "dir": "DOWN",
+            "rank": 216
+          },
+          "ISG15": {
+            "dir": "DOWN",
+            "rank": 178
+          },
+          "IFI6": {
+            "dir": "DOWN",
+            "rank": 139
+          },
+          "STAT1": {
+            "dir": "DOWN",
+            "rank": 134
+          },
+          "CCND1": {
+            "dir": "DOWN",
+            "rank": 133
+          },
+          "EGR1": {
+            "dir": "DOWN",
+            "rank": 85
+          },
+          "DUSP6": {
+            "dir": "DOWN",
+            "rank": 89
+          },
+          "CD274": {
+            "dir": "UP",
+            "rank": 185
+          }
+        },
+        "top5_up": [
+          "CXCL8",
+          "KIF5B",
+          "MAP1B",
+          "MGLL",
+          "GDI1"
+        ],
+        "top5_down": [
+          "NQO1",
+          "RPS2",
+          "RPS18",
+          "RPL28",
+          "FTL"
+        ]
+      },
+      "Tucatinib": {
+        "drug": "Tucatinib",
+        "drug_class": "ERBB2",
+        "dose": "0.5 uM",
+        "n_up": 254,
+        "n_down": 234,
+        "up_down_ratio": 1.09,
+        "j_vs_aspirin": 0.082,
+        "specificity_status": "PASS_SPECIFIC",
+        "markers": {
+          "B2M": {
+            "dir": "UP",
+            "rank": 2
+          },
+          "CCND1": {
+            "dir": "DOWN",
+            "rank": 86
+          },
+          "SERPINE1": {
+            "dir": "UP",
+            "rank": 221
+          },
+          "NT5E": {
+            "dir": "DOWN",
+            "rank": 151
+          }
+        },
+        "top5_up": [
+          "ZC3HAV1",
+          "B2M",
+          "HSPA1A",
+          "PPP1R15A",
+          "HSPA1B"
+        ],
+        "top5_down": [
+          "S100A6",
+          "S100A11",
+          "MGST3",
+          "MT-CO2",
+          "S100A10"
+        ]
+      },
+      "Afatinib": {
+        "drug": "Afatinib",
+        "drug_class": "EGFR/ERBB2",
+        "dose": "0.5 uM",
+        "n_up": 250,
+        "n_down": 238,
+        "up_down_ratio": 1.05,
+        "j_vs_aspirin": 0.059,
+        "specificity_status": "PASS_SPECIFIC",
+        "markers": {
+          "B2M": {
+            "dir": "UP",
+            "rank": 1
+          },
+          "HLA-A": {
+            "dir": "UP",
+            "rank": 4
+          },
+          "HLA-B": {
+            "dir": "UP",
+            "rank": 6
+          },
+          "HLA-E": {
+            "dir": "UP",
+            "rank": 5
+          },
+          "IFI6": {
+            "dir": "UP",
+            "rank": 51
+          },
+          "IRF1": {
+            "dir": "UP",
+            "rank": 30
+          },
+          "TGFB1": {
+            "dir": "DOWN",
+            "rank": 24
+          }
+        },
+        "top5_up": [
+          "B2M",
+          "DHRS7",
+          "MLF1",
+          "HLA-A",
+          "HLA-E"
+        ],
+        "top5_down": [
+          "MT-CO2",
+          "MT-ATP6",
+          "MT-CO3",
+          "MT-ND4",
+          "MT-CO1"
+        ]
+      },
+      "Abemaciclib": {
+        "drug": "Abemaciclib",
+        "drug_class": "CDK4/6",
+        "dose": "0.5 uM",
+        "n_up": 224,
+        "n_down": 234,
+        "up_down_ratio": 0.96,
+        "j_vs_aspirin": 0.077,
+        "specificity_status": "PASS_SPECIFIC",
+        "markers": {
+          "B2M": {
+            "dir": "UP",
+            "rank": 1
+          },
+          "HLA-A": {
+            "dir": "UP",
+            "rank": 5
+          },
+          "HLA-B": {
+            "dir": "UP",
+            "rank": 8
+          },
+          "HLA-E": {
+            "dir": "UP",
+            "rank": 10
+          },
+          "CALR": {
+            "dir": "UP",
+            "rank": 25
+          },
+          "ISG15": {
+            "dir": "UP",
+            "rank": 11
+          },
+          "IRF1": {
+            "dir": "UP",
+            "rank": 31
+          },
+          "TGFB1": {
+            "dir": "DOWN",
+            "rank": 52
+          }
+        },
+        "top5_up": [
+          "B2M",
+          "CCL5",
+          "HIF1A",
+          "CTNNB1",
+          "HLA-A"
+        ],
+        "top5_down": [
+          "MT-ND4",
+          "MT-CO1",
+          "MT-CO2",
+          "MT-CO3",
+          "MT-CYB"
+        ]
+      },
+      "Decitabine": {
+        "drug": "Decitabine",
+        "drug_class": "DNMT",
+        "dose": "0.5 uM",
+        "n_up": 338,
+        "n_down": 156,
+        "up_down_ratio": 2.17,
+        "j_vs_aspirin": 0.271,
+        "specificity_status": "DISQUALIFIED_ASPIRIN_DRIFT",
+        "markers": {
+          "IFITM3": {
+            "dir": "DOWN",
+            "rank": 31
+          },
+          "SMAD3": {
+            "dir": "UP",
+            "rank": 135
+          }
+        },
+        "top5_up": [
+          "PPP1R15A",
+          "HNRNPH1",
+          "GABARAPL1",
+          "PSMD11",
+          "SRSF5"
+        ],
+        "top5_down": [
+          "S100A10",
+          "S100A6",
+          "FTH1",
+          "S100A11",
+          "RPS16"
+        ]
+      },
+      "Panobinostat": {
+        "drug": "Panobinostat",
+        "drug_class": "HDAC",
+        "dose": "0.5 uM",
+        "n_up": 372,
+        "n_down": 120,
+        "up_down_ratio": 3.1,
+        "j_vs_aspirin": 0.072,
+        "specificity_status": "PASS_SPECIFIC",
+        "markers": {
+          "HLA-C": {
+            "dir": "UP",
+            "rank": 83
+          },
+          "IFITM3": {
+            "dir": "DOWN",
+            "rank": 92
+          },
+          "EGR1": {
+            "dir": "DOWN",
+            "rank": 93
+          },
+          "TGFB1": {
+            "dir": "UP",
+            "rank": 40
+          }
+        },
+        "top5_up": [
+          "CCN1",
+          "MT-ATP8",
+          "CITED2",
+          "MT-ND6",
+          "MYL6"
+        ],
+        "top5_down": [
+          "TPT1",
+          "EIF1",
+          "MT-CO1",
+          "MT-CO2",
+          "MT-ND4"
+        ]
+      },
+      "Everolimus": {
+        "drug": "Everolimus",
+        "drug_class": "mTOR",
+        "dose": "0.5 uM",
+        "n_up": 225,
+        "n_down": 193,
+        "up_down_ratio": 1.17,
+        "j_vs_aspirin": 0.04,
+        "specificity_status": "PASS_SPECIFIC",
+        "markers": {
+          "B2M": {
+            "dir": "UP",
+            "rank": 1
+          },
+          "EGR1": {
+            "dir": "DOWN",
+            "rank": 144
+          },
+          "NT5E": {
+            "dir": "DOWN",
+            "rank": 108
+          }
+        },
+        "top5_up": [
+          "B2M",
+          "NFKBIA",
+          "RSRC2",
+          "WAC",
+          "PPP1R15A"
+        ],
+        "top5_down": [
+          "TIMP1",
+          "MT-CO2",
+          "MT-CO3",
+          "MT-CO1",
+          "MT-CYB"
+        ]
+      },
+      "Tofacitinib": {
+        "drug": "Tofacitinib",
+        "drug_class": "JAK1/2/3",
+        "dose": "0.5 uM",
+        "n_up": 256,
+        "n_down": 248,
+        "up_down_ratio": 1.03,
+        "j_vs_aspirin": 0.086,
+        "specificity_status": "CAVEAT_UNSTIMULATED_JAK",
+        "markers": {
+          "B2M": {
+            "dir": "UP",
+            "rank": 1
+          },
+          "HLA-A": {
+            "dir": "UP",
+            "rank": 152
+          },
+          "HLA-E": {
+            "dir": "UP",
+            "rank": 9
+          },
+          "IFITM3": {
+            "dir": "UP",
+            "rank": 140
+          },
+          "IRF1": {
+            "dir": "UP",
+            "rank": 46
+          }
+        },
+        "top5_up": [
+          "B2M",
+          "RPL36A",
+          "PPIG",
+          "RPL17",
+          "SRSF11"
+        ],
+        "top5_down": [
+          "MT-ATP6",
+          "MT-CO3",
+          "MT-CO2",
+          "MT-CO1",
+          "MT-ND3"
+        ]
+      },
+      "Dexamethasone": {
+        "drug": "Dexamethasone",
+        "drug_class": "NR3C1",
+        "dose": "0.5 uM",
+        "n_up": 247,
+        "n_down": 254,
+        "up_down_ratio": 0.97,
+        "j_vs_aspirin": 0.126,
+        "specificity_status": "PASS_SPECIFIC",
+        "markers": {
+          "B2M": {
+            "dir": "UP",
+            "rank": 9
+          },
+          "CALR": {
+            "dir": "UP",
+            "rank": 38
+          },
+          "IFITM3": {
+            "dir": "DOWN",
+            "rank": 54
+          }
+        },
+        "top5_up": [
+          "MT-ATP8",
+          "MT-ND6",
+          "PPP1R15A",
+          "SRSF11",
+          "SFPQ"
+        ],
+        "top5_down": [
+          "S100A6",
+          "TMSB10",
+          "GPX1",
+          "FTH1",
+          "S100A11"
+        ]
+      },
+      "Aspirin": {
+        "drug": "Aspirin",
+        "drug_class": "PTGS1/2",
+        "dose": "0.5 uM",
+        "n_up": 424,
+        "n_down": 57,
+        "up_down_ratio": 7.44,
+        "j_vs_aspirin": 1.0,
+        "specificity_status": "NEGATIVE_CONTROL",
+        "markers": {
+          "B2M": {
+            "dir": "UP",
+            "rank": 3
+          },
+          "HLA-C": {
+            "dir": "UP",
+            "rank": 50
+          },
+          "HLA-E": {
+            "dir": "UP",
+            "rank": 8
+          },
+          "CALR": {
+            "dir": "UP",
+            "rank": 329
+          }
+        },
+        "top5_up": [
+          "PPP1R15A",
+          "PSAP",
+          "B2M",
+          "CHMP4B",
+          "MAFF"
+        ],
+        "top5_down": [
+          "MT-CO3",
+          "MT-CYB",
+          "MT-CO1",
+          "MT-CO2",
+          "MT-ATP6"
+        ]
+      }
+    },
+    "HTA8_1031": {
+      "Trametinib": {
+        "drug": "Trametinib",
+        "drug_class": "MEK1/2",
+        "dose": "0.5 uM",
+        "n_up": 219,
+        "n_down": 222,
+        "up_down_ratio": 0.99,
+        "j_vs_aspirin": 0.015,
+        "specificity_status": "PASS_SPECIFIC",
+        "markers": {
+          "EGR1": {
+            "dir": "DOWN",
+            "rank": 37
+          },
+          "TGFB1": {
+            "dir": "DOWN",
+            "rank": 7
+          },
+          "IDO1": {
+            "dir": "UP",
+            "rank": 103
+          }
+        },
+        "top5_up": [
+          "MAP3K13",
+          "PEBP4",
+          "ARMH1",
+          "ZP3",
+          "RIPPLY3"
+        ],
+        "top5_down": [
+          "ALDOA",
+          "MT2A",
+          "HMGA1",
+          "ASPH",
+          "TIMP1"
+        ]
+      },
+      "Binimetinib": {
+        "drug": "Binimetinib",
+        "drug_class": "MEK1/2",
+        "dose": "0.5 uM",
+        "n_up": 251,
+        "n_down": 244,
+        "up_down_ratio": 1.03,
+        "j_vs_aspirin": 0.027,
+        "specificity_status": "PASS_SPECIFIC",
+        "markers": {
+          "B2M": {
+            "dir": "UP",
+            "rank": 4
+          },
+          "HLA-A": {
+            "dir": "UP",
+            "rank": 8
+          },
+          "HLA-B": {
+            "dir": "UP",
+            "rank": 10
+          },
+          "HLA-E": {
+            "dir": "UP",
+            "rank": 31
+          },
+          "IFITM1": {
+            "dir": "UP",
+            "rank": 7
+          },
+          "IFITM3": {
+            "dir": "UP",
+            "rank": 6
+          },
+          "ISG15": {
+            "dir": "UP",
+            "rank": 12
+          },
+          "IFI6": {
+            "dir": "UP",
+            "rank": 3
+          }
+        },
+        "top5_up": [
+          "MIF",
+          "TPT1",
+          "IFI6",
+          "B2M",
+          "IFI27"
+        ],
+        "top5_down": [
+          "ALDOA",
+          "MT-CO2",
+          "MT-ATP6",
+          "MT-ND1",
+          "MT-CO1"
+        ]
+      },
+      "Dabrafenib": {
+        "drug": "Dabrafenib",
+        "drug_class": "BRAF/RAF1",
+        "dose": "0.5 uM",
+        "n_up": 250,
+        "n_down": 232,
+        "up_down_ratio": 1.08,
+        "j_vs_aspirin": 0.104,
+        "specificity_status": "PASS_SPECIFIC",
+        "markers": {
+          "B2M": {
+            "dir": "UP",
+            "rank": 17
+          },
+          "HLA-E": {
+            "dir": "DOWN",
+            "rank": 215
+          },
+          "CALR": {
+            "dir": "UP",
+            "rank": 35
+          },
+          "IRF1": {
+            "dir": "UP",
+            "rank": 250
+          },
+          "CCND1": {
+            "dir": "DOWN",
+            "rank": 88
+          },
+          "NR4A2": {
+            "dir": "UP",
+            "rank": 43
+          }
+        },
+        "top5_up": [
+          "HSPA8",
+          "RPS7",
+          "HNRNPH1",
+          "EEF1A1",
+          "HNRNPA1"
+        ],
+        "top5_down": [
+          "HSPB1",
+          "MT-ND3",
+          "MT-ATP6",
+          "MT-CO3",
+          "ALDOA"
+        ]
+      },
+      "Pitavastatin": {
+        "drug": "Pitavastatin",
+        "drug_class": "HMGCR/NR4A2",
+        "dose": "0.5 uM",
+        "n_up": 233,
+        "n_down": 211,
+        "up_down_ratio": 1.1,
+        "j_vs_aspirin": 0.066,
+        "specificity_status": "PASS_SPECIFIC",
+        "markers": {
+          "B2M": {
+            "dir": "UP",
+            "rank": 73
+          },
+          "CCND1": {
+            "dir": "DOWN",
+            "rank": 135
+          },
+          "NR4A2": {
+            "dir": "UP",
+            "rank": 157
+          },
+          "DUSP6": {
+            "dir": "UP",
+            "rank": 173
+          },
+          "SERPINE1": {
+            "dir": "UP",
+            "rank": 114
+          },
+          "COL6A3": {
+            "dir": "UP",
+            "rank": 58
+          },
+          "CD274": {
+            "dir": "DOWN",
+            "rank": 192
+          }
+        },
+        "top5_up": [
+          "PTPRD",
+          "NLGN1",
+          "STAC2",
+          "NOS1",
+          "ADAMTS6"
+        ],
+        "top5_down": [
+          "GAPDH",
+          "KRT7",
+          "S100A10",
+          "PKM",
+          "RPS15"
+        ]
+      },
+      "Pravastatin": {
+        "drug": "Pravastatin",
+        "drug_class": "HMGCR",
+        "dose": "0.5 uM",
+        "n_up": 370,
+        "n_down": 118,
+        "up_down_ratio": 3.14,
+        "j_vs_aspirin": 0.217,
+        "specificity_status": "DISQUALIFIED_ASPIRIN_DRIFT",
+        "markers": {
+          "B2M": {
+            "dir": "UP",
+            "rank": 1
+          },
+          "HLA-A": {
+            "dir": "UP",
+            "rank": 327
+          },
+          "CALR": {
+            "dir": "UP",
+            "rank": 134
+          },
+          "IFITM3": {
+            "dir": "DOWN",
+            "rank": 57
+          },
+          "NR4A2": {
+            "dir": "UP",
+            "rank": 51
+          },
+          "SMAD3": {
+            "dir": "UP",
+            "rank": 175
+          }
+        },
+        "top5_up": [
+          "B2M",
+          "HYOU1",
+          "YME1L1",
+          "TMF1",
+          "APLP2"
+        ],
+        "top5_down": [
+          "RPS15",
+          "S100A10",
+          "MT-ND1",
+          "MT-ND3",
+          "MT-CO2"
+        ]
+      },
+      "Ropivacaine": {
+        "drug": "Ropivacaine",
+        "drug_class": "SCN-Amide",
+        "dose": "0.5 uM",
+        "n_up": 239,
+        "n_down": 247,
+        "up_down_ratio": 0.97,
+        "j_vs_aspirin": 0.039,
+        "specificity_status": "PASS_SPECIFIC",
+        "markers": {
+          "IRF1": {
+            "dir": "DOWN",
+            "rank": 181
+          },
+          "NR4A2": {
+            "dir": "DOWN",
+            "rank": 141
+          },
+          "COL6A3": {
+            "dir": "UP",
+            "rank": 55
+          },
+          "CD274": {
+            "dir": "UP",
+            "rank": 31
+          }
+        },
+        "top5_up": [
+          "IGFBP3",
+          "PDGFC",
+          "TPM4",
+          "CD151",
+          "PAM"
+        ],
+        "top5_down": [
+          "RPS2",
+          "HSPA1A",
+          "RPS3",
+          "RPL35",
+          "RPS14"
+        ]
+      },
+      "Levobupivacaine": {
+        "drug": "Levobupivacaine",
+        "drug_class": "SCN-Amide",
+        "dose": "0.5 uM",
+        "n_up": 243,
+        "n_down": 246,
+        "up_down_ratio": 0.99,
+        "j_vs_aspirin": 0.04,
+        "specificity_status": "PASS_SPECIFIC",
+        "markers": {
+          "IRF1": {
+            "dir": "DOWN",
+            "rank": 151
+          },
+          "NR4A2": {
+            "dir": "DOWN",
+            "rank": 110
+          },
+          "COL6A3": {
+            "dir": "UP",
+            "rank": 34
+          },
+          "CD274": {
+            "dir": "UP",
+            "rank": 51
+          }
+        },
+        "top5_up": [
+          "IGFBP3",
+          "AKAP12",
+          "ARHGAP29",
+          "SCEL",
+          "CXCL8"
+        ],
+        "top5_down": [
+          "RPS2",
+          "HSPA1A",
+          "RPS15",
+          "ALDOA",
+          "RPS3"
+        ]
+      },
+      "Tucatinib": {
+        "drug": "Tucatinib",
+        "drug_class": "ERBB2",
+        "dose": "0.5 uM",
+        "n_up": 250,
+        "n_down": 239,
+        "up_down_ratio": 1.05,
+        "j_vs_aspirin": 0.082,
+        "specificity_status": "PASS_SPECIFIC",
+        "markers": {
+          "HLA-C": {
+            "dir": "DOWN",
+            "rank": 211
+          },
+          "CCND1": {
+            "dir": "DOWN",
+            "rank": 41
+          },
+          "NR4A2": {
+            "dir": "UP",
+            "rank": 135
+          }
+        },
+        "top5_up": [
+          "APOB",
+          "FXR1",
+          "ADAM33",
+          "IRAG1",
+          "GRXCR2"
+        ],
+        "top5_down": [
+          "KRT7",
+          "MT-ND3",
+          "KRT18",
+          "TM4SF1",
+          "FTL"
+        ]
+      },
+      "Afatinib": {
+        "drug": "Afatinib",
+        "drug_class": "EGFR/ERBB2",
+        "dose": "0.5 uM",
+        "n_up": 247,
+        "n_down": 249,
+        "up_down_ratio": 0.99,
+        "j_vs_aspirin": 0.059,
+        "specificity_status": "PASS_SPECIFIC",
+        "markers": {
+          "B2M": {
+            "dir": "UP",
+            "rank": 15
+          },
+          "HLA-B": {
+            "dir": "UP",
+            "rank": 14
+          },
+          "HLA-E": {
+            "dir": "UP",
+            "rank": 19
+          },
+          "IFITM1": {
+            "dir": "UP",
+            "rank": 1
+          },
+          "IFITM3": {
+            "dir": "UP",
+            "rank": 4
+          },
+          "ISG15": {
+            "dir": "UP",
+            "rank": 3
+          },
+          "IFI6": {
+            "dir": "UP",
+            "rank": 2
+          },
+          "STAT1": {
+            "dir": "UP",
+            "rank": 6
+          },
+          "CCND1": {
+            "dir": "DOWN",
+            "rank": 205
+          },
+          "NR4A2": {
+            "dir": "UP",
+            "rank": 96
+          },
+          "CD47": {
+            "dir": "UP",
+            "rank": 38
+          }
+        },
+        "top5_up": [
+          "IFITM1",
+          "IFI6",
+          "ISG15",
+          "IFITM3",
+          "IFI44L"
+        ],
+        "top5_down": [
+          "KRT7",
+          "MT-CO2",
+          "MT-CO3",
+          "MT-ATP6",
+          "MT-CO1"
+        ]
+      },
+      "Abemaciclib": {
+        "drug": "Abemaciclib",
+        "drug_class": "CDK4/6",
+        "dose": "0.5 uM",
+        "n_up": 248,
+        "n_down": 217,
+        "up_down_ratio": 1.14,
+        "j_vs_aspirin": 0.077,
+        "specificity_status": "PASS_SPECIFIC",
+        "markers": {
+          "B2M": {
+            "dir": "UP",
+            "rank": 13
+          },
+          "IFITM1": {
+            "dir": "UP",
+            "rank": 1
+          },
+          "IFITM3": {
+            "dir": "UP",
+            "rank": 2
+          }
+        },
+        "top5_up": [
+          "IFITM1",
+          "IFITM3",
+          "TXNIP",
+          "BRD2",
+          "BHLHE40"
+        ],
+        "top5_down": [
+          "GPX1",
+          "KRT18",
+          "RPS15",
+          "PTMA",
+          "MT-CO2"
+        ]
+      },
+      "Decitabine": {
+        "drug": "Decitabine",
+        "drug_class": "DNMT",
+        "dose": "0.5 uM",
+        "n_up": 436,
+        "n_down": 47,
+        "up_down_ratio": 9.28,
+        "j_vs_aspirin": 0.271,
+        "specificity_status": "DISQUALIFIED_ASPIRIN_DRIFT",
+        "markers": {
+          "HLA-A": {
+            "dir": "UP",
+            "rank": 418
+          },
+          "HLA-C": {
+            "dir": "UP",
+            "rank": 97
+          },
+          "CALR": {
+            "dir": "UP",
+            "rank": 112
+          },
+          "NR4A2": {
+            "dir": "UP",
+            "rank": 187
+          },
+          "CD47": {
+            "dir": "UP",
+            "rank": 415
+          }
+        },
+        "top5_up": [
+          "HNRNPH1",
+          "AFDN",
+          "TNIP1",
+          "VEGFA",
+          "MKRN1"
+        ],
+        "top5_down": [
+          "RPS15",
+          "RPS2",
+          "MT-ND3",
+          "RPS24",
+          "ALDOA"
+        ]
+      },
+      "Panobinostat": {
+        "drug": "Panobinostat",
+        "drug_class": "HDAC",
+        "dose": "0.5 uM",
+        "n_up": 363,
+        "n_down": 118,
+        "up_down_ratio": 3.08,
+        "j_vs_aspirin": 0.072,
+        "specificity_status": "PASS_SPECIFIC",
+        "markers": {
+          "HLA-A": {
+            "dir": "DOWN",
+            "rank": 110
+          },
+          "IFITM3": {
+            "dir": "DOWN",
+            "rank": 54
+          },
+          "IFI6": {
+            "dir": "DOWN",
+            "rank": 74
+          },
+          "NT5E": {
+            "dir": "DOWN",
+            "rank": 77
+          }
+        },
+        "top5_up": [
+          "PLK2",
+          "SPON1",
+          "PLPP1",
+          "AREG",
+          "MAGI1"
+        ],
+        "top5_down": [
+          "FTL",
+          "KRT7",
+          "KRT18",
+          "FTH1",
+          "TMSB10"
+        ]
+      },
+      "Everolimus": {
+        "drug": "Everolimus",
+        "drug_class": "mTOR",
+        "dose": "0.5 uM",
+        "n_up": 250,
+        "n_down": 237,
+        "up_down_ratio": 1.05,
+        "j_vs_aspirin": 0.04,
+        "specificity_status": "PASS_SPECIFIC",
+        "markers": {
+          "B2M": {
+            "dir": "UP",
+            "rank": 41
+          },
+          "CALR": {
+            "dir": "UP",
+            "rank": 31
+          }
+        },
+        "top5_up": [
+          "HES1",
+          "EEF1A1",
+          "HMGB2",
+          "PHLDA2",
+          "RPL3"
+        ],
+        "top5_down": [
+          "GPX1",
+          "MT-CO3",
+          "MT-ATP6",
+          "MT-ND1",
+          "MT-ND3"
+        ]
+      },
+      "Tofacitinib": {
+        "drug": "Tofacitinib",
+        "drug_class": "JAK1/2/3",
+        "dose": "0.5 uM",
+        "n_up": 247,
+        "n_down": 253,
+        "up_down_ratio": 0.98,
+        "j_vs_aspirin": 0.086,
+        "specificity_status": "CAVEAT_UNSTIMULATED_JAK",
+        "markers": {
+          "HLA-C": {
+            "dir": "DOWN",
+            "rank": 191
+          },
+          "IFITM1": {
+            "dir": "UP",
+            "rank": 1
+          },
+          "STAT1": {
+            "dir": "UP",
+            "rank": 226
+          },
+          "NR4A2": {
+            "dir": "UP",
+            "rank": 31
+          },
+          "COL6A3": {
+            "dir": "UP",
+            "rank": 37
+          }
+        },
+        "top5_up": [
+          "IFITM1",
+          "MT-ND5",
+          "AKAP12",
+          "VEGFA",
+          "MT-ND2"
+        ],
+        "top5_down": [
+          "ALDOA",
+          "RPS15",
+          "ANXA2",
+          "TAGLN2",
+          "S100A10"
+        ]
+      },
+      "Dexamethasone": {
+        "drug": "Dexamethasone",
+        "drug_class": "NR3C1",
+        "dose": "0.5 uM",
+        "n_up": 245,
+        "n_down": 244,
+        "up_down_ratio": 1.0,
+        "j_vs_aspirin": 0.126,
+        "specificity_status": "PASS_SPECIFIC",
+        "markers": {
+          "CCND1": {
+            "dir": "DOWN",
+            "rank": 68
+          },
+          "NR4A2": {
+            "dir": "UP",
+            "rank": 5
+          }
+        },
+        "top5_up": [
+          "APOB",
+          "ANXA4",
+          "TXNIP",
+          "IRS2",
+          "NR4A2"
+        ],
+        "top5_down": [
+          "HSPB1",
+          "GPX4",
+          "ALDOA",
+          "TKT",
+          "GPX1"
+        ]
+      },
+      "Aspirin": {
+        "drug": "Aspirin",
+        "drug_class": "PTGS1/2",
+        "dose": "0.5 uM",
+        "n_up": 389,
+        "n_down": 98,
+        "up_down_ratio": 3.97,
+        "j_vs_aspirin": 1.0,
+        "specificity_status": "NEGATIVE_CONTROL",
+        "markers": {
+          "HLA-C": {
+            "dir": "UP",
+            "rank": 166
+          },
+          "CALR": {
+            "dir": "UP",
+            "rank": 26
+          }
+        },
+        "top5_up": [
+          "ANXA3",
+          "EZR",
+          "HNRNPA1",
+          "EEF1A1",
+          "LAMC2"
+        ],
+        "top5_down": [
+          "HSPB1",
+          "MT-ND3",
+          "MT-CO2",
+          "MT-CO3",
+          "MT-ATP6"
+        ]
+      }
+    },
+    "HTA8_1028": {
+      "Trametinib": {
+        "drug": "Trametinib",
+        "drug_class": "MEK1/2",
+        "dose": "0.5 uM",
+        "n_up": 230,
+        "n_down": 211,
+        "up_down_ratio": 1.09,
+        "j_vs_aspirin": 0.015,
+        "specificity_status": "PASS_SPECIFIC",
+        "markers": {
+          "CCND1": {
+            "dir": "DOWN",
+            "rank": 7
+          },
+          "TGFB1": {
+            "dir": "DOWN",
+            "rank": 29
+          },
+          "IDO1": {
+            "dir": "UP",
+            "rank": 70
+          }
+        },
+        "top5_up": [
+          "HES1",
+          "TEF",
+          "PYCR1",
+          "CSF2RA",
+          "PLEKHA7"
+        ],
+        "top5_down": [
+          "ALDOA",
+          "MT2A",
+          "COX8A",
+          "S100A16",
+          "ASPH"
+        ]
+      },
+      "Binimetinib": {
+        "drug": "Binimetinib",
+        "drug_class": "MEK1/2",
+        "dose": "0.5 uM",
+        "n_up": 249,
+        "n_down": 245,
+        "up_down_ratio": 1.02,
+        "j_vs_aspirin": 0.027,
+        "specificity_status": "PASS_SPECIFIC",
+        "markers": {
+          "B2M": {
+            "dir": "UP",
+            "rank": 9
+          },
+          "HLA-A": {
+            "dir": "UP",
+            "rank": 32
+          },
+          "HLA-B": {
+            "dir": "UP",
+            "rank": 4
+          },
+          "IFITM1": {
+            "dir": "UP",
+            "rank": 14
+          },
+          "IFITM3": {
+            "dir": "UP",
+            "rank": 10
+          },
+          "ISG15": {
+            "dir": "UP",
+            "rank": 13
+          },
+          "IFI6": {
+            "dir": "UP",
+            "rank": 19
+          },
+          "SMAD3": {
+            "dir": "DOWN",
+            "rank": 74
+          }
+        },
+        "top5_up": [
+          "CSTB",
+          "MIF",
+          "TPT1",
+          "HLA-B",
+          "DDIT4"
+        ],
+        "top5_down": [
+          "KRT8",
+          "KRT18",
+          "MT-CO2",
+          "MT-CO1",
+          "MT-ATP6"
+        ]
+      },
+      "Dabrafenib": {
+        "drug": "Dabrafenib",
+        "drug_class": "BRAF/RAF1",
+        "dose": "0.5 uM",
+        "n_up": 251,
+        "n_down": 237,
+        "up_down_ratio": 1.06,
+        "j_vs_aspirin": 0.104,
+        "specificity_status": "PASS_SPECIFIC",
+        "markers": {
+          "B2M": {
+            "dir": "UP",
+            "rank": 13
+          },
+          "IFITM1": {
+            "dir": "DOWN",
+            "rank": 156
+          },
+          "NR4A2": {
+            "dir": "UP",
+            "rank": 44
+          }
+        },
+        "top5_up": [
+          "HOXB2",
+          "MIF",
+          "ELF3",
+          "DCBLD2",
+          "CTNNB1"
+        ],
+        "top5_down": [
+          "HSPB1",
+          "MT-ND3",
+          "GPX1",
+          "S100A4",
+          "MT-CO3"
+        ]
+      },
+      "Pitavastatin": {
+        "drug": "Pitavastatin",
+        "drug_class": "HMGCR/NR4A2",
+        "dose": "0.5 uM",
+        "n_up": 466,
+        "n_down": 25,
+        "up_down_ratio": 18.64,
+        "j_vs_aspirin": 0.066,
+        "specificity_status": "PASS_SPECIFIC",
+        "markers": {
+          "B2M": {
+            "dir": "UP",
+            "rank": 134
+          },
+          "NR4A2": {
+            "dir": "UP",
+            "rank": 191
+          },
+          "SERPINE1": {
+            "dir": "UP",
+            "rank": 38
+          },
+          "COL6A3": {
+            "dir": "UP",
+            "rank": 7
+          },
+          "NT5E": {
+            "dir": "UP",
+            "rank": 385
+          }
+        },
+        "top5_up": [
+          "AKAP12",
+          "PTPRD",
+          "P3H2",
+          "MAGI2",
+          "CDH13"
+        ],
+        "top5_down": [
+          "KRT7",
+          "S100A10",
+          "CHCHD2",
+          "HSPB1",
+          "RPL32"
+        ]
+      },
+      "Pravastatin": {
+        "drug": "Pravastatin",
+        "drug_class": "HMGCR",
+        "dose": "0.5 uM",
+        "n_up": 395,
+        "n_down": 77,
+        "up_down_ratio": 5.13,
+        "j_vs_aspirin": 0.217,
+        "specificity_status": "DISQUALIFIED_ASPIRIN_DRIFT",
+        "markers": {
+          "HLA-C": {
+            "dir": "UP",
+            "rank": 298
+          },
+          "CALR": {
+            "dir": "UP",
+            "rank": 126
+          },
+          "IFITM3": {
+            "dir": "DOWN",
+            "rank": 39
+          },
+          "NR4A2": {
+            "dir": "UP",
+            "rank": 102
+          }
+        },
+        "top5_up": [
+          "CSF2RA",
+          "HNRNPA1",
+          "PNN",
+          "SRSF1",
+          "EIF4B"
+        ],
+        "top5_down": [
+          "MT-ND3",
+          "MT-CO2",
+          "MT-ND1",
+          "MT-CO3",
+          "MT-ATP6"
+        ]
+      },
+      "Ropivacaine": {
+        "drug": "Ropivacaine",
+        "drug_class": "SCN-Amide",
+        "dose": "0.5 uM",
+        "n_up": 310,
+        "n_down": 118,
+        "up_down_ratio": 2.63,
+        "j_vs_aspirin": 0.039,
+        "specificity_status": "PASS_SPECIFIC",
+        "markers": {
+          "COL6A3": {
+            "dir": "UP",
+            "rank": 74
+          },
+          "CD274": {
+            "dir": "UP",
+            "rank": 54
+          }
+        },
+        "top5_up": [
+          "CXCL8",
+          "SCEL",
+          "AKAP12",
+          "LAMB3",
+          "F3"
+        ],
+        "top5_down": [
+          "ALDOA",
+          "RPS15",
+          "RPS2",
+          "RPS3",
+          "KRT8"
+        ]
+      },
+      "Levobupivacaine": {
+        "drug": "Levobupivacaine",
+        "drug_class": "SCN-Amide",
+        "dose": "0.5 uM",
+        "n_up": 246,
+        "n_down": 244,
+        "up_down_ratio": 1.01,
+        "j_vs_aspirin": 0.04,
+        "specificity_status": "PASS_SPECIFIC",
+        "markers": {
+          "IRF1": {
+            "dir": "DOWN",
+            "rank": 142
+          },
+          "NR4A2": {
+            "dir": "DOWN",
+            "rank": 83
+          },
+          "COL6A3": {
+            "dir": "UP",
+            "rank": 31
+          },
+          "CD274": {
+            "dir": "UP",
+            "rank": 16
+          }
+        },
+        "top5_up": [
+          "AKAP12",
+          "CXCL8",
+          "LPP",
+          "DST",
+          "GLS"
+        ],
+        "top5_down": [
+          "KRT8",
+          "RPS2",
+          "RPS3",
+          "RPS18",
+          "RPS15"
+        ]
+      },
+      "Tucatinib": {
+        "drug": "Tucatinib",
+        "drug_class": "ERBB2",
+        "dose": "0.5 uM",
+        "n_up": 247,
+        "n_down": 244,
+        "up_down_ratio": 1.01,
+        "j_vs_aspirin": 0.082,
+        "specificity_status": "PASS_SPECIFIC",
+        "markers": {
+          "HLA-B": {
+            "dir": "DOWN",
+            "rank": 237
+          },
+          "HLA-C": {
+            "dir": "DOWN",
+            "rank": 210
+          },
+          "CCND1": {
+            "dir": "DOWN",
+            "rank": 122
+          },
+          "NR4A2": {
+            "dir": "UP",
+            "rank": 142
+          },
+          "COL6A3": {
+            "dir": "UP",
+            "rank": 179
+          }
+        },
+        "top5_up": [
+          "RPS6KA3",
+          "FOXN3",
+          "RABEP1",
+          "TRIM33",
+          "PTPN14"
+        ],
+        "top5_down": [
+          "KRT7",
+          "MT-ND3",
+          "TAGLN2",
+          "KRT18",
+          "TM4SF1"
+        ]
+      },
+      "Afatinib": {
+        "drug": "Afatinib",
+        "drug_class": "EGFR/ERBB2",
+        "dose": "0.5 uM",
+        "n_up": 251,
+        "n_down": 253,
+        "up_down_ratio": 0.99,
+        "j_vs_aspirin": 0.059,
+        "specificity_status": "PASS_SPECIFIC",
+        "markers": {
+          "HLA-A": {
+            "dir": "DOWN",
+            "rank": 246
+          },
+          "HLA-B": {
+            "dir": "DOWN",
+            "rank": 181
+          },
+          "HLA-C": {
+            "dir": "DOWN",
+            "rank": 179
+          },
+          "IFITM1": {
+            "dir": "UP",
+            "rank": 23
+          },
+          "IFITM3": {
+            "dir": "UP",
+            "rank": 14
+          },
+          "CCND1": {
+            "dir": "DOWN",
+            "rank": 135
+          },
+          "COL6A3": {
+            "dir": "UP",
+            "rank": 232
+          }
+        },
+        "top5_up": [
+          "P4HA1",
+          "MBNL2",
+          "PLIN2",
+          "ARRDC3",
+          "GPRC5A"
+        ],
+        "top5_down": [
+          "KRT7",
+          "KRT18",
+          "MT-CO3",
+          "MT-CO2",
+          "MT-CO1"
+        ]
+      },
+      "Abemaciclib": {
+        "drug": "Abemaciclib",
+        "drug_class": "CDK4/6",
+        "dose": "0.5 uM",
+        "n_up": 250,
+        "n_down": 222,
+        "up_down_ratio": 1.13,
+        "j_vs_aspirin": 0.077,
+        "specificity_status": "PASS_SPECIFIC",
+        "markers": {
+          "B2M": {
+            "dir": "UP",
+            "rank": 3
+          },
+          "CALR": {
+            "dir": "UP",
+            "rank": 232
+          },
+          "NR4A2": {
+            "dir": "UP",
+            "rank": 208
+          }
+        },
+        "top5_up": [
+          "CTNNB1",
+          "MLF1",
+          "B2M",
+          "ARRDC3",
+          "ATF3"
+        ],
+        "top5_down": [
+          "KRT18",
+          "MT-ND3",
+          "MT-CO2",
+          "GPX1",
+          "MT-CO3"
+        ]
+      },
+      "Decitabine": {
+        "drug": "Decitabine",
+        "drug_class": "DNMT",
+        "dose": "0.5 uM",
+        "n_up": 282,
+        "n_down": 50,
+        "up_down_ratio": 5.64,
+        "j_vs_aspirin": 0.271,
+        "specificity_status": "DISQUALIFIED_ASPIRIN_DRIFT",
+        "markers": {
+          "CALR": {
+            "dir": "UP",
+            "rank": 22
+          },
+          "NR4A2": {
+            "dir": "UP",
+            "rank": 129
+          },
+          "CD47": {
+            "dir": "UP",
+            "rank": 83
+          }
+        },
+        "top5_up": [
+          "IGFBP3",
+          "CEBPA",
+          "KTN1",
+          "TMSB4X",
+          "VEGFA"
+        ],
+        "top5_down": [
+          "KRT7",
+          "HSPB1",
+          "MT-ND3",
+          "RPS15",
+          "RPS2"
+        ]
+      },
+      "Panobinostat": {
+        "drug": "Panobinostat",
+        "drug_class": "HDAC",
+        "dose": "0.5 uM",
+        "n_up": 248,
+        "n_down": 248,
+        "up_down_ratio": 1.0,
+        "j_vs_aspirin": 0.072,
+        "specificity_status": "PASS_SPECIFIC",
+        "markers": {
+          "HLA-A": {
+            "dir": "DOWN",
+            "rank": 204
+          },
+          "IFITM3": {
+            "dir": "DOWN",
+            "rank": 55
+          },
+          "ISG15": {
+            "dir": "DOWN",
+            "rank": 18
+          },
+          "IFI6": {
+            "dir": "DOWN",
+            "rank": 161
+          },
+          "EGR1": {
+            "dir": "DOWN",
+            "rank": 46
+          },
+          "DUSP6": {
+            "dir": "DOWN",
+            "rank": 241
+          },
+          "NT5E": {
+            "dir": "DOWN",
+            "rank": 191
+          }
+        },
+        "top5_up": [
+          "POSTN",
+          "SMYD3",
+          "MYH9",
+          "MSN",
+          "PLPP1"
+        ],
+        "top5_down": [
+          "TMSB10",
+          "RPS24",
+          "EIF1",
+          "RPL35A",
+          "RPS15"
+        ]
+      },
+      "Everolimus": {
+        "drug": "Everolimus",
+        "drug_class": "mTOR",
+        "dose": "0.5 uM",
+        "n_up": 249,
+        "n_down": 246,
+        "up_down_ratio": 1.01,
+        "j_vs_aspirin": 0.04,
+        "specificity_status": "PASS_SPECIFIC",
+        "markers": {
+          "CALR": {
+            "dir": "UP",
+            "rank": 35
+          }
+        },
+        "top5_up": [
+          "HES1",
+          "RPL17",
+          "EEF1A1",
+          "HNRNPA1",
+          "TMSB4X"
+        ],
+        "top5_down": [
+          "GPX4",
+          "GPX1",
+          "GSTP1",
+          "MT-ND3",
+          "MT-CO3"
+        ]
+      },
+      "Tofacitinib": {
+        "drug": "Tofacitinib",
+        "drug_class": "JAK1/2/3",
+        "dose": "0.5 uM",
+        "n_up": 229,
+        "n_down": 118,
+        "up_down_ratio": 1.94,
+        "j_vs_aspirin": 0.086,
+        "specificity_status": "CAVEAT_UNSTIMULATED_JAK",
+        "markers": {
+          "B2M": {
+            "dir": "UP",
+            "rank": 7
+          },
+          "HLA-A": {
+            "dir": "UP",
+            "rank": 24
+          },
+          "HLA-B": {
+            "dir": "UP",
+            "rank": 6
+          },
+          "IFITM1": {
+            "dir": "UP",
+            "rank": 1
+          },
+          "IFITM3": {
+            "dir": "UP",
+            "rank": 4
+          },
+          "ISG15": {
+            "dir": "UP",
+            "rank": 9
+          },
+          "IFI6": {
+            "dir": "UP",
+            "rank": 2
+          },
+          "DUSP6": {
+            "dir": "UP",
+            "rank": 134
+          },
+          "SERPINE1": {
+            "dir": "UP",
+            "rank": 223
+          },
+          "COL6A3": {
+            "dir": "UP",
+            "rank": 111
+          }
+        },
+        "top5_up": [
+          "IFITM1",
+          "IFI6",
+          "TXNIP",
+          "IFITM3",
+          "VEGFA"
+        ],
+        "top5_down": [
+          "KRT7",
+          "MT-CO2",
+          "RPS15",
+          "MT-CO3",
+          "MT-ND3"
+        ]
+      },
+      "Dexamethasone": {
+        "drug": "Dexamethasone",
+        "drug_class": "NR3C1",
+        "dose": "0.5 uM",
+        "n_up": 446,
+        "n_down": 43,
+        "up_down_ratio": 10.37,
+        "j_vs_aspirin": 0.126,
+        "specificity_status": "PASS_SPECIFIC",
+        "markers": {
+          "B2M": {
+            "dir": "UP",
+            "rank": 2
+          },
+          "HLA-B": {
+            "dir": "UP",
+            "rank": 357
+          },
+          "HLA-C": {
+            "dir": "UP",
+            "rank": 344
+          },
+          "CALR": {
+            "dir": "UP",
+            "rank": 207
+          },
+          "CCND1": {
+            "dir": "DOWN",
+            "rank": 36
+          },
+          "NR4A2": {
+            "dir": "UP",
+            "rank": 24
+          }
+        },
+        "top5_up": [
+          "TXNIP",
+          "B2M",
+          "TACSTD2",
+          "ELF3",
+          "NECTIN4"
+        ],
+        "top5_down": [
+          "HSPB1",
+          "MT-ND3",
+          "MT-CO2",
+          "MT-ND1",
+          "MT-CYB"
+        ]
+      },
+      "Aspirin": {
+        "drug": "Aspirin",
+        "drug_class": "PTGS1/2",
+        "dose": "0.5 uM",
+        "n_up": 243,
+        "n_down": 252,
+        "up_down_ratio": 0.96,
+        "j_vs_aspirin": 1.0,
+        "specificity_status": "NEGATIVE_CONTROL",
+        "markers": {
+          "HLA-C": {
+            "dir": "UP",
+            "rank": 13
+          },
+          "CALR": {
+            "dir": "UP",
+            "rank": 12
+          },
+          "IFITM3": {
+            "dir": "DOWN",
+            "rank": 98
+          },
+          "ISG15": {
+            "dir": "DOWN",
+            "rank": 239
+          },
+          "EGR1": {
+            "dir": "DOWN",
+            "rank": 108
+          },
+          "CD47": {
+            "dir": "DOWN",
+            "rank": 169
+          }
+        },
+        "top5_up": [
+          "KDM5C",
+          "NECTIN4",
+          "LAMC2",
+          "VEGFA",
+          "HNRNPH1"
+        ],
+        "top5_down": [
+          "MT-ND3",
+          "GPX1",
+          "MT-CO2",
+          "MT-CO3",
+          "RPS24"
+        ]
+      }
+    },
+    "HTA8_1030": {
+      "Trametinib": {
+        "drug": "Trametinib",
+        "drug_class": "MEK1/2",
+        "dose": "0.5 uM",
+        "n_up": 226,
+        "n_down": 212,
+        "up_down_ratio": 1.07,
+        "j_vs_aspirin": 0.015,
+        "specificity_status": "PASS_SPECIFIC",
+        "markers": {
+          "EGR1": {
+            "dir": "DOWN",
+            "rank": 8
+          },
+          "TGFB1": {
+            "dir": "DOWN",
+            "rank": 4
+          }
+        },
+        "top5_up": [
+          "RIPPLY3",
+          "PEBP4",
+          "RPS29",
+          "PSMG3",
+          "OCIAD2"
+        ],
+        "top5_down": [
+          "MT2A",
+          "ASPH",
+          "FOS",
+          "TGFB1",
+          "MT-ATP6"
+        ]
+      },
+      "Binimetinib": {
+        "drug": "Binimetinib",
+        "drug_class": "MEK1/2",
+        "dose": "0.5 uM",
+        "n_up": 256,
+        "n_down": 239,
+        "up_down_ratio": 1.07,
+        "j_vs_aspirin": 0.027,
+        "specificity_status": "PASS_SPECIFIC",
+        "markers": {
+          "HLA-C": {
+            "dir": "DOWN",
+            "rank": 94
+          },
+          "IFITM1": {
+            "dir": "UP",
+            "rank": 110
+          },
+          "IFITM3": {
+            "dir": "UP",
+            "rank": 78
+          },
+          "SMAD3": {
+            "dir": "DOWN",
+            "rank": 121
+          },
+          "VIM": {
+            "dir": "UP",
+            "rank": 184
+          }
+        },
+        "top5_up": [
+          "MT-ND4",
+          "MT-ND5",
+          "MT-ATP8",
+          "MT-CYB",
+          "MT-ND4L"
+        ],
+        "top5_down": [
+          "RNASE1",
+          "CEACAM6",
+          "LY6E",
+          "KRT7",
+          "MET"
+        ]
+      },
+      "Dabrafenib": {
+        "drug": "Dabrafenib",
+        "drug_class": "BRAF/RAF1",
+        "dose": "0.5 uM",
+        "n_up": 383,
+        "n_down": 117,
+        "up_down_ratio": 3.27,
+        "j_vs_aspirin": 0.104,
+        "specificity_status": "PASS_SPECIFIC",
+        "markers": {
+          "CALR": {
+            "dir": "UP",
+            "rank": 120
+          },
+          "IFITM3": {
+            "dir": "DOWN",
+            "rank": 20
+          },
+          "ISG15": {
+            "dir": "DOWN",
+            "rank": 26
+          },
+          "NR4A2": {
+            "dir": "UP",
+            "rank": 112
+          }
+        },
+        "top5_up": [
+          "BHLHE40",
+          "PLEC",
+          "TIMP1",
+          "CTSB",
+          "PSAP"
+        ],
+        "top5_down": [
+          "CEACAM6",
+          "MT-ATP6",
+          "MT-ND3",
+          "MT-CO3",
+          "MT-ND1"
+        ]
+      },
+      "Pitavastatin": {
+        "drug": "Pitavastatin",
+        "drug_class": "HMGCR/NR4A2",
+        "dose": "0.5 uM",
+        "n_up": 233,
+        "n_down": 209,
+        "up_down_ratio": 1.11,
+        "j_vs_aspirin": 0.066,
+        "specificity_status": "PASS_SPECIFIC",
+        "markers": {
+          "B2M": {
+            "dir": "UP",
+            "rank": 129
+          },
+          "CCND1": {
+            "dir": "DOWN",
+            "rank": 185
+          },
+          "NR4A2": {
+            "dir": "UP",
+            "rank": 170
+          },
+          "DUSP6": {
+            "dir": "UP",
+            "rank": 126
+          },
+          "SERPINE1": {
+            "dir": "UP",
+            "rank": 55
+          },
+          "COL6A3": {
+            "dir": "UP",
+            "rank": 10
+          }
+        },
+        "top5_up": [
+          "PTPRD",
+          "P3H2",
+          "DSP",
+          "MSN",
+          "AKAP12"
+        ],
+        "top5_down": [
+          "MT-ND1",
+          "KRT7",
+          "MT-CO3",
+          "MT-ND3",
+          "MT-CO1"
+        ]
+      },
+      "Pravastatin": {
+        "drug": "Pravastatin",
+        "drug_class": "HMGCR",
+        "dose": "0.5 uM",
+        "n_up": 318,
+        "n_down": 16,
+        "up_down_ratio": 19.88,
+        "j_vs_aspirin": 0.217,
+        "specificity_status": "DISQUALIFIED_ASPIRIN_DRIFT",
+        "markers": {
+          "CALR": {
+            "dir": "UP",
+            "rank": 90
+          },
+          "IFITM3": {
+            "dir": "DOWN",
+            "rank": 11
+          },
+          "NR4A2": {
+            "dir": "UP",
+            "rank": 122
+          },
+          "SMAD3": {
+            "dir": "UP",
+            "rank": 270
+          }
+        },
+        "top5_up": [
+          "APLP2",
+          "CHD2",
+          "MYH9",
+          "TNIP1",
+          "HNRNPA2B1"
+        ],
+        "top5_down": [
+          "MT-ND3",
+          "MT-CYB",
+          "MT-CO2",
+          "MT-ATP6",
+          "MT-ND2"
+        ]
+      },
+      "Ropivacaine": {
+        "drug": "Ropivacaine",
+        "drug_class": "SCN-Amide",
+        "dose": "0.5 uM",
+        "n_up": 304,
+        "n_down": 113,
+        "up_down_ratio": 2.69,
+        "j_vs_aspirin": 0.039,
+        "specificity_status": "PASS_SPECIFIC",
+        "markers": {
+          "IRF1": {
+            "dir": "DOWN",
+            "rank": 109
+          },
+          "COL6A3": {
+            "dir": "UP",
+            "rank": 10
+          },
+          "CD274": {
+            "dir": "UP",
+            "rank": 137
+          }
+        },
+        "top5_up": [
+          "CXCL8",
+          "MCTP2",
+          "AKAP12",
+          "F3",
+          "NR3C2"
+        ],
+        "top5_down": [
+          "HSPA1A",
+          "RPS2",
+          "ALDOA",
+          "RPS14",
+          "RPS18"
+        ]
+      },
+      "Levobupivacaine": {
+        "drug": "Levobupivacaine",
+        "drug_class": "SCN-Amide",
+        "dose": "0.5 uM",
+        "n_up": 310,
+        "n_down": 118,
+        "up_down_ratio": 2.63,
+        "j_vs_aspirin": 0.04,
+        "specificity_status": "PASS_SPECIFIC",
+        "markers": {
+          "NR4A2": {
+            "dir": "DOWN",
+            "rank": 92
+          },
+          "COL6A3": {
+            "dir": "UP",
+            "rank": 12
+          },
+          "CD274": {
+            "dir": "UP",
+            "rank": 69
+          }
+        },
+        "top5_up": [
+          "CXCL8",
+          "SOX4",
+          "TPM4",
+          "AKAP12",
+          "MYH9"
+        ],
+        "top5_down": [
+          "HSPA1A",
+          "RPS2",
+          "RPS27",
+          "RPS15",
+          "MT-CO3"
+        ]
+      },
+      "Tucatinib": {
+        "drug": "Tucatinib",
+        "drug_class": "ERBB2",
+        "dose": "0.5 uM",
+        "n_up": 252,
+        "n_down": 243,
+        "up_down_ratio": 1.04,
+        "j_vs_aspirin": 0.082,
+        "specificity_status": "PASS_SPECIFIC",
+        "markers": {
+          "HLA-B": {
+            "dir": "DOWN",
+            "rank": 227
+          },
+          "IFITM3": {
+            "dir": "DOWN",
+            "rank": 20
+          },
+          "CCND1": {
+            "dir": "DOWN",
+            "rank": 133
+          },
+          "COL6A3": {
+            "dir": "UP",
+            "rank": 195
+          }
+        },
+        "top5_up": [
+          "CXCL8",
+          "BIRC3",
+          "TCIM",
+          "CXCL2",
+          "CXCL3"
+        ],
+        "top5_down": [
+          "MT-ND2",
+          "KRT7",
+          "MT-ND3",
+          "MT-ATP6",
+          "MT-ND1"
+        ]
+      },
+      "Afatinib": {
+        "drug": "Afatinib",
+        "drug_class": "EGFR/ERBB2",
+        "dose": "0.5 uM",
+        "n_up": 252,
+        "n_down": 252,
+        "up_down_ratio": 1.0,
+        "j_vs_aspirin": 0.059,
+        "specificity_status": "PASS_SPECIFIC",
+        "markers": {
+          "IFITM1": {
+            "dir": "UP",
+            "rank": 21
+          },
+          "ISG15": {
+            "dir": "UP",
+            "rank": 41
+          },
+          "CCND1": {
+            "dir": "DOWN",
+            "rank": 52
+          },
+          "IDO1": {
+            "dir": "DOWN",
+            "rank": 169
+          }
+        },
+        "top5_up": [
+          "SOX4",
+          "BHLHE40",
+          "HES1",
+          "DDIT4",
+          "ELF3"
+        ],
+        "top5_down": [
+          "MT-ND2",
+          "MT-ATP6",
+          "MT-CO3",
+          "MT-CO2",
+          "MT-CYB"
+        ]
+      },
+      "Abemaciclib": {
+        "drug": "Abemaciclib",
+        "drug_class": "CDK4/6",
+        "dose": "0.5 uM",
+        "n_up": 247,
+        "n_down": 219,
+        "up_down_ratio": 1.13,
+        "j_vs_aspirin": 0.077,
+        "specificity_status": "PASS_SPECIFIC",
+        "markers": {
+          "IRF1": {
+            "dir": "UP",
+            "rank": 240
+          }
+        },
+        "top5_up": [
+          "BHLHE40",
+          "TARS1",
+          "HNRNPH1",
+          "BRD2",
+          "DDIT4"
+        ],
+        "top5_down": [
+          "MT-ND2",
+          "MT-ND3",
+          "MT-ATP6",
+          "MT-CYB",
+          "MT-CO3"
+        ]
+      },
+      "Decitabine": {
+        "drug": "Decitabine",
+        "drug_class": "DNMT",
+        "dose": "0.5 uM",
+        "n_up": 377,
+        "n_down": 76,
+        "up_down_ratio": 4.96,
+        "j_vs_aspirin": 0.271,
+        "specificity_status": "DISQUALIFIED_ASPIRIN_DRIFT",
+        "markers": {
+          "HLA-C": {
+            "dir": "UP",
+            "rank": 347
+          },
+          "CALR": {
+            "dir": "UP",
+            "rank": 2
+          },
+          "IFITM3": {
+            "dir": "DOWN",
+            "rank": 23
+          },
+          "NR4A2": {
+            "dir": "UP",
+            "rank": 280
+          },
+          "EGR1": {
+            "dir": "DOWN",
+            "rank": 66
+          }
+        },
+        "top5_up": [
+          "HNRNPH1",
+          "CALR",
+          "HSPA8",
+          "RPL3",
+          "MYH9"
+        ],
+        "top5_down": [
+          "MDK",
+          "MT-CO2",
+          "MT-CYB",
+          "MT-ND3",
+          "MT-ND2"
+        ]
+      },
+      "Panobinostat": {
+        "drug": "Panobinostat",
+        "drug_class": "HDAC",
+        "dose": "0.5 uM",
+        "n_up": 246,
+        "n_down": 240,
+        "up_down_ratio": 1.02,
+        "j_vs_aspirin": 0.072,
+        "specificity_status": "PASS_SPECIFIC",
+        "markers": {
+          "HLA-A": {
+            "dir": "DOWN",
+            "rank": 143
+          },
+          "HLA-B": {
+            "dir": "DOWN",
+            "rank": 156
+          },
+          "HLA-C": {
+            "dir": "DOWN",
+            "rank": 67
+          },
+          "IFITM1": {
+            "dir": "DOWN",
+            "rank": 137
+          },
+          "IFITM3": {
+            "dir": "DOWN",
+            "rank": 14
+          },
+          "ISG15": {
+            "dir": "DOWN",
+            "rank": 20
+          },
+          "IFI6": {
+            "dir": "DOWN",
+            "rank": 79
+          },
+          "EGR1": {
+            "dir": "DOWN",
+            "rank": 32
+          }
+        },
+        "top5_up": [
+          "AREG",
+          "HSPA8",
+          "PLPP1",
+          "PPP2R5E",
+          "XPR1"
+        ],
+        "top5_down": [
+          "MT-ND2",
+          "MT-ATP6",
+          "MT-ND4",
+          "MT-CYB",
+          "MT-CO3"
+        ]
+      },
+      "Everolimus": {
+        "drug": "Everolimus",
+        "drug_class": "mTOR",
+        "dose": "0.5 uM",
+        "n_up": 244,
+        "n_down": 224,
+        "up_down_ratio": 1.09,
+        "j_vs_aspirin": 0.04,
+        "specificity_status": "PASS_SPECIFIC",
+        "markers": {
+          "CD274": {
+            "dir": "DOWN",
+            "rank": 146
+          }
+        },
+        "top5_up": [
+          "PSMG3",
+          "GATD1",
+          "PEX6",
+          "RIPOR1",
+          "IRAG1"
+        ],
+        "top5_down": [
+          "MT-ND2",
+          "GSTP1",
+          "MT-CO3",
+          "MT-ND1",
+          "MT-ND3"
+        ]
+      },
+      "Tofacitinib": {
+        "drug": "Tofacitinib",
+        "drug_class": "JAK1/2/3",
+        "dose": "0.5 uM",
+        "n_up": 256,
+        "n_down": 253,
+        "up_down_ratio": 1.01,
+        "j_vs_aspirin": 0.086,
+        "specificity_status": "CAVEAT_UNSTIMULATED_JAK",
+        "markers": {
+          "B2M": {
+            "dir": "UP",
+            "rank": 249
+          },
+          "IFITM1": {
+            "dir": "UP",
+            "rank": 1
+          },
+          "CCND1": {
+            "dir": "DOWN",
+            "rank": 186
+          },
+          "COL6A3": {
+            "dir": "UP",
+            "rank": 18
+          }
+        },
+        "top5_up": [
+          "IFITM1",
+          "VEGFA",
+          "PLEKHA4",
+          "HNRNPH1",
+          "BNIP3L"
+        ],
+        "top5_down": [
+          "MT-ATP6",
+          "MT-ND1",
+          "KRT7",
+          "MT-ND2",
+          "MT-ND3"
+        ]
+      },
+      "Dexamethasone": {
+        "drug": "Dexamethasone",
+        "drug_class": "NR3C1",
+        "dose": "0.5 uM",
+        "n_up": 248,
+        "n_down": 248,
+        "up_down_ratio": 1.0,
+        "j_vs_aspirin": 0.126,
+        "specificity_status": "PASS_SPECIFIC",
+        "markers": {
+          "IFITM3": {
+            "dir": "DOWN",
+            "rank": 93
+          },
+          "CCND1": {
+            "dir": "DOWN",
+            "rank": 162
+          },
+          "NR4A2": {
+            "dir": "UP",
+            "rank": 6
+          }
+        },
+        "top5_up": [
+          "DCBLD2",
+          "SLC38A2",
+          "MT-ATP8",
+          "AREG",
+          "SLC2A3"
+        ],
+        "top5_down": [
+          "HSPB1",
+          "FTH1",
+          "MT-ATP6",
+          "MT-ND3",
+          "TKT"
+        ]
+      },
+      "Aspirin": {
+        "drug": "Aspirin",
+        "drug_class": "PTGS1/2",
+        "dose": "0.5 uM",
+        "n_up": 248,
+        "n_down": 250,
+        "up_down_ratio": 0.99,
+        "j_vs_aspirin": 1.0,
+        "specificity_status": "NEGATIVE_CONTROL",
+        "markers": {
+          "HLA-C": {
+            "dir": "UP",
+            "rank": 107
+          },
+          "CALR": {
+            "dir": "UP",
+            "rank": 11
+          },
+          "IFITM3": {
+            "dir": "DOWN",
+            "rank": 13
+          },
+          "ISG15": {
+            "dir": "DOWN",
+            "rank": 23
+          },
+          "CD47": {
+            "dir": "DOWN",
+            "rank": 245
+          }
+        },
+        "top5_up": [
+          "BHLHE40",
+          "PLEC",
+          "VEGFA",
+          "NECTIN4",
+          "EEF2"
+        ],
+        "top5_down": [
+          "MT-ATP6",
+          "MT-ND2",
+          "MT-CO2",
+          "MT-ND3",
+          "MT-CO3"
+        ]
+      }
+    },
+    "HTA8_1023": {
+      "Trametinib": {
+        "drug": "Trametinib",
+        "drug_class": "MEK1/2",
+        "dose": "0.5 uM",
+        "n_up": 236,
+        "n_down": 211,
+        "up_down_ratio": 1.12,
+        "j_vs_aspirin": 0.015,
+        "specificity_status": "PASS_SPECIFIC",
+        "markers": {
+          "EGR1": {
+            "dir": "DOWN",
+            "rank": 8
+          },
+          "TGFB1": {
+            "dir": "DOWN",
+            "rank": 33
+          }
+        },
+        "top5_up": [
+          "CACNG2",
+          "RCAN3",
+          "PEBP4",
+          "HES1",
+          "ARMH1"
+        ],
+        "top5_down": [
+          "FOSB",
+          "FOS",
+          "MT-ND5",
+          "MIDN",
+          "LRRFIP1"
+        ]
+      },
+      "Binimetinib": {
+        "drug": "Binimetinib",
+        "drug_class": "MEK1/2",
+        "dose": "0.5 uM",
+        "n_up": 256,
+        "n_down": 240,
+        "up_down_ratio": 1.07,
+        "j_vs_aspirin": 0.027,
+        "specificity_status": "PASS_SPECIFIC",
+        "markers": {
+          "B2M": {
+            "dir": "UP",
+            "rank": 21
+          },
+          "HLA-A": {
+            "dir": "UP",
+            "rank": 12
+          },
+          "HLA-B": {
+            "dir": "UP",
+            "rank": 6
+          },
+          "HLA-E": {
+            "dir": "UP",
+            "rank": 56
+          },
+          "IFITM1": {
+            "dir": "UP",
+            "rank": 7
+          },
+          "IFITM3": {
+            "dir": "UP",
+            "rank": 9
+          },
+          "ISG15": {
+            "dir": "UP",
+            "rank": 4
+          },
+          "IFI6": {
+            "dir": "UP",
+            "rank": 3
+          },
+          "SMAD3": {
+            "dir": "DOWN",
+            "rank": 92
+          },
+          "VIM": {
+            "dir": "UP",
+            "rank": 38
+          }
+        },
+        "top5_up": [
+          "FTL",
+          "FTH1",
+          "IFI6",
+          "ISG15",
+          "MIF"
+        ],
+        "top5_down": [
+          "MT-ND1",
+          "MT-ATP6",
+          "MT-CO1",
+          "CEACAM6",
+          "MT-CYB"
+        ]
+      },
+      "Dabrafenib": {
+        "drug": "Dabrafenib",
+        "drug_class": "BRAF/RAF1",
+        "dose": "0.5 uM",
+        "n_up": 415,
+        "n_down": 76,
+        "up_down_ratio": 5.46,
+        "j_vs_aspirin": 0.104,
+        "specificity_status": "PASS_SPECIFIC",
+        "markers": {
+          "IFITM3": {
+            "dir": "DOWN",
+            "rank": 35
+          }
+        },
+        "top5_up": [
+          "BHLHE40",
+          "DCBLD2",
+          "VEGFA",
+          "PABPN1",
+          "PLEC"
+        ],
+        "top5_down": [
+          "CEACAM6",
+          "MT-ND3",
+          "MT-ATP6",
+          "MT-ND1",
+          "MT-CO3"
+        ]
+      },
+      "Pitavastatin": {
+        "drug": "Pitavastatin",
+        "drug_class": "HMGCR/NR4A2",
+        "dose": "0.5 uM",
+        "n_up": 235,
+        "n_down": 210,
+        "up_down_ratio": 1.12,
+        "j_vs_aspirin": 0.066,
+        "specificity_status": "PASS_SPECIFIC",
+        "markers": {
+          "B2M": {
+            "dir": "UP",
+            "rank": 29
+          },
+          "NR4A2": {
+            "dir": "UP",
+            "rank": 232
+          },
+          "DUSP6": {
+            "dir": "UP",
+            "rank": 211
+          },
+          "SERPINE1": {
+            "dir": "UP",
+            "rank": 1
+          },
+          "COL6A3": {
+            "dir": "UP",
+            "rank": 17
+          }
+        },
+        "top5_up": [
+          "SERPINE1",
+          "PTPRD",
+          "P3H2",
+          "DSP",
+          "MYH9"
+        ],
+        "top5_down": [
+          "MT-ND1",
+          "MT-CO1",
+          "MT-CO3",
+          "MT-CO2",
+          "KRT7"
+        ]
+      },
+      "Pravastatin": {
+        "drug": "Pravastatin",
+        "drug_class": "HMGCR",
+        "dose": "0.5 uM",
+        "n_up": 365,
+        "n_down": 118,
+        "up_down_ratio": 3.09,
+        "j_vs_aspirin": 0.217,
+        "specificity_status": "DISQUALIFIED_ASPIRIN_DRIFT",
+        "markers": {
+          "CALR": {
+            "dir": "UP",
+            "rank": 63
+          },
+          "IFITM3": {
+            "dir": "DOWN",
+            "rank": 17
+          },
+          "ISG15": {
+            "dir": "DOWN",
+            "rank": 93
+          },
+          "NR4A2": {
+            "dir": "UP",
+            "rank": 178
+          },
+          "SMAD3": {
+            "dir": "UP",
+            "rank": 349
+          }
+        },
+        "top5_up": [
+          "PLEC",
+          "TNKS1BP1",
+          "MYH9",
+          "TNIP1",
+          "APLP2"
+        ],
+        "top5_down": [
+          "MT-ND1",
+          "MT-ND3",
+          "MT-CO3",
+          "MT-CYB",
+          "MT-ND4"
+        ]
+      },
+      "Ropivacaine": {
+        "drug": "Ropivacaine",
+        "drug_class": "SCN-Amide",
+        "dose": "0.5 uM",
+        "n_up": 235,
+        "n_down": 249,
+        "up_down_ratio": 0.94,
+        "j_vs_aspirin": 0.039,
+        "specificity_status": "PASS_SPECIFIC",
+        "markers": {
+          "IRF1": {
+            "dir": "DOWN",
+            "rank": 211
+          },
+          "NR4A2": {
+            "dir": "DOWN",
+            "rank": 94
+          },
+          "COL6A3": {
+            "dir": "UP",
+            "rank": 38
+          },
+          "CD274": {
+            "dir": "UP",
+            "rank": 78
+          }
+        },
+        "top5_up": [
+          "SEMA3B",
+          "KCNQ5",
+          "ITGB1",
+          "DST",
+          "CD151"
+        ],
+        "top5_down": [
+          "MT-ND1",
+          "MT-CO1",
+          "MT-CO3",
+          "MT-CYB",
+          "NPC2"
+        ]
+      },
+      "Levobupivacaine": {
+        "drug": "Levobupivacaine",
+        "drug_class": "SCN-Amide",
+        "dose": "0.5 uM",
+        "n_up": 321,
+        "n_down": 112,
+        "up_down_ratio": 2.87,
+        "j_vs_aspirin": 0.04,
+        "specificity_status": "PASS_SPECIFIC",
+        "markers": {
+          "NR4A2": {
+            "dir": "DOWN",
+            "rank": 36
+          },
+          "COL6A3": {
+            "dir": "UP",
+            "rank": 70
+          },
+          "CD274": {
+            "dir": "UP",
+            "rank": 50
+          }
+        },
+        "top5_up": [
+          "DCBLD2",
+          "DST",
+          "TPM4",
+          "LPP",
+          "ELK3"
+        ],
+        "top5_down": [
+          "MT-ND1",
+          "MT-CO3",
+          "MT-CYB",
+          "MT-CO1",
+          "RPS2"
+        ]
+      },
+      "Tucatinib": {
+        "drug": "Tucatinib",
+        "drug_class": "ERBB2",
+        "dose": "0.5 uM",
+        "n_up": 227,
+        "n_down": 43,
+        "up_down_ratio": 5.28,
+        "j_vs_aspirin": 0.082,
+        "specificity_status": "PASS_SPECIFIC",
+        "markers": {
+          "EGR1": {
+            "dir": "DOWN",
+            "rank": 27
+          },
+          "DUSP6": {
+            "dir": "DOWN",
+            "rank": 41
+          },
+          "VIM": {
+            "dir": "UP",
+            "rank": 217
+          }
+        },
+        "top5_up": [
+          "ROBO2",
+          "FLT3",
+          "ADAM33",
+          "COG4",
+          "NOS1"
+        ],
+        "top5_down": [
+          "MT-ND1",
+          "MT-CO3",
+          "MT-ND3",
+          "MT-ND2",
+          "MT-CYB"
+        ]
+      },
+      "Afatinib": {
+        "drug": "Afatinib",
+        "drug_class": "EGFR/ERBB2",
+        "dose": "0.5 uM",
+        "n_up": 254,
+        "n_down": 243,
+        "up_down_ratio": 1.05,
+        "j_vs_aspirin": 0.059,
+        "specificity_status": "PASS_SPECIFIC",
+        "markers": {
+          "B2M": {
+            "dir": "UP",
+            "rank": 17
+          },
+          "HLA-A": {
+            "dir": "UP",
+            "rank": 14
+          },
+          "HLA-B": {
+            "dir": "UP",
+            "rank": 10
+          },
+          "HLA-E": {
+            "dir": "UP",
+            "rank": 12
+          },
+          "IFITM1": {
+            "dir": "UP",
+            "rank": 2
+          },
+          "IFITM3": {
+            "dir": "UP",
+            "rank": 9
+          },
+          "ISG15": {
+            "dir": "UP",
+            "rank": 1
+          },
+          "IFI6": {
+            "dir": "UP",
+            "rank": 3
+          },
+          "VIM": {
+            "dir": "UP",
+            "rank": 174
+          },
+          "CD47": {
+            "dir": "UP",
+            "rank": 37
+          }
+        },
+        "top5_up": [
+          "ISG15",
+          "IFITM1",
+          "IFI6",
+          "C15ORF48",
+          "CTSB"
+        ],
+        "top5_down": [
+          "MT-CO3",
+          "MT-CO1",
+          "MT-ATP6",
+          "MT-ND1",
+          "MT-CYB"
+        ]
+      },
+      "Abemaciclib": {
+        "drug": "Abemaciclib",
+        "drug_class": "CDK4/6",
+        "dose": "0.5 uM",
+        "n_up": 254,
+        "n_down": 244,
+        "up_down_ratio": 1.04,
+        "j_vs_aspirin": 0.077,
+        "specificity_status": "PASS_SPECIFIC",
+        "markers": {
+          "B2M": {
+            "dir": "UP",
+            "rank": 224
+          },
+          "CALR": {
+            "dir": "UP",
+            "rank": 4
+          }
+        },
+        "top5_up": [
+          "PSAP",
+          "CTSB",
+          "FTL",
+          "CALR",
+          "BRD2"
+        ],
+        "top5_down": [
+          "MT-CO3",
+          "MT-ND1",
+          "MT-CYB",
+          "MT-ND2",
+          "MT-ND3"
+        ]
+      },
+      "Decitabine": {
+        "drug": "Decitabine",
+        "drug_class": "DNMT",
+        "dose": "0.5 uM",
+        "n_up": 385,
+        "n_down": 98,
+        "up_down_ratio": 3.93,
+        "j_vs_aspirin": 0.271,
+        "specificity_status": "DISQUALIFIED_ASPIRIN_DRIFT",
+        "markers": {
+          "HLA-C": {
+            "dir": "UP",
+            "rank": 145
+          },
+          "CALR": {
+            "dir": "UP",
+            "rank": 1
+          },
+          "IFITM3": {
+            "dir": "DOWN",
+            "rank": 33
+          },
+          "ISG15": {
+            "dir": "DOWN",
+            "rank": 89
+          },
+          "EGR1": {
+            "dir": "DOWN",
+            "rank": 56
+          }
+        },
+        "top5_up": [
+          "CALR",
+          "VEGFA",
+          "PSAP",
+          "PLEC",
+          "COL6A1"
+        ],
+        "top5_down": [
+          "MT-CO3",
+          "MT-ND1",
+          "MT-ND4",
+          "MT-CYB",
+          "MT-ND3"
+        ]
+      },
+      "Panobinostat": {
+        "drug": "Panobinostat",
+        "drug_class": "HDAC",
+        "dose": "0.5 uM",
+        "n_up": 243,
+        "n_down": 251,
+        "up_down_ratio": 0.97,
+        "j_vs_aspirin": 0.072,
+        "specificity_status": "PASS_SPECIFIC",
+        "markers": {
+          "HLA-A": {
+            "dir": "DOWN",
+            "rank": 231
+          },
+          "HLA-C": {
+            "dir": "DOWN",
+            "rank": 234
+          },
+          "IFITM3": {
+            "dir": "DOWN",
+            "rank": 65
+          },
+          "ISG15": {
+            "dir": "DOWN",
+            "rank": 164
+          },
+          "EGR1": {
+            "dir": "DOWN",
+            "rank": 18
+          }
+        },
+        "top5_up": [
+          "PSMG3",
+          "NUDC",
+          "BRF1",
+          "ANGEL1",
+          "PFDN2"
+        ],
+        "top5_down": [
+          "FOSB",
+          "SLC34A2",
+          "KLF6",
+          "WFDC2",
+          "MT-ND1"
+        ]
+      },
+      "Everolimus": {
+        "drug": "Everolimus",
+        "drug_class": "mTOR",
+        "dose": "0.5 uM",
+        "n_up": 240,
+        "n_down": 240,
+        "up_down_ratio": 1.0,
+        "j_vs_aspirin": 0.04,
+        "specificity_status": "PASS_SPECIFIC",
+        "markers": {
+          "CD274": {
+            "dir": "DOWN",
+            "rank": 189
+          }
+        },
+        "top5_up": [
+          "PSAP",
+          "GATD1",
+          "EEF1A1",
+          "PHLDA2",
+          "RPL35A"
+        ],
+        "top5_down": [
+          "IL6",
+          "ARHGDIA",
+          "RPL28",
+          "ARHGAP20",
+          "DESI1"
+        ]
+      },
+      "Tofacitinib": {
+        "drug": "Tofacitinib",
+        "drug_class": "JAK1/2/3",
+        "dose": "0.5 uM",
+        "n_up": 255,
+        "n_down": 242,
+        "up_down_ratio": 1.05,
+        "j_vs_aspirin": 0.086,
+        "specificity_status": "CAVEAT_UNSTIMULATED_JAK",
+        "markers": {
+          "B2M": {
+            "dir": "UP",
+            "rank": 47
+          },
+          "HLA-A": {
+            "dir": "UP",
+            "rank": 30
+          },
+          "HLA-B": {
+            "dir": "UP",
+            "rank": 15
+          },
+          "HLA-C": {
+            "dir": "DOWN",
+            "rank": 133
+          },
+          "CALR": {
+            "dir": "UP",
+            "rank": 18
+          },
+          "IFITM1": {
+            "dir": "UP",
+            "rank": 3
+          },
+          "IFITM3": {
+            "dir": "UP",
+            "rank": 23
+          },
+          "ISG15": {
+            "dir": "UP",
+            "rank": 32
+          },
+          "IFI6": {
+            "dir": "UP",
+            "rank": 16
+          },
+          "CCND1": {
+            "dir": "DOWN",
+            "rank": 168
+          },
+          "EGR1": {
+            "dir": "DOWN",
+            "rank": 14
+          },
+          "DUSP6": {
+            "dir": "UP",
+            "rank": 84
+          }
+        },
+        "top5_up": [
+          "AKAP12",
+          "FTL",
+          "IFITM1",
+          "VEGFA",
+          "LDHA"
+        ],
+        "top5_down": [
+          "MT-ND1",
+          "MT-ATP6",
+          "MT-CO3",
+          "MT-ND3",
+          "MT-CYB"
+        ]
+      },
+      "Dexamethasone": {
+        "drug": "Dexamethasone",
+        "drug_class": "NR3C1",
+        "dose": "0.5 uM",
+        "n_up": 384,
+        "n_down": 117,
+        "up_down_ratio": 3.28,
+        "j_vs_aspirin": 0.126,
+        "specificity_status": "PASS_SPECIFIC",
+        "markers": {
+          "HLA-C": {
+            "dir": "UP",
+            "rank": 48
+          },
+          "IFITM3": {
+            "dir": "DOWN",
+            "rank": 34
+          }
+        },
+        "top5_up": [
+          "IGF2",
+          "VEGFA",
+          "PEG3",
+          "SLC2A3",
+          "SLC38A1"
+        ],
+        "top5_down": [
+          "MT-ATP6",
+          "MT-ND1",
+          "MT-ND3",
+          "MT-CO3",
+          "MT-CO1"
+        ]
+      },
+      "Aspirin": {
+        "drug": "Aspirin",
+        "drug_class": "PTGS1/2",
+        "dose": "0.5 uM",
+        "n_up": 248,
+        "n_down": 251,
+        "up_down_ratio": 0.99,
+        "j_vs_aspirin": 1.0,
+        "specificity_status": "NEGATIVE_CONTROL",
+        "markers": {
+          "HLA-B": {
+            "dir": "UP",
+            "rank": 5
+          },
+          "HLA-C": {
+            "dir": "UP",
+            "rank": 14
+          },
+          "CALR": {
+            "dir": "UP",
+            "rank": 8
+          },
+          "IFITM3": {
+            "dir": "DOWN",
+            "rank": 40
+          },
+          "ISG15": {
+            "dir": "DOWN",
+            "rank": 167
+          },
+          "EGR1": {
+            "dir": "DOWN",
+            "rank": 123
+          }
+        },
+        "top5_up": [
+          "NECTIN4",
+          "VEGFA",
+          "HNRNPH1",
+          "PPP1R15A",
+          "HLA-B"
+        ],
+        "top5_down": [
+          "MT-ND1",
+          "MT-CO3",
+          "MT-CYB",
+          "MT-ND3",
+          "MT-ATP6"
+        ]
+      }
+    },
+    "HTA8_1016": {
+      "Trametinib": {
+        "drug": "Trametinib",
+        "drug_class": "MEK1/2",
+        "dose": "0.5 uM",
+        "n_up": 213,
+        "n_down": 214,
+        "up_down_ratio": 1.0,
+        "j_vs_aspirin": 0.015,
+        "specificity_status": "PASS_SPECIFIC",
+        "markers": {
+          "EGR1": {
+            "dir": "DOWN",
+            "rank": 67
+          },
+          "TGFB1": {
+            "dir": "DOWN",
+            "rank": 205
+          }
+        },
+        "top5_up": [
+          "RIPPLY3",
+          "PSMG3",
+          "PEBP4",
+          "NOS1",
+          "ZC3H3"
+        ],
+        "top5_down": [
+          "MT2A",
+          "ALDOA",
+          "TIMP1",
+          "ITGA2",
+          "FOSB"
+        ]
+      },
+      "Binimetinib": {
+        "drug": "Binimetinib",
+        "drug_class": "MEK1/2",
+        "dose": "0.5 uM",
+        "n_up": 256,
+        "n_down": 241,
+        "up_down_ratio": 1.06,
+        "j_vs_aspirin": 0.027,
+        "specificity_status": "PASS_SPECIFIC",
+        "markers": {
+          "HLA-C": {
+            "dir": "DOWN",
+            "rank": 52
+          },
+          "IFITM1": {
+            "dir": "UP",
+            "rank": 150
+          },
+          "IFITM3": {
+            "dir": "UP",
+            "rank": 152
+          },
+          "ISG15": {
+            "dir": "UP",
+            "rank": 76
+          },
+          "SMAD3": {
+            "dir": "DOWN",
+            "rank": 99
+          },
+          "VIM": {
+            "dir": "UP",
+            "rank": 124
+          }
+        },
+        "top5_up": [
+          "HES1",
+          "MIF",
+          "RPS13",
+          "RPS23",
+          "RPS12"
+        ],
+        "top5_down": [
+          "SFTPC",
+          "APLP2",
+          "MT-ND1",
+          "MT-ATP6",
+          "MT-ND2"
+        ]
+      },
+      "Dabrafenib": {
+        "drug": "Dabrafenib",
+        "drug_class": "BRAF/RAF1",
+        "dose": "0.5 uM",
+        "n_up": 251,
+        "n_down": 250,
+        "up_down_ratio": 1.0,
+        "j_vs_aspirin": 0.104,
+        "specificity_status": "PASS_SPECIFIC",
+        "markers": {
+          "IFITM3": {
+            "dir": "DOWN",
+            "rank": 6
+          }
+        },
+        "top5_up": [
+          "DCBLD2",
+          "ANXA13",
+          "NOS1",
+          "KLK4",
+          "HES1"
+        ],
+        "top5_down": [
+          "CEACAM6",
+          "KRT18",
+          "S100A10",
+          "APLP2",
+          "ALDOA"
+        ]
+      },
+      "Pitavastatin": {
+        "drug": "Pitavastatin",
+        "drug_class": "HMGCR/NR4A2",
+        "dose": "0.5 uM",
+        "n_up": 236,
+        "n_down": 214,
+        "up_down_ratio": 1.1,
+        "j_vs_aspirin": 0.066,
+        "specificity_status": "PASS_SPECIFIC",
+        "markers": {
+          "B2M": {
+            "dir": "UP",
+            "rank": 43
+          },
+          "CCND1": {
+            "dir": "DOWN",
+            "rank": 121
+          },
+          "NR4A2": {
+            "dir": "UP",
+            "rank": 136
+          },
+          "SERPINE1": {
+            "dir": "UP",
+            "rank": 95
+          },
+          "COL6A3": {
+            "dir": "UP",
+            "rank": 59
+          }
+        },
+        "top5_up": [
+          "RPS12",
+          "RPL36A",
+          "RPS27",
+          "RPS19",
+          "EEF1A1"
+        ],
+        "top5_down": [
+          "SLC34A2",
+          "MT-ND1",
+          "S100A10",
+          "MT-CO1",
+          "MT-CO2"
+        ]
+      },
+      "Pravastatin": {
+        "drug": "Pravastatin",
+        "drug_class": "HMGCR",
+        "dose": "0.5 uM",
+        "n_up": 386,
+        "n_down": 98,
+        "up_down_ratio": 3.94,
+        "j_vs_aspirin": 0.217,
+        "specificity_status": "DISQUALIFIED_ASPIRIN_DRIFT",
+        "markers": {
+          "CALR": {
+            "dir": "UP",
+            "rank": 110
+          },
+          "IFITM3": {
+            "dir": "DOWN",
+            "rank": 14
+          },
+          "ISG15": {
+            "dir": "DOWN",
+            "rank": 55
+          },
+          "NR4A2": {
+            "dir": "UP",
+            "rank": 69
+          },
+          "SMAD3": {
+            "dir": "UP",
+            "rank": 174
+          }
+        },
+        "top5_up": [
+          "MYH9",
+          "PLEC",
+          "TNIP1",
+          "APLP2",
+          "MSN"
+        ],
+        "top5_down": [
+          "MT-ND4",
+          "MT-ATP6",
+          "MT-ND1",
+          "MT-CYB",
+          "MT-CO2"
+        ]
+      },
+      "Ropivacaine": {
+        "drug": "Ropivacaine",
+        "drug_class": "SCN-Amide",
+        "dose": "0.5 uM",
+        "n_up": 236,
+        "n_down": 248,
+        "up_down_ratio": 0.95,
+        "j_vs_aspirin": 0.039,
+        "specificity_status": "PASS_SPECIFIC",
+        "markers": {
+          "IRF1": {
+            "dir": "DOWN",
+            "rank": 173
+          },
+          "NR4A2": {
+            "dir": "DOWN",
+            "rank": 141
+          },
+          "COL6A3": {
+            "dir": "UP",
+            "rank": 4
+          },
+          "CD274": {
+            "dir": "UP",
+            "rank": 128
+          }
+        },
+        "top5_up": [
+          "TM4SF1",
+          "AKAP12",
+          "TPM4",
+          "COL6A3",
+          "SOX4"
+        ],
+        "top5_down": [
+          "NPC2",
+          "MT-ND1",
+          "SERPINA1",
+          "MUC1",
+          "KRT8"
+        ]
+      },
+      "Levobupivacaine": {
+        "drug": "Levobupivacaine",
+        "drug_class": "SCN-Amide",
+        "dose": "0.5 uM",
+        "n_up": 224,
+        "n_down": 240,
+        "up_down_ratio": 0.93,
+        "j_vs_aspirin": 0.04,
+        "specificity_status": "PASS_SPECIFIC",
+        "markers": {
+          "IRF1": {
+            "dir": "DOWN",
+            "rank": 214
+          },
+          "NR4A2": {
+            "dir": "DOWN",
+            "rank": 92
+          },
+          "COL6A3": {
+            "dir": "UP",
+            "rank": 32
+          },
+          "CD274": {
+            "dir": "UP",
+            "rank": 98
+          }
+        },
+        "top5_up": [
+          "TPM4",
+          "MAP1B",
+          "CD151",
+          "IL32",
+          "DST"
+        ],
+        "top5_down": [
+          "NPC2",
+          "MUC1",
+          "MT-CO1",
+          "HSPA1A",
+          "FUCA1"
+        ]
+      },
+      "Tucatinib": {
+        "drug": "Tucatinib",
+        "drug_class": "ERBB2",
+        "dose": "0.5 uM",
+        "n_up": 253,
+        "n_down": 240,
+        "up_down_ratio": 1.05,
+        "j_vs_aspirin": 0.082,
+        "specificity_status": "PASS_SPECIFIC",
+        "markers": {
+          "HLA-B": {
+            "dir": "DOWN",
+            "rank": 116
+          },
+          "HLA-C": {
+            "dir": "DOWN",
+            "rank": 121
+          },
+          "HLA-E": {
+            "dir": "DOWN",
+            "rank": 222
+          },
+          "CCND1": {
+            "dir": "DOWN",
+            "rank": 31
+          }
+        },
+        "top5_up": [
+          "RPL14",
+          "RPS12",
+          "NPM1",
+          "RPS27",
+          "HSPA8"
+        ],
+        "top5_down": [
+          "S100A6",
+          "S100A10",
+          "S100A11",
+          "MT-ND1",
+          "MT-ND4"
+        ]
+      },
+      "Afatinib": {
+        "drug": "Afatinib",
+        "drug_class": "EGFR/ERBB2",
+        "dose": "0.5 uM",
+        "n_up": 249,
+        "n_down": 253,
+        "up_down_ratio": 0.98,
+        "j_vs_aspirin": 0.059,
+        "specificity_status": "PASS_SPECIFIC",
+        "markers": {
+          "HLA-E": {
+            "dir": "UP",
+            "rank": 23
+          },
+          "IFITM1": {
+            "dir": "UP",
+            "rank": 1
+          },
+          "IFITM3": {
+            "dir": "UP",
+            "rank": 13
+          },
+          "ISG15": {
+            "dir": "UP",
+            "rank": 2
+          },
+          "IFI6": {
+            "dir": "UP",
+            "rank": 9
+          },
+          "STAT1": {
+            "dir": "UP",
+            "rank": 8
+          },
+          "CCND1": {
+            "dir": "DOWN",
+            "rank": 107
+          }
+        },
+        "top5_up": [
+          "IFITM1",
+          "ISG15",
+          "C15ORF48",
+          "MX1",
+          "PARP14"
+        ],
+        "top5_down": [
+          "MT-ND4",
+          "MT-ATP6",
+          "MT-CO1",
+          "MT-CYB",
+          "MT-ND1"
+        ]
+      },
+      "Abemaciclib": {
+        "drug": "Abemaciclib",
+        "drug_class": "CDK4/6",
+        "dose": "0.5 uM",
+        "n_up": 252,
+        "n_down": 236,
+        "up_down_ratio": 1.07,
+        "j_vs_aspirin": 0.077,
+        "specificity_status": "PASS_SPECIFIC",
+        "markers": {
+          "CALR": {
+            "dir": "UP",
+            "rank": 182
+          },
+          "IFITM3": {
+            "dir": "DOWN",
+            "rank": 26
+          }
+        },
+        "top5_up": [
+          "BRD2",
+          "EEF2",
+          "PCBP2",
+          "RPL4",
+          "RPS12"
+        ],
+        "top5_down": [
+          "SFTPC",
+          "MT-ND1",
+          "MT-ND2",
+          "MT-CYB",
+          "MT-ATP6"
+        ]
+      },
+      "Decitabine": {
+        "drug": "Decitabine",
+        "drug_class": "DNMT",
+        "dose": "0.5 uM",
+        "n_up": 373,
+        "n_down": 114,
+        "up_down_ratio": 3.27,
+        "j_vs_aspirin": 0.271,
+        "specificity_status": "DISQUALIFIED_ASPIRIN_DRIFT",
+        "markers": {
+          "HLA-C": {
+            "dir": "UP",
+            "rank": 105
+          },
+          "CALR": {
+            "dir": "UP",
+            "rank": 83
+          },
+          "IFITM3": {
+            "dir": "DOWN",
+            "rank": 26
+          },
+          "ISG15": {
+            "dir": "DOWN",
+            "rank": 81
+          },
+          "NR4A2": {
+            "dir": "UP",
+            "rank": 208
+          },
+          "EGR1": {
+            "dir": "DOWN",
+            "rank": 90
+          }
+        },
+        "top5_up": [
+          "ELF3",
+          "PLEC",
+          "VEGFA",
+          "TNIP1",
+          "NECTIN4"
+        ],
+        "top5_down": [
+          "MT-ND1",
+          "S100A10",
+          "MT-ATP6",
+          "MT-ND4",
+          "NPC2"
+        ]
+      },
+      "Panobinostat": {
+        "drug": "Panobinostat",
+        "drug_class": "HDAC",
+        "dose": "0.5 uM",
+        "n_up": 251,
+        "n_down": 247,
+        "up_down_ratio": 1.02,
+        "j_vs_aspirin": 0.072,
+        "specificity_status": "PASS_SPECIFIC",
+        "markers": {
+          "HLA-A": {
+            "dir": "DOWN",
+            "rank": 85
+          },
+          "HLA-B": {
+            "dir": "DOWN",
+            "rank": 139
+          },
+          "HLA-C": {
+            "dir": "DOWN",
+            "rank": 117
+          },
+          "CALR": {
+            "dir": "UP",
+            "rank": 209
+          },
+          "IFITM1": {
+            "dir": "DOWN",
+            "rank": 53
+          },
+          "IFITM3": {
+            "dir": "DOWN",
+            "rank": 22
+          },
+          "ISG15": {
+            "dir": "DOWN",
+            "rank": 32
+          },
+          "IFI6": {
+            "dir": "DOWN",
+            "rank": 143
+          },
+          "NR4A2": {
+            "dir": "UP",
+            "rank": 138
+          },
+          "EGR1": {
+            "dir": "DOWN",
+            "rank": 41
+          },
+          "CD47": {
+            "dir": "DOWN",
+            "rank": 242
+          }
+        },
+        "top5_up": [
+          "HSPA8",
+          "MYL6",
+          "MSN",
+          "PFDN2",
+          "RPS26"
+        ],
+        "top5_down": [
+          "WFDC2",
+          "SFTPB",
+          "TFF3",
+          "TIMP1",
+          "MT-ND2"
+        ]
+      },
+      "Everolimus": {
+        "drug": "Everolimus",
+        "drug_class": "mTOR",
+        "dose": "0.5 uM",
+        "n_up": 243,
+        "n_down": 242,
+        "up_down_ratio": 1.0,
+        "j_vs_aspirin": 0.04,
+        "specificity_status": "PASS_SPECIFIC",
+        "markers": {},
+        "top5_up": [
+          "TMSB10",
+          "PSMG3",
+          "PKM",
+          "PGK1",
+          "MIF"
+        ],
+        "top5_down": [
+          "GSTP1",
+          "PON3",
+          "ANKRD50",
+          "DHRS7B",
+          "PIK3R4"
+        ]
+      },
+      "Tofacitinib": {
+        "drug": "Tofacitinib",
+        "drug_class": "JAK1/2/3",
+        "dose": "0.5 uM",
+        "n_up": 252,
+        "n_down": 253,
+        "up_down_ratio": 1.0,
+        "j_vs_aspirin": 0.086,
+        "specificity_status": "CAVEAT_UNSTIMULATED_JAK",
+        "markers": {
+          "B2M": {
+            "dir": "UP",
+            "rank": 65
+          },
+          "HLA-E": {
+            "dir": "UP",
+            "rank": 170
+          },
+          "IFITM1": {
+            "dir": "UP",
+            "rank": 1
+          },
+          "ISG15": {
+            "dir": "UP",
+            "rank": 3
+          },
+          "IFI6": {
+            "dir": "UP",
+            "rank": 5
+          },
+          "COL6A3": {
+            "dir": "UP",
+            "rank": 50
+          }
+        },
+        "top5_up": [
+          "IFITM1",
+          "FTH1",
+          "ISG15",
+          "CTSB",
+          "IFI6"
+        ],
+        "top5_down": [
+          "MT-ND1",
+          "MT-ATP6",
+          "MT-ND2",
+          "MT-CO2",
+          "MT-CO3"
+        ]
+      },
+      "Dexamethasone": {
+        "drug": "Dexamethasone",
+        "drug_class": "NR3C1",
+        "dose": "0.5 uM",
+        "n_up": 255,
+        "n_down": 250,
+        "up_down_ratio": 1.02,
+        "j_vs_aspirin": 0.126,
+        "specificity_status": "PASS_SPECIFIC",
+        "markers": {
+          "HLA-A": {
+            "dir": "DOWN",
+            "rank": 180
+          },
+          "HLA-B": {
+            "dir": "DOWN",
+            "rank": 203
+          },
+          "IFITM3": {
+            "dir": "DOWN",
+            "rank": 42
+          },
+          "CCND1": {
+            "dir": "DOWN",
+            "rank": 38
+          },
+          "NR4A2": {
+            "dir": "UP",
+            "rank": 65
+          },
+          "CD47": {
+            "dir": "DOWN",
+            "rank": 65
+          }
+        },
+        "top5_up": [
+          "PABPC1",
+          "HSPA8",
+          "TMSB10",
+          "RPL36A",
+          "EEF1A1"
+        ],
+        "top5_down": [
+          "MT-ATP6",
+          "MT-ND1",
+          "MT-ND2",
+          "MT-CO1",
+          "NPC2"
+        ]
+      },
+      "Aspirin": {
+        "drug": "Aspirin",
+        "drug_class": "PTGS1/2",
+        "dose": "0.5 uM",
+        "n_up": 461,
+        "n_down": 32,
+        "up_down_ratio": 14.41,
+        "j_vs_aspirin": 1.0,
+        "specificity_status": "NEGATIVE_CONTROL",
+        "markers": {
+          "HLA-A": {
+            "dir": "UP",
+            "rank": 319
+          },
+          "HLA-C": {
+            "dir": "UP",
+            "rank": 357
+          },
+          "CALR": {
+            "dir": "UP",
+            "rank": 7
+          },
+          "IFITM3": {
+            "dir": "DOWN",
+            "rank": 17
+          },
+          "ISG15": {
+            "dir": "DOWN",
+            "rank": 19
+          }
+        },
+        "top5_up": [
+          "HSPA8",
+          "EEF2",
+          "BHLHE40",
+          "EEF1A1",
+          "MSN"
+        ],
+        "top5_down": [
+          "WFDC2",
+          "S100A10",
+          "S100A6",
+          "MT-ND1",
+          "MT-ND3"
+        ]
+      }
+    },
+    "HTA8_1005": {
+      "Trametinib": {
+        "drug": "Trametinib",
+        "drug_class": "MEK1/2",
+        "dose": "0.5 uM",
+        "n_up": 219,
+        "n_down": 215,
+        "up_down_ratio": 1.02,
+        "j_vs_aspirin": 0.015,
+        "specificity_status": "PASS_SPECIFIC",
+        "markers": {
+          "EGR1": {
+            "dir": "DOWN",
+            "rank": 4
+          },
+          "TGFB1": {
+            "dir": "DOWN",
+            "rank": 14
+          }
+        },
+        "top5_up": [
+          "RIPPLY3",
+          "ZC3H3",
+          "GALC",
+          "ODAD4",
+          "ARMH1"
+        ],
+        "top5_down": [
+          "FOS",
+          "ASPH",
+          "FOSB",
+          "EGR1",
+          "MT-ND1"
+        ]
+      },
+      "Binimetinib": {
+        "drug": "Binimetinib",
+        "drug_class": "MEK1/2",
+        "dose": "0.5 uM",
+        "n_up": 254,
+        "n_down": 242,
+        "up_down_ratio": 1.05,
+        "j_vs_aspirin": 0.027,
+        "specificity_status": "PASS_SPECIFIC",
+        "markers": {
+          "IFITM3": {
+            "dir": "UP",
+            "rank": 110
+          }
+        },
+        "top5_up": [
+          "ZC3H3",
+          "CDA",
+          "ARMH1",
+          "IRAG1",
+          "RIPOR2"
+        ],
+        "top5_down": [
+          "MT-ND1",
+          "MT-ND3",
+          "MT-ND2",
+          "MT-ND5",
+          "MT-ATP6"
+        ]
+      },
+      "Dabrafenib": {
+        "drug": "Dabrafenib",
+        "drug_class": "BRAF/RAF1",
+        "dose": "0.5 uM",
+        "n_up": 393,
+        "n_down": 117,
+        "up_down_ratio": 3.36,
+        "j_vs_aspirin": 0.104,
+        "specificity_status": "PASS_SPECIFIC",
+        "markers": {
+          "B2M": {
+            "dir": "UP",
+            "rank": 266
+          },
+          "CCND1": {
+            "dir": "DOWN",
+            "rank": 111
+          },
+          "COL6A3": {
+            "dir": "UP",
+            "rank": 277
+          },
+          "CD47": {
+            "dir": "DOWN",
+            "rank": 114
+          }
+        },
+        "top5_up": [
+          "PRDX2",
+          "ELF3",
+          "PEG3",
+          "RPL35A",
+          "PSMG3"
+        ],
+        "top5_down": [
+          "CEACAM6",
+          "MT-ND3",
+          "MT-ATP6",
+          "MT-ND1",
+          "HSPA1A"
+        ]
+      },
+      "Pitavastatin": {
+        "drug": "Pitavastatin",
+        "drug_class": "HMGCR/NR4A2",
+        "dose": "0.5 uM",
+        "n_up": 231,
+        "n_down": 206,
+        "up_down_ratio": 1.12,
+        "j_vs_aspirin": 0.066,
+        "specificity_status": "PASS_SPECIFIC",
+        "markers": {
+          "B2M": {
+            "dir": "UP",
+            "rank": 89
+          },
+          "CCND1": {
+            "dir": "DOWN",
+            "rank": 137
+          },
+          "NR4A2": {
+            "dir": "UP",
+            "rank": 144
+          },
+          "DUSP6": {
+            "dir": "UP",
+            "rank": 224
+          },
+          "SERPINE1": {
+            "dir": "UP",
+            "rank": 34
+          },
+          "COL6A3": {
+            "dir": "UP",
+            "rank": 35
+          }
+        },
+        "top5_up": [
+          "MT2A",
+          "MALSU1",
+          "ANXA1",
+          "HNRNPH1",
+          "CTNNB1"
+        ],
+        "top5_down": [
+          "MT-ND1",
+          "MDK",
+          "KRT7",
+          "SLC34A2",
+          "MT-ND4L"
+        ]
+      },
+      "Pravastatin": {
+        "drug": "Pravastatin",
+        "drug_class": "HMGCR",
+        "dose": "0.5 uM",
+        "n_up": 243,
+        "n_down": 250,
+        "up_down_ratio": 0.97,
+        "j_vs_aspirin": 0.217,
+        "specificity_status": "DISQUALIFIED_ASPIRIN_DRIFT",
+        "markers": {
+          "CALR": {
+            "dir": "UP",
+            "rank": 119
+          },
+          "IFITM1": {
+            "dir": "DOWN",
+            "rank": 210
+          },
+          "IFITM3": {
+            "dir": "DOWN",
+            "rank": 26
+          },
+          "ISG15": {
+            "dir": "DOWN",
+            "rank": 78
+          },
+          "IFI6": {
+            "dir": "DOWN",
+            "rank": 249
+          },
+          "NR4A2": {
+            "dir": "UP",
+            "rank": 68
+          },
+          "EGR1": {
+            "dir": "DOWN",
+            "rank": 226
+          },
+          "SMAD3": {
+            "dir": "UP",
+            "rank": 146
+          },
+          "CD47": {
+            "dir": "DOWN",
+            "rank": 161
+          }
+        },
+        "top5_up": [
+          "MT-ND6",
+          "HNRNPA2B1",
+          "ANKRD11",
+          "SUPT5H",
+          "TNIP1"
+        ],
+        "top5_down": [
+          "MT-ND1",
+          "MT-ND3",
+          "MDK",
+          "S100A6",
+          "MT-CYB"
+        ]
+      },
+      "Ropivacaine": {
+        "drug": "Ropivacaine",
+        "drug_class": "SCN-Amide",
+        "dose": "0.5 uM",
+        "n_up": 233,
+        "n_down": 250,
+        "up_down_ratio": 0.93,
+        "j_vs_aspirin": 0.039,
+        "specificity_status": "PASS_SPECIFIC",
+        "markers": {
+          "IRF1": {
+            "dir": "DOWN",
+            "rank": 195
+          },
+          "NR4A2": {
+            "dir": "DOWN",
+            "rank": 88
+          },
+          "COL6A3": {
+            "dir": "UP",
+            "rank": 12
+          },
+          "CD274": {
+            "dir": "UP",
+            "rank": 42
+          }
+        },
+        "top5_up": [
+          "DST",
+          "TPM4",
+          "KCNQ5",
+          "TM4SF1",
+          "MCAM"
+        ],
+        "top5_down": [
+          "MT-ND1",
+          "HSPA1A",
+          "ASPH",
+          "ATP1B1",
+          "RPS27"
+        ]
+      },
+      "Levobupivacaine": {
+        "drug": "Levobupivacaine",
+        "drug_class": "SCN-Amide",
+        "dose": "0.5 uM",
+        "n_up": 231,
+        "n_down": 250,
+        "up_down_ratio": 0.92,
+        "j_vs_aspirin": 0.04,
+        "specificity_status": "PASS_SPECIFIC",
+        "markers": {
+          "IRF1": {
+            "dir": "DOWN",
+            "rank": 237
+          },
+          "NR4A2": {
+            "dir": "DOWN",
+            "rank": 84
+          },
+          "COL6A3": {
+            "dir": "UP",
+            "rank": 30
+          },
+          "CD274": {
+            "dir": "UP",
+            "rank": 22
+          }
+        },
+        "top5_up": [
+          "RACK1",
+          "CD151",
+          "TM4SF1",
+          "SMS",
+          "RPL35A"
+        ],
+        "top5_down": [
+          "HSPA1A",
+          "KRT8",
+          "MT-ND1",
+          "ASPH",
+          "ATP2A2"
+        ]
+      },
+      "Tucatinib": {
+        "drug": "Tucatinib",
+        "drug_class": "ERBB2",
+        "dose": "0.5 uM",
+        "n_up": 254,
+        "n_down": 239,
+        "up_down_ratio": 1.06,
+        "j_vs_aspirin": 0.082,
+        "specificity_status": "PASS_SPECIFIC",
+        "markers": {
+          "HLA-B": {
+            "dir": "DOWN",
+            "rank": 189
+          },
+          "HLA-C": {
+            "dir": "DOWN",
+            "rank": 148
+          },
+          "HLA-E": {
+            "dir": "DOWN",
+            "rank": 229
+          },
+          "CCND1": {
+            "dir": "DOWN",
+            "rank": 118
+          }
+        },
+        "top5_up": [
+          "NPM1",
+          "DCBLD2",
+          "RPL17",
+          "ENO1",
+          "MT2A"
+        ],
+        "top5_down": [
+          "MT-ND3",
+          "MT-ND2",
+          "MT-ND1",
+          "MT-ATP6",
+          "S100A11"
+        ]
+      },
+      "Afatinib": {
+        "drug": "Afatinib",
+        "drug_class": "EGFR/ERBB2",
+        "dose": "0.5 uM",
+        "n_up": 223,
+        "n_down": 274,
+        "up_down_ratio": 0.81,
+        "j_vs_aspirin": 0.059,
+        "specificity_status": "PASS_SPECIFIC",
+        "markers": {
+          "B2M": {
+            "dir": "UP",
+            "rank": 92
+          },
+          "IFITM1": {
+            "dir": "UP",
+            "rank": 6
+          },
+          "IFITM3": {
+            "dir": "UP",
+            "rank": 38
+          },
+          "ISG15": {
+            "dir": "UP",
+            "rank": 26
+          },
+          "CCND1": {
+            "dir": "DOWN",
+            "rank": 155
+          }
+        },
+        "top5_up": [
+          "ARRDC3",
+          "HMGB2",
+          "HSPA8",
+          "HSP90AB1",
+          "NPM1"
+        ],
+        "top5_down": [
+          "MT-ND1",
+          "MT-ATP6",
+          "MT-CYB",
+          "MT-CO3",
+          "MT-ND2"
+        ]
+      },
+      "Abemaciclib": {
+        "drug": "Abemaciclib",
+        "drug_class": "CDK4/6",
+        "dose": "0.5 uM",
+        "n_up": 252,
+        "n_down": 238,
+        "up_down_ratio": 1.06,
+        "j_vs_aspirin": 0.077,
+        "specificity_status": "PASS_SPECIFIC",
+        "markers": {
+          "B2M": {
+            "dir": "UP",
+            "rank": 198
+          },
+          "HLA-C": {
+            "dir": "DOWN",
+            "rank": 58
+          },
+          "IFITM3": {
+            "dir": "DOWN",
+            "rank": 54
+          },
+          "IRF1": {
+            "dir": "UP",
+            "rank": 182
+          }
+        },
+        "top5_up": [
+          "HSPA8",
+          "RBM25",
+          "HNRNPH1",
+          "NPM1",
+          "SFPQ"
+        ],
+        "top5_down": [
+          "MT-ND1",
+          "MT-ND2",
+          "MT-CYB",
+          "MT-ND3",
+          "MT-ATP6"
+        ]
+      },
+      "Decitabine": {
+        "drug": "Decitabine",
+        "drug_class": "DNMT",
+        "dose": "0.5 uM",
+        "n_up": 245,
+        "n_down": 247,
+        "up_down_ratio": 0.99,
+        "j_vs_aspirin": 0.271,
+        "specificity_status": "DISQUALIFIED_ASPIRIN_DRIFT",
+        "markers": {
+          "CALR": {
+            "dir": "UP",
+            "rank": 88
+          },
+          "IFITM1": {
+            "dir": "DOWN",
+            "rank": 191
+          },
+          "IFITM3": {
+            "dir": "DOWN",
+            "rank": 19
+          },
+          "ISG15": {
+            "dir": "DOWN",
+            "rank": 102
+          },
+          "NR4A2": {
+            "dir": "UP",
+            "rank": 204
+          },
+          "EGR1": {
+            "dir": "DOWN",
+            "rank": 94
+          },
+          "CD47": {
+            "dir": "DOWN",
+            "rank": 233
+          }
+        },
+        "top5_up": [
+          "TNKS1BP1",
+          "RPL18",
+          "RPS3",
+          "RACK1",
+          "RPL3"
+        ],
+        "top5_down": [
+          "MT-ND1",
+          "MT-ND3",
+          "MT-ND2",
+          "GSTP1",
+          "MT-CYB"
+        ]
+      },
+      "Panobinostat": {
+        "drug": "Panobinostat",
+        "drug_class": "HDAC",
+        "dose": "0.5 uM",
+        "n_up": 245,
+        "n_down": 251,
+        "up_down_ratio": 0.98,
+        "j_vs_aspirin": 0.072,
+        "specificity_status": "PASS_SPECIFIC",
+        "markers": {
+          "HLA-A": {
+            "dir": "DOWN",
+            "rank": 157
+          },
+          "HLA-C": {
+            "dir": "DOWN",
+            "rank": 131
+          },
+          "IFITM1": {
+            "dir": "DOWN",
+            "rank": 212
+          },
+          "IFITM3": {
+            "dir": "DOWN",
+            "rank": 80
+          },
+          "ISG15": {
+            "dir": "DOWN",
+            "rank": 132
+          },
+          "EGR1": {
+            "dir": "DOWN",
+            "rank": 63
+          }
+        },
+        "top5_up": [
+          "HES1",
+          "PSMG3",
+          "MYL6",
+          "COX6B1",
+          "PNN"
+        ],
+        "top5_down": [
+          "MT-ND1",
+          "TMSB10",
+          "FTL",
+          "MT-ND2",
+          "IFI27"
+        ]
+      },
+      "Everolimus": {
+        "drug": "Everolimus",
+        "drug_class": "mTOR",
+        "dose": "0.5 uM",
+        "n_up": 237,
+        "n_down": 244,
+        "up_down_ratio": 0.97,
+        "j_vs_aspirin": 0.04,
+        "specificity_status": "PASS_SPECIFIC",
+        "markers": {},
+        "top5_up": [
+          "GATD1",
+          "PSMG3",
+          "PHLDA2",
+          "ZMIZ2",
+          "FRRS1L"
+        ],
+        "top5_down": [
+          "GSTP1",
+          "ALCAM",
+          "ARHGDIA",
+          "TMEM9",
+          "ERGIC3"
+        ]
+      },
+      "Tofacitinib": {
+        "drug": "Tofacitinib",
+        "drug_class": "JAK1/2/3",
+        "dose": "0.5 uM",
+        "n_up": 253,
+        "n_down": 256,
+        "up_down_ratio": 0.99,
+        "j_vs_aspirin": 0.086,
+        "specificity_status": "CAVEAT_UNSTIMULATED_JAK",
+        "markers": {},
+        "top5_up": [
+          "RBM25",
+          "AHNAK",
+          "TNKS1BP1",
+          "HMGB2",
+          "VEGFA"
+        ],
+        "top5_down": [
+          "GSTP1",
+          "MT-ND1",
+          "MT-ND3",
+          "MT-CO3",
+          "MT-ATP6"
+        ]
+      },
+      "Dexamethasone": {
+        "drug": "Dexamethasone",
+        "drug_class": "NR3C1",
+        "dose": "0.5 uM",
+        "n_up": 250,
+        "n_down": 252,
+        "up_down_ratio": 0.99,
+        "j_vs_aspirin": 0.126,
+        "specificity_status": "PASS_SPECIFIC",
+        "markers": {
+          "IFITM3": {
+            "dir": "DOWN",
+            "rank": 40
+          },
+          "SMAD3": {
+            "dir": "UP",
+            "rank": 97
+          }
+        },
+        "top5_up": [
+          "DCBLD2",
+          "HMGA1",
+          "PHLDA1",
+          "TNKS1BP1",
+          "PLEC"
+        ],
+        "top5_down": [
+          "MT-ND1",
+          "MT-ND3",
+          "MT-ATP6",
+          "MT-ND2",
+          "MT-CYB"
+        ]
+      },
+      "Aspirin": {
+        "drug": "Aspirin",
+        "drug_class": "PTGS1/2",
+        "dose": "0.5 uM",
+        "n_up": 411,
+        "n_down": 77,
+        "up_down_ratio": 5.34,
+        "j_vs_aspirin": 1.0,
+        "specificity_status": "NEGATIVE_CONTROL",
+        "markers": {
+          "HLA-B": {
+            "dir": "UP",
+            "rank": 356
+          },
+          "HLA-C": {
+            "dir": "UP",
+            "rank": 275
+          },
+          "CALR": {
+            "dir": "UP",
+            "rank": 13
+          },
+          "IFITM3": {
+            "dir": "DOWN",
+            "rank": 32
+          }
+        },
+        "top5_up": [
+          "LAMC2",
+          "PLEC",
+          "MYH9",
+          "MSN",
+          "DSP"
+        ],
+        "top5_down": [
+          "MT-ND1",
+          "MT-ND3",
+          "MT-ND2",
+          "MT-ATP6",
+          "MT-CO3"
+        ]
+      }
+    },
+    "HTA8_1027": {
+      "Trametinib": {
+        "drug": "Trametinib",
+        "drug_class": "MEK1/2",
+        "dose": "0.5 uM",
+        "n_up": 234,
+        "n_down": 244,
+        "up_down_ratio": 0.96,
+        "j_vs_aspirin": 0.015,
+        "specificity_status": "PASS_SPECIFIC",
+        "markers": {
+          "CCND1": {
+            "dir": "DOWN",
+            "rank": 85
+          },
+          "EGR1": {
+            "dir": "DOWN",
+            "rank": 64
+          },
+          "CD274": {
+            "dir": "DOWN",
+            "rank": 115
+          },
+          "IDO1": {
+            "dir": "UP",
+            "rank": 227
+          }
+        },
+        "top5_up": [
+          "RPL14",
+          "RPS13",
+          "RPS6",
+          "RPL4",
+          "RPL29"
+        ],
+        "top5_down": [
+          "S100A6",
+          "S100P",
+          "SLPI",
+          "S100A11",
+          "MT-ND3"
+        ]
+      },
+      "Binimetinib": {
+        "drug": "Binimetinib",
+        "drug_class": "MEK1/2",
+        "dose": "0.5 uM",
+        "n_up": 256,
+        "n_down": 245,
+        "up_down_ratio": 1.04,
+        "j_vs_aspirin": 0.027,
+        "specificity_status": "PASS_SPECIFIC",
+        "markers": {
+          "B2M": {
+            "dir": "UP",
+            "rank": 234
+          },
+          "HLA-A": {
+            "dir": "UP",
+            "rank": 117
+          },
+          "HLA-B": {
+            "dir": "UP",
+            "rank": 140
+          },
+          "HLA-C": {
+            "dir": "UP",
+            "rank": 231
+          },
+          "IFITM1": {
+            "dir": "UP",
+            "rank": 6
+          },
+          "IFITM3": {
+            "dir": "UP",
+            "rank": 134
+          },
+          "ISG15": {
+            "dir": "UP",
+            "rank": 157
+          },
+          "EGR1": {
+            "dir": "DOWN",
+            "rank": 32
+          },
+          "VIM": {
+            "dir": "UP",
+            "rank": 13
+          }
+        },
+        "top5_up": [
+          "GAPDH",
+          "FTH1",
+          "FTL",
+          "ENO1",
+          "RPL11"
+        ],
+        "top5_down": [
+          "DEFB1",
+          "DUSP1",
+          "MT-ND3",
+          "CD55",
+          "NR4A1"
+        ]
+      },
+      "Dabrafenib": {
+        "drug": "Dabrafenib",
+        "drug_class": "BRAF/RAF1",
+        "dose": "0.5 uM",
+        "n_up": 253,
+        "n_down": 252,
+        "up_down_ratio": 1.0,
+        "j_vs_aspirin": 0.104,
+        "specificity_status": "PASS_SPECIFIC",
+        "markers": {},
+        "top5_up": [
+          "ATP13A2",
+          "HSPA6",
+          "HSPH1",
+          "RASGRP1",
+          "TIMM8A"
+        ],
+        "top5_down": [
+          "MT-ND3",
+          "S100A6",
+          "SLPI",
+          "S100A11",
+          "TMSB10"
+        ]
+      },
+      "Pitavastatin": {
+        "drug": "Pitavastatin",
+        "drug_class": "HMGCR/NR4A2",
+        "dose": "0.5 uM",
+        "n_up": 251,
+        "n_down": 248,
+        "up_down_ratio": 1.01,
+        "j_vs_aspirin": 0.066,
+        "specificity_status": "PASS_SPECIFIC",
+        "markers": {
+          "CCND1": {
+            "dir": "DOWN",
+            "rank": 59
+          },
+          "COL6A3": {
+            "dir": "UP",
+            "rank": 60
+          }
+        },
+        "top5_up": [
+          "EXOSC8",
+          "PPP1R15A",
+          "EIF1",
+          "PTMA",
+          "RPS27L"
+        ],
+        "top5_down": [
+          "S100P",
+          "KRT7",
+          "TACSTD2",
+          "MT-CO1",
+          "MT-CO3"
+        ]
+      },
+      "Pravastatin": {
+        "drug": "Pravastatin",
+        "drug_class": "HMGCR",
+        "dose": "0.5 uM",
+        "n_up": 251,
+        "n_down": 244,
+        "up_down_ratio": 1.03,
+        "j_vs_aspirin": 0.217,
+        "specificity_status": "DISQUALIFIED_ASPIRIN_DRIFT",
+        "markers": {
+          "HLA-B": {
+            "dir": "DOWN",
+            "rank": 28
+          },
+          "HLA-E": {
+            "dir": "DOWN",
+            "rank": 242
+          },
+          "IFITM3": {
+            "dir": "DOWN",
+            "rank": 199
+          },
+          "VIM": {
+            "dir": "DOWN",
+            "rank": 159
+          }
+        },
+        "top5_up": [
+          "HSPA8",
+          "MT1A",
+          "ID2",
+          "PNN",
+          "HSP90AB1"
+        ],
+        "top5_down": [
+          "SLPI",
+          "KRT7",
+          "MT-ND3",
+          "S100P",
+          "S100A6"
+        ]
+      },
+      "Ropivacaine": {
+        "drug": "Ropivacaine",
+        "drug_class": "SCN-Amide",
+        "dose": "0.5 uM",
+        "n_up": 238,
+        "n_down": 234,
+        "up_down_ratio": 1.02,
+        "j_vs_aspirin": 0.039,
+        "specificity_status": "PASS_SPECIFIC",
+        "markers": {
+          "IRF1": {
+            "dir": "DOWN",
+            "rank": 53
+          },
+          "NR4A2": {
+            "dir": "DOWN",
+            "rank": 227
+          },
+          "SERPINE1": {
+            "dir": "UP",
+            "rank": 148
+          },
+          "FN1": {
+            "dir": "UP",
+            "rank": 142
+          },
+          "IDO1": {
+            "dir": "DOWN",
+            "rank": 157
+          }
+        },
+        "top5_up": [
+          "ATP13A2",
+          "AKAP12",
+          "BTAF1",
+          "ADK",
+          "WDR43"
+        ],
+        "top5_down": [
+          "S100P",
+          "HSPA1A",
+          "SLPI",
+          "ALDOA",
+          "UQCRB"
+        ]
+      },
+      "Levobupivacaine": {
+        "drug": "Levobupivacaine",
+        "drug_class": "SCN-Amide",
+        "dose": "0.5 uM",
+        "n_up": 242,
+        "n_down": 236,
+        "up_down_ratio": 1.03,
+        "j_vs_aspirin": 0.04,
+        "specificity_status": "PASS_SPECIFIC",
+        "markers": {
+          "ISG15": {
+            "dir": "DOWN",
+            "rank": 35
+          },
+          "IRF1": {
+            "dir": "DOWN",
+            "rank": 136
+          },
+          "SERPINE1": {
+            "dir": "UP",
+            "rank": 85
+          },
+          "FN1": {
+            "dir": "UP",
+            "rank": 52
+          },
+          "IDO1": {
+            "dir": "DOWN",
+            "rank": 174
+          }
+        },
+        "top5_up": [
+          "PLAU",
+          "CAPN2",
+          "CXCL8",
+          "LAMB3",
+          "SEMA7A"
+        ],
+        "top5_down": [
+          "SLPI",
+          "SAT1",
+          "HSPA1A",
+          "PER2",
+          "JUNB"
+        ]
+      },
+      "Tucatinib": {
+        "drug": "Tucatinib",
+        "drug_class": "ERBB2",
+        "dose": "0.5 uM",
+        "n_up": 235,
+        "n_down": 226,
+        "up_down_ratio": 1.04,
+        "j_vs_aspirin": 0.082,
+        "specificity_status": "PASS_SPECIFIC",
+        "markers": {
+          "HLA-A": {
+            "dir": "DOWN",
+            "rank": 23
+          },
+          "CCND1": {
+            "dir": "DOWN",
+            "rank": 88
+          },
+          "NT5E": {
+            "dir": "DOWN",
+            "rank": 165
+          }
+        },
+        "top5_up": [
+          "MROH8",
+          "SARM1",
+          "POLD3",
+          "KNOP1",
+          "ECI1"
+        ],
+        "top5_down": [
+          "S100A6",
+          "S100P",
+          "S100A11",
+          "TMSB10",
+          "KRT7"
+        ]
+      },
+      "Afatinib": {
+        "drug": "Afatinib",
+        "drug_class": "EGFR/ERBB2",
+        "dose": "0.5 uM",
+        "n_up": 254,
+        "n_down": 246,
+        "up_down_ratio": 1.03,
+        "j_vs_aspirin": 0.059,
+        "specificity_status": "PASS_SPECIFIC",
+        "markers": {
+          "B2M": {
+            "dir": "UP",
+            "rank": 14
+          },
+          "HLA-A": {
+            "dir": "UP",
+            "rank": 49
+          },
+          "HLA-B": {
+            "dir": "UP",
+            "rank": 15
+          },
+          "HLA-E": {
+            "dir": "UP",
+            "rank": 76
+          },
+          "IFITM1": {
+            "dir": "UP",
+            "rank": 11
+          },
+          "IFITM3": {
+            "dir": "UP",
+            "rank": 24
+          },
+          "ISG15": {
+            "dir": "UP",
+            "rank": 6
+          },
+          "IFI6": {
+            "dir": "UP",
+            "rank": 4
+          },
+          "STAT1": {
+            "dir": "UP",
+            "rank": 30
+          },
+          "CCND1": {
+            "dir": "DOWN",
+            "rank": 55
+          },
+          "EGR1": {
+            "dir": "DOWN",
+            "rank": 34
+          },
+          "DUSP6": {
+            "dir": "DOWN",
+            "rank": 117
+          }
+        },
+        "top5_up": [
+          "FTL",
+          "FTH1",
+          "UBE2L6",
+          "IFI6",
+          "IFI16"
+        ],
+        "top5_down": [
+          "S100A6",
+          "SLPI",
+          "S100A9",
+          "KRT7",
+          "MT-ND3"
+        ]
+      },
+      "Abemaciclib": {
+        "drug": "Abemaciclib",
+        "drug_class": "CDK4/6",
+        "dose": "0.5 uM",
+        "n_up": 253,
+        "n_down": 221,
+        "up_down_ratio": 1.14,
+        "j_vs_aspirin": 0.077,
+        "specificity_status": "PASS_SPECIFIC",
+        "markers": {
+          "CALR": {
+            "dir": "UP",
+            "rank": 25
+          },
+          "IFITM1": {
+            "dir": "UP",
+            "rank": 107
+          },
+          "FN1": {
+            "dir": "DOWN",
+            "rank": 158
+          }
+        },
+        "top5_up": [
+          "AXL",
+          "FTL",
+          "RPL36A",
+          "RPS13",
+          "SRSF5"
+        ],
+        "top5_down": [
+          "KRT7",
+          "S100A11",
+          "S100A6",
+          "SLPI",
+          "MT-ND3"
+        ]
+      },
+      "Decitabine": {
+        "drug": "Decitabine",
+        "drug_class": "DNMT",
+        "dose": "0.5 uM",
+        "n_up": 256,
+        "n_down": 251,
+        "up_down_ratio": 1.02,
+        "j_vs_aspirin": 0.271,
+        "specificity_status": "DISQUALIFIED_ASPIRIN_DRIFT",
+        "markers": {
+          "HLA-A": {
+            "dir": "UP",
+            "rank": 140
+          },
+          "HLA-C": {
+            "dir": "DOWN",
+            "rank": 40
+          },
+          "CALR": {
+            "dir": "UP",
+            "rank": 136
+          },
+          "EGR1": {
+            "dir": "DOWN",
+            "rank": 54
+          },
+          "FN1": {
+            "dir": "DOWN",
+            "rank": 143
+          }
+        },
+        "top5_up": [
+          "FTH1",
+          "RPS13",
+          "RPS6",
+          "PTMA",
+          "RPL11"
+        ],
+        "top5_down": [
+          "SLPI",
+          "S100P",
+          "RHOB",
+          "MT-ND3",
+          "HSPA1B"
+        ]
+      },
+      "Panobinostat": {
+        "drug": "Panobinostat",
+        "drug_class": "HDAC",
+        "dose": "0.5 uM",
+        "n_up": 249,
+        "n_down": 246,
+        "up_down_ratio": 1.01,
+        "j_vs_aspirin": 0.072,
+        "specificity_status": "PASS_SPECIFIC",
+        "markers": {
+          "HLA-C": {
+            "dir": "DOWN",
+            "rank": 82
+          },
+          "IFITM3": {
+            "dir": "DOWN",
+            "rank": 244
+          }
+        },
+        "top5_up": [
+          "PNN",
+          "RPS29",
+          "RPS6",
+          "HSPB8",
+          "RPL26"
+        ],
+        "top5_down": [
+          "S100P",
+          "KRT7",
+          "S100A6",
+          "SLPI",
+          "MT-ND3"
+        ]
+      },
+      "Everolimus": {
+        "drug": "Everolimus",
+        "drug_class": "mTOR",
+        "dose": "0.5 uM",
+        "n_up": 234,
+        "n_down": 204,
+        "up_down_ratio": 1.15,
+        "j_vs_aspirin": 0.04,
+        "specificity_status": "PASS_SPECIFIC",
+        "markers": {
+          "EGR1": {
+            "dir": "DOWN",
+            "rank": 4
+          },
+          "IDO1": {
+            "dir": "UP",
+            "rank": 224
+          },
+          "NT5E": {
+            "dir": "DOWN",
+            "rank": 44
+          }
+        },
+        "top5_up": [
+          "ID2",
+          "POLD3",
+          "BHLHE40",
+          "TKT",
+          "RPS6"
+        ],
+        "top5_down": [
+          "RHOB",
+          "GPRC5A",
+          "AKAP12",
+          "EGR1",
+          "CLTB"
+        ]
+      },
+      "Tofacitinib": {
+        "drug": "Tofacitinib",
+        "drug_class": "JAK1/2/3",
+        "dose": "0.5 uM",
+        "n_up": 255,
+        "n_down": 255,
+        "up_down_ratio": 1.0,
+        "j_vs_aspirin": 0.086,
+        "specificity_status": "CAVEAT_UNSTIMULATED_JAK",
+        "markers": {
+          "B2M": {
+            "dir": "UP",
+            "rank": 161
+          },
+          "HLA-A": {
+            "dir": "UP",
+            "rank": 151
+          },
+          "HLA-B": {
+            "dir": "UP",
+            "rank": 157
+          },
+          "HLA-E": {
+            "dir": "UP",
+            "rank": 251
+          },
+          "CALR": {
+            "dir": "UP",
+            "rank": 165
+          },
+          "IFITM1": {
+            "dir": "UP",
+            "rank": 2
+          },
+          "IFITM3": {
+            "dir": "UP",
+            "rank": 57
+          },
+          "ISG15": {
+            "dir": "UP",
+            "rank": 186
+          },
+          "IFI6": {
+            "dir": "UP",
+            "rank": 204
+          }
+        },
+        "top5_up": [
+          "MIF",
+          "IFITM1",
+          "MT2A",
+          "RPS6",
+          "RPL19"
+        ],
+        "top5_down": [
+          "S100P",
+          "MT-ATP6",
+          "MT-ND3",
+          "MT-CO3",
+          "MT-ND1"
+        ]
+      },
+      "Dexamethasone": {
+        "drug": "Dexamethasone",
+        "drug_class": "NR3C1",
+        "dose": "0.5 uM",
+        "n_up": 248,
+        "n_down": 237,
+        "up_down_ratio": 1.05,
+        "j_vs_aspirin": 0.126,
+        "specificity_status": "PASS_SPECIFIC",
+        "markers": {
+          "CCND1": {
+            "dir": "DOWN",
+            "rank": 220
+          },
+          "EGR1": {
+            "dir": "DOWN",
+            "rank": 74
+          },
+          "CD274": {
+            "dir": "DOWN",
+            "rank": 102
+          },
+          "IDO1": {
+            "dir": "UP",
+            "rank": 27
+          },
+          "NT5E": {
+            "dir": "DOWN",
+            "rank": 153
+          }
+        },
+        "top5_up": [
+          "ATP13A2",
+          "SARM1",
+          "ZC3H3",
+          "RAP1GAP2",
+          "PEMT"
+        ],
+        "top5_down": [
+          "S100A6",
+          "KRT7",
+          "CD63",
+          "GSTP1",
+          "F3"
+        ]
+      },
+      "Aspirin": {
+        "drug": "Aspirin",
+        "drug_class": "PTGS1/2",
+        "dose": "0.5 uM",
+        "n_up": 466,
+        "n_down": 32,
+        "up_down_ratio": 14.56,
+        "j_vs_aspirin": 1.0,
+        "specificity_status": "NEGATIVE_CONTROL",
+        "markers": {
+          "HLA-B": {
+            "dir": "DOWN",
+            "rank": 12
+          },
+          "HLA-C": {
+            "dir": "DOWN",
+            "rank": 18
+          },
+          "CALR": {
+            "dir": "UP",
+            "rank": 60
+          }
+        },
+        "top5_up": [
+          "HSPA8",
+          "EEF2",
+          "EEF1A1",
+          "RPL3",
+          "RACK1"
+        ],
+        "top5_down": [
+          "MT-ND3",
+          "MT-ATP6",
+          "MT-CO1",
+          "MT-CO2",
+          "MT-CYB"
+        ]
+      }
+    }
+  },
+  "tme_cytokines_24": {
+    "HTA8_1030": {
+      "CAF_Fibroblast": {
+        "IFNG": {
+          "compartment": "CAF_Fibroblast",
+          "condition": "IFNG",
+          "n_up": 250,
+          "n_down": 253,
+          "markers": {
+            "COL1A1": {
+              "dir": "DOWN",
+              "rank": 8
+            },
+            "POSTN": {
+              "dir": "UP",
+              "rank": 5
+            },
+            "SPARC": {
+              "dir": "DOWN",
+              "rank": 12
+            },
+            "HLA-A": {
+              "dir": "DOWN",
+              "rank": 102
+            },
+            "HLA-B": {
+              "dir": "DOWN",
+              "rank": 213
+            }
+          },
+          "top5_up": [
+            "SH3BGRL3",
+            "MMP1",
+            "MMP3",
+            "IL24",
+            "POSTN"
+          ],
+          "top5_down": [
+            "MGP",
+            "IGFBP5",
+            "HSPA1A",
+            "MT-ATP6",
+            "MT-ND3"
+          ]
+        },
+        "TGFB1": {
+          "compartment": "CAF_Fibroblast",
+          "condition": "TGFB1",
+          "n_up": 252,
+          "n_down": 252,
+          "markers": {
+            "COL3A1": {
+              "dir": "UP",
+              "rank": 10
+            },
+            "ACTA2": {
+              "dir": "UP",
+              "rank": 9
+            },
+            "POSTN": {
+              "dir": "UP",
+              "rank": 4
+            },
+            "TAGLN": {
+              "dir": "UP",
+              "rank": 92
+            },
+            "HLA-A": {
+              "dir": "UP",
+              "rank": 16
+            },
+            "HLA-B": {
+              "dir": "UP",
+              "rank": 14
+            },
+            "B2M": {
+              "dir": "UP",
+              "rank": 83
+            }
+          },
+          "top5_up": [
+            "FAP",
+            "SERPINE2",
+            "FTH1",
+            "POSTN",
+            "IL7R"
+          ],
+          "top5_down": [
+            "JUN",
+            "HSPA1A",
+            "IGFBP5",
+            "FOS",
+            "ADIRF"
+          ]
+        },
+        "IFNG+TGFB1": {
+          "compartment": "CAF_Fibroblast",
+          "condition": "IFNG+TGFB1",
+          "n_up": 255,
+          "n_down": 255,
+          "markers": {
+            "COL1A1": {
+              "dir": "DOWN",
+              "rank": 7
+            },
+            "ACTA2": {
+              "dir": "DOWN",
+              "rank": 1
+            },
+            "POSTN": {
+              "dir": "UP",
+              "rank": 5
+            },
+            "SPARC": {
+              "dir": "DOWN",
+              "rank": 9
+            },
+            "HLA-A": {
+              "dir": "UP",
+              "rank": 6
+            },
+            "HLA-B": {
+              "dir": "UP",
+              "rank": 4
+            },
+            "B2M": {
+              "dir": "UP",
+              "rank": 17
+            }
+          },
+          "top5_up": [
+            "SH3BGRL3",
+            "FTH1",
+            "HLA-C",
+            "HLA-B",
+            "POSTN"
+          ],
+          "top5_down": [
+            "ACTA2",
+            "MGP",
+            "IGFBP5",
+            "HSPA1A",
+            "ADIRF"
+          ]
+        }
+      },
+      "TAM_SPP1_GPNMB": {
+        "IFNG": {
+          "compartment": "TAM_SPP1_GPNMB",
+          "condition": "IFNG",
+          "n_up": 252,
+          "n_down": 254,
+          "markers": {
+            "SPARC": {
+              "dir": "DOWN",
+              "rank": 241
+            },
+            "IRF1": {
+              "dir": "UP",
+              "rank": 26
+            },
+            "STAT1": {
+              "dir": "UP",
+              "rank": 18
+            },
+            "HLA-A": {
+              "dir": "UP",
+              "rank": 34
+            },
+            "HLA-B": {
+              "dir": "UP",
+              "rank": 50
+            },
+            "B2M": {
+              "dir": "UP",
+              "rank": 61
+            },
+            "CD274": {
+              "dir": "UP",
+              "rank": 164
+            },
+            "GPNMB": {
+              "dir": "DOWN",
+              "rank": 32
+            },
+            "APOE": {
+              "dir": "DOWN",
+              "rank": 1
+            },
+            "CD163": {
+              "dir": "DOWN",
+              "rank": 114
+            },
+            "MRC1": {
+              "dir": "DOWN",
+              "rank": 67
+            },
+            "TREM2": {
+              "dir": "DOWN",
+              "rank": 23
+            },
+            "CXCL9": {
+              "dir": "UP",
+              "rank": 12
+            },
+            "GBP1": {
+              "dir": "UP",
+              "rank": 4
+            },
+            "IDO1": {
+              "dir": "UP",
+              "rank": 2
+            }
+          },
+          "top5_up": [
+            "IFI30",
+            "IDO1",
+            "TXN",
+            "GBP1",
+            "SERPING1"
+          ],
+          "top5_down": [
+            "APOE",
+            "APOC1",
+            "IL1B",
+            "HSPA1A",
+            "TMSB4X"
+          ]
+        },
+        "TGFB1": {
+          "compartment": "TAM_SPP1_GPNMB",
+          "condition": "TGFB1",
+          "n_up": 255,
+          "n_down": 254,
+          "markers": {
+            "COL1A1": {
+              "dir": "UP",
+              "rank": 227
+            },
+            "FN1": {
+              "dir": "DOWN",
+              "rank": 27
+            },
+            "SPARC": {
+              "dir": "UP",
+              "rank": 187
+            },
+            "IRF1": {
+              "dir": "DOWN",
+              "rank": 78
+            },
+            "STAT1": {
+              "dir": "UP",
+              "rank": 75
+            },
+            "HLA-B": {
+              "dir": "UP",
+              "rank": 170
+            },
+            "B2M": {
+              "dir": "UP",
+              "rank": 164
+            },
+            "SPP1": {
+              "dir": "DOWN",
+              "rank": 44
+            },
+            "GPNMB": {
+              "dir": "DOWN",
+              "rank": 65
+            },
+            "TREM2": {
+              "dir": "DOWN",
+              "rank": 39
+            }
+          },
+          "top5_up": [
+            "PIM1",
+            "THBS1",
+            "IFI30",
+            "VMO1",
+            "FCN1"
+          ],
+          "top5_down": [
+            "HSPA1A",
+            "APOC1",
+            "IL1B",
+            "IER3",
+            "RGS1"
+          ]
+        },
+        "IFNG+TGFB1": {
+          "compartment": "TAM_SPP1_GPNMB",
+          "condition": "IFNG+TGFB1",
+          "n_up": 252,
+          "n_down": 255,
+          "markers": {
+            "TGFB1": {
+              "dir": "UP",
+              "rank": 192
+            },
+            "IRF1": {
+              "dir": "UP",
+              "rank": 31
+            },
+            "STAT1": {
+              "dir": "UP",
+              "rank": 18
+            },
+            "HLA-A": {
+              "dir": "UP",
+              "rank": 21
+            },
+            "HLA-B": {
+              "dir": "UP",
+              "rank": 40
+            },
+            "B2M": {
+              "dir": "UP",
+              "rank": 37
+            },
+            "CD274": {
+              "dir": "UP",
+              "rank": 209
+            },
+            "GPNMB": {
+              "dir": "DOWN",
+              "rank": 30
+            },
+            "APOE": {
+              "dir": "DOWN",
+              "rank": 2
+            },
+            "CD163": {
+              "dir": "DOWN",
+              "rank": 107
+            },
+            "MRC1": {
+              "dir": "DOWN",
+              "rank": 160
+            },
+            "TREM2": {
+              "dir": "DOWN",
+              "rank": 20
+            },
+            "CXCL9": {
+              "dir": "UP",
+              "rank": 6
+            },
+            "GBP1": {
+              "dir": "UP",
+              "rank": 4
+            },
+            "HLA-DRA": {
+              "dir": "UP",
+              "rank": 96
+            },
+            "IDO1": {
+              "dir": "UP",
+              "rank": 1
+            }
+          },
+          "top5_up": [
+            "IDO1",
+            "TXN",
+            "SERPING1",
+            "GBP1",
+            "GBP5"
+          ],
+          "top5_down": [
+            "HSPA1A",
+            "APOE",
+            "APOC1",
+            "IL1B",
+            "IER3"
+          ]
+        }
+      }
+    },
+    "HTA8_1023": {
+      "CAF_Fibroblast": {
+        "IFNG": {
+          "compartment": "CAF_Fibroblast",
+          "condition": "IFNG",
+          "n_up": 247,
+          "n_down": 255,
+          "markers": {
+            "COL1A1": {
+              "dir": "DOWN",
+              "rank": 4
+            },
+            "COL1A2": {
+              "dir": "DOWN",
+              "rank": 2
+            },
+            "ACTA2": {
+              "dir": "DOWN",
+              "rank": 33
+            },
+            "SPARC": {
+              "dir": "DOWN",
+              "rank": 3
+            },
+            "IRF1": {
+              "dir": "UP",
+              "rank": 49
+            },
+            "B2M": {
+              "dir": "UP",
+              "rank": 100
+            },
+            "CD274": {
+              "dir": "UP",
+              "rank": 104
+            },
+            "CXCL10": {
+              "dir": "UP",
+              "rank": 3
+            },
+            "GBP1": {
+              "dir": "UP",
+              "rank": 25
+            },
+            "IDO1": {
+              "dir": "UP",
+              "rank": 5
+            }
+          },
+          "top5_up": [
+            "TFPI2",
+            "HLA-DQA1",
+            "CXCL10",
+            "CCL2",
+            "IDO1"
+          ],
+          "top5_down": [
+            "MGP",
+            "COL1A2",
+            "SPARC",
+            "COL1A1",
+            "FOS"
+          ]
+        },
+        "TGFB1": {
+          "compartment": "CAF_Fibroblast",
+          "condition": "TGFB1",
+          "n_up": 247,
+          "n_down": 255,
+          "markers": {
+            "COL1A2": {
+              "dir": "DOWN",
+              "rank": 9
+            },
+            "POSTN": {
+              "dir": "UP",
+              "rank": 12
+            },
+            "SPARC": {
+              "dir": "DOWN",
+              "rank": 26
+            },
+            "HLA-A": {
+              "dir": "DOWN",
+              "rank": 178
+            },
+            "GPNMB": {
+              "dir": "DOWN",
+              "rank": 151
+            }
+          },
+          "top5_up": [
+            "THBS1",
+            "CXCL1",
+            "PTGS2",
+            "CXCL8",
+            "CXCL5"
+          ],
+          "top5_down": [
+            "HSPA1A",
+            "JUN",
+            "EGR1",
+            "HSPA1B",
+            "HSPB1"
+          ]
+        },
+        "IFNG+TGFB1": {
+          "compartment": "CAF_Fibroblast",
+          "condition": "IFNG+TGFB1",
+          "n_up": 249,
+          "n_down": 253,
+          "markers": {
+            "SPARC": {
+              "dir": "DOWN",
+              "rank": 2
+            },
+            "GPNMB": {
+              "dir": "DOWN",
+              "rank": 111
+            }
+          },
+          "top5_up": [
+            "IL1B",
+            "CXCL3",
+            "CXCL2",
+            "CXCL8",
+            "CXCL1"
+          ],
+          "top5_down": [
+            "MGP",
+            "SPARC",
+            "FBLN1",
+            "LUM",
+            "HSPA1A"
+          ]
+        }
+      },
+      "TAM_SPP1_GPNMB": {
+        "IFNG": {
+          "compartment": "TAM_SPP1_GPNMB",
+          "condition": "IFNG",
+          "n_up": 252,
+          "n_down": 256,
+          "markers": {
+            "FN1": {
+              "dir": "DOWN",
+              "rank": 20
+            },
+            "SPARC": {
+              "dir": "DOWN",
+              "rank": 165
+            },
+            "IRF1": {
+              "dir": "UP",
+              "rank": 44
+            },
+            "STAT1": {
+              "dir": "UP",
+              "rank": 34
+            },
+            "HLA-A": {
+              "dir": "UP",
+              "rank": 14
+            },
+            "HLA-B": {
+              "dir": "UP",
+              "rank": 28
+            },
+            "B2M": {
+              "dir": "UP",
+              "rank": 20
+            },
+            "SPP1": {
+              "dir": "DOWN",
+              "rank": 1
+            },
+            "GPNMB": {
+              "dir": "DOWN",
+              "rank": 32
+            },
+            "APOE": {
+              "dir": "DOWN",
+              "rank": 2
+            },
+            "CD163": {
+              "dir": "DOWN",
+              "rank": 70
+            },
+            "MRC1": {
+              "dir": "DOWN",
+              "rank": 13
+            },
+            "TREM2": {
+              "dir": "DOWN",
+              "rank": 53
+            },
+            "CXCL9": {
+              "dir": "UP",
+              "rank": 2
+            },
+            "CXCL10": {
+              "dir": "UP",
+              "rank": 1
+            },
+            "CXCL11": {
+              "dir": "UP",
+              "rank": 29
+            },
+            "GBP1": {
+              "dir": "UP",
+              "rank": 4
+            },
+            "ISG15": {
+              "dir": "UP",
+              "rank": 67
+            },
+            "IDO1": {
+              "dir": "UP",
+              "rank": 3
+            }
+          },
+          "top5_up": [
+            "CXCL10",
+            "CXCL9",
+            "IDO1",
+            "GBP1",
+            "GBP5"
+          ],
+          "top5_down": [
+            "SPP1",
+            "APOE",
+            "IL1B",
+            "APOC1",
+            "MT-ND3"
+          ]
+        },
+        "TGFB1": {
+          "compartment": "TAM_SPP1_GPNMB",
+          "condition": "TGFB1",
+          "n_up": 6,
+          "n_down": 0,
+          "markers": {},
+          "top5_up": [
+            "TNNI2",
+            "HOXA9",
+            "GFER",
+            "CENPJ",
+            "FAIM"
+          ],
+          "top5_down": []
+        },
+        "IFNG+TGFB1": {
+          "compartment": "TAM_SPP1_GPNMB",
+          "condition": "IFNG+TGFB1",
+          "n_up": 254,
+          "n_down": 255,
+          "markers": {
+            "FN1": {
+              "dir": "DOWN",
+              "rank": 221
+            },
+            "SPARC": {
+              "dir": "DOWN",
+              "rank": 228
+            },
+            "IRF1": {
+              "dir": "UP",
+              "rank": 57
+            },
+            "STAT1": {
+              "dir": "UP",
+              "rank": 23
+            },
+            "HLA-A": {
+              "dir": "UP",
+              "rank": 12
+            },
+            "HLA-B": {
+              "dir": "UP",
+              "rank": 19
+            },
+            "B2M": {
+              "dir": "UP",
+              "rank": 14
+            },
+            "CD274": {
+              "dir": "UP",
+              "rank": 89
+            },
+            "SPP1": {
+              "dir": "DOWN",
+              "rank": 1
+            },
+            "GPNMB": {
+              "dir": "DOWN",
+              "rank": 47
+            },
+            "APOE": {
+              "dir": "DOWN",
+              "rank": 5
+            },
+            "MRC1": {
+              "dir": "DOWN",
+              "rank": 26
+            },
+            "TREM2": {
+              "dir": "DOWN",
+              "rank": 55
+            },
+            "CXCL9": {
+              "dir": "UP",
+              "rank": 2
+            },
+            "CXCL10": {
+              "dir": "UP",
+              "rank": 3
+            },
+            "CXCL11": {
+              "dir": "UP",
+              "rank": 40
+            },
+            "GBP1": {
+              "dir": "UP",
+              "rank": 5
+            },
+            "ISG15": {
+              "dir": "UP",
+              "rank": 104
+            },
+            "HLA-DRA": {
+              "dir": "UP",
+              "rank": 200
+            },
+            "IDO1": {
+              "dir": "UP",
+              "rank": 1
+            }
+          },
+          "top5_up": [
+            "IDO1",
+            "CXCL9",
+            "CXCL10",
+            "GBP5",
+            "GBP1"
+          ],
+          "top5_down": [
+            "SPP1",
+            "IL1B",
+            "FTL",
+            "TMSB4X",
+            "APOE"
+          ]
+        }
+      }
+    },
+    "HTA8_1016": {
+      "CAF_Fibroblast": {
+        "IFNG": {
+          "compartment": "CAF_Fibroblast",
+          "condition": "IFNG",
+          "n_up": 249,
+          "n_down": 256,
+          "markers": {
+            "COL1A1": {
+              "dir": "DOWN",
+              "rank": 247
+            },
+            "COL1A2": {
+              "dir": "DOWN",
+              "rank": 11
+            },
+            "POSTN": {
+              "dir": "UP",
+              "rank": 5
+            },
+            "SPARC": {
+              "dir": "DOWN",
+              "rank": 7
+            },
+            "HLA-A": {
+              "dir": "DOWN",
+              "rank": 144
+            },
+            "HLA-B": {
+              "dir": "DOWN",
+              "rank": 185
+            },
+            "GPNMB": {
+              "dir": "DOWN",
+              "rank": 150
+            }
+          },
+          "top5_up": [
+            "KRT17",
+            "KRT14",
+            "KRT16",
+            "THBS1",
+            "POSTN"
+          ],
+          "top5_down": [
+            "MGP",
+            "COL10A1",
+            "HSPB1",
+            "IGFBP5",
+            "ISLR"
+          ]
+        },
+        "TGFB1": {
+          "compartment": "CAF_Fibroblast",
+          "condition": "TGFB1",
+          "n_up": 54,
+          "n_down": 0,
+          "markers": {},
+          "top5_up": [
+            "FCGR2B",
+            "SETDB1",
+            "MMP28",
+            "RASGEF1A",
+            "CKLF"
+          ],
+          "top5_down": []
+        },
+        "IFNG+TGFB1": {
+          "compartment": "CAF_Fibroblast",
+          "condition": "IFNG+TGFB1",
+          "n_up": 247,
+          "n_down": 250,
+          "markers": {
+            "COL1A1": {
+              "dir": "DOWN",
+              "rank": 1
+            },
+            "COL1A2": {
+              "dir": "DOWN",
+              "rank": 4
+            },
+            "COL3A1": {
+              "dir": "DOWN",
+              "rank": 2
+            },
+            "ACTA2": {
+              "dir": "DOWN",
+              "rank": 18
+            },
+            "SPARC": {
+              "dir": "DOWN",
+              "rank": 3
+            },
+            "IRF1": {
+              "dir": "UP",
+              "rank": 103
+            },
+            "GPNMB": {
+              "dir": "DOWN",
+              "rank": 111
+            },
+            "IDO1": {
+              "dir": "UP",
+              "rank": 196
+            }
+          },
+          "top5_up": [
+            "C3",
+            "CCL20",
+            "CXCL1",
+            "ASS1",
+            "CXCL6"
+          ],
+          "top5_down": [
+            "COL1A1",
+            "COL3A1",
+            "SPARC",
+            "COL1A2",
+            "LUM"
+          ]
+        }
+      },
+      "TAM_SPP1_GPNMB": {
+        "IFNG": {
+          "compartment": "TAM_SPP1_GPNMB",
+          "condition": "IFNG",
+          "n_up": 113,
+          "n_down": 0,
+          "markers": {
+            "IRF1": {
+              "dir": "UP",
+              "rank": 27
+            },
+            "STAT1": {
+              "dir": "UP",
+              "rank": 81
+            },
+            "HLA-A": {
+              "dir": "UP",
+              "rank": 28
+            },
+            "HLA-B": {
+              "dir": "UP",
+              "rank": 21
+            },
+            "B2M": {
+              "dir": "UP",
+              "rank": 20
+            },
+            "CXCL9": {
+              "dir": "UP",
+              "rank": 4
+            },
+            "CXCL10": {
+              "dir": "UP",
+              "rank": 1
+            },
+            "CXCL11": {
+              "dir": "UP",
+              "rank": 2
+            },
+            "GBP1": {
+              "dir": "UP",
+              "rank": 8
+            },
+            "ISG15": {
+              "dir": "UP",
+              "rank": 41
+            },
+            "IDO1": {
+              "dir": "UP",
+              "rank": 3
+            }
+          },
+          "top5_up": [
+            "CXCL10",
+            "CXCL11",
+            "IDO1",
+            "CXCL9",
+            "IL1RN"
+          ],
+          "top5_down": []
+        },
+        "TGFB1": {
+          "compartment": "TAM_SPP1_GPNMB",
+          "condition": "TGFB1",
+          "n_up": 350,
+          "n_down": 148,
+          "markers": {
+            "HLA-A": {
+              "dir": "UP",
+              "rank": 159
+            },
+            "HLA-B": {
+              "dir": "UP",
+              "rank": 171
+            },
+            "SPP1": {
+              "dir": "DOWN",
+              "rank": 1
+            },
+            "APOE": {
+              "dir": "DOWN",
+              "rank": 3
+            },
+            "C1QA": {
+              "dir": "DOWN",
+              "rank": 6
+            },
+            "HLA-DRA": {
+              "dir": "DOWN",
+              "rank": 9
+            },
+            "IDO1": {
+              "dir": "UP",
+              "rank": 7
+            }
+          },
+          "top5_up": [
+            "S100A2",
+            "CD7",
+            "VMO1",
+            "C1QB",
+            "SLC7A11"
+          ],
+          "top5_down": [
+            "SPP1",
+            "APOC1",
+            "APOE",
+            "C1QB",
+            "LYZ"
+          ]
+        },
+        "IFNG+TGFB1": {
+          "compartment": "TAM_SPP1_GPNMB",
+          "condition": "IFNG+TGFB1",
+          "n_up": 255,
+          "n_down": 256,
+          "markers": {
+            "SPARC": {
+              "dir": "DOWN",
+              "rank": 240
+            },
+            "IRF1": {
+              "dir": "UP",
+              "rank": 54
+            },
+            "STAT1": {
+              "dir": "UP",
+              "rank": 22
+            },
+            "HLA-A": {
+              "dir": "UP",
+              "rank": 15
+            },
+            "HLA-B": {
+              "dir": "UP",
+              "rank": 31
+            },
+            "B2M": {
+              "dir": "UP",
+              "rank": 41
+            },
+            "CD274": {
+              "dir": "UP",
+              "rank": 164
+            },
+            "SPP1": {
+              "dir": "DOWN",
+              "rank": 3
+            },
+            "GPNMB": {
+              "dir": "DOWN",
+              "rank": 96
+            },
+            "APOE": {
+              "dir": "DOWN",
+              "rank": 2
+            },
+            "MRC1": {
+              "dir": "DOWN",
+              "rank": 231
+            },
+            "TREM2": {
+              "dir": "DOWN",
+              "rank": 68
+            },
+            "CXCL9": {
+              "dir": "UP",
+              "rank": 5
+            },
+            "CXCL10": {
+              "dir": "UP",
+              "rank": 4
+            },
+            "CXCL11": {
+              "dir": "UP",
+              "rank": 76
+            },
+            "GBP1": {
+              "dir": "UP",
+              "rank": 3
+            },
+            "ISG15": {
+              "dir": "UP",
+              "rank": 201
+            },
+            "IDO1": {
+              "dir": "UP",
+              "rank": 2
+            }
+          },
+          "top5_up": [
+            "IFI30",
+            "IDO1",
+            "GBP1",
+            "CXCL10",
+            "CXCL9"
+          ],
+          "top5_down": [
+            "APOC1",
+            "APOE",
+            "SPP1",
+            "TMSB4X",
+            "MT-ND2"
+          ]
+        }
+      }
+    },
+    "HTA8_1005": {
+      "CAF_Fibroblast": {
+        "IFNG": {
+          "compartment": "CAF_Fibroblast",
+          "condition": "IFNG",
+          "n_up": 244,
+          "n_down": 251,
+          "markers": {
+            "COL1A1": {
+              "dir": "DOWN",
+              "rank": 3
+            },
+            "POSTN": {
+              "dir": "UP",
+              "rank": 13
+            },
+            "SPARC": {
+              "dir": "DOWN",
+              "rank": 6
+            },
+            "HLA-A": {
+              "dir": "UP",
+              "rank": 34
+            },
+            "HLA-B": {
+              "dir": "UP",
+              "rank": 29
+            },
+            "GPNMB": {
+              "dir": "DOWN",
+              "rank": 157
+            },
+            "APOE": {
+              "dir": "UP",
+              "rank": 168
+            }
+          },
+          "top5_up": [
+            "CXCL14",
+            "SPINK1",
+            "CXCL3",
+            "CXCL1",
+            "CXCL5"
+          ],
+          "top5_down": [
+            "MGP",
+            "TIMP1",
+            "COL1A1",
+            "HSPA1A",
+            "FOS"
+          ]
+        },
+        "TGFB1": {
+          "compartment": "CAF_Fibroblast",
+          "condition": "TGFB1",
+          "n_up": 9,
+          "n_down": 0,
+          "markers": {},
+          "top5_up": [
+            "MYBL1",
+            "MMP28",
+            "TMEM266",
+            "RHEBL1",
+            "CENPT"
+          ],
+          "top5_down": []
+        },
+        "IFNG+TGFB1": {
+          "compartment": "CAF_Fibroblast",
+          "condition": "IFNG+TGFB1",
+          "n_up": 14,
+          "n_down": 0,
+          "markers": {},
+          "top5_up": [
+            "CXCL14",
+            "ADGRF1",
+            "AMOT",
+            "GABRB3",
+            "FAM162B"
+          ],
+          "top5_down": []
+        }
+      },
+      "TAM_SPP1_GPNMB": {
+        "IFNG": {
+          "compartment": "TAM_SPP1_GPNMB",
+          "condition": "IFNG",
+          "n_up": 252,
+          "n_down": 254,
+          "markers": {
+            "FN1": {
+              "dir": "DOWN",
+              "rank": 22
+            },
+            "SERPINE1": {
+              "dir": "DOWN",
+              "rank": 150
+            },
+            "IRF1": {
+              "dir": "UP",
+              "rank": 65
+            },
+            "STAT1": {
+              "dir": "UP",
+              "rank": 42
+            },
+            "HLA-A": {
+              "dir": "UP",
+              "rank": 14
+            },
+            "HLA-B": {
+              "dir": "UP",
+              "rank": 17
+            },
+            "B2M": {
+              "dir": "UP",
+              "rank": 11
+            },
+            "GPNMB": {
+              "dir": "DOWN",
+              "rank": 26
+            },
+            "APOE": {
+              "dir": "DOWN",
+              "rank": 9
+            },
+            "CD163": {
+              "dir": "DOWN",
+              "rank": 31
+            },
+            "MRC1": {
+              "dir": "DOWN",
+              "rank": 124
+            },
+            "CXCL9": {
+              "dir": "UP",
+              "rank": 3
+            },
+            "CXCL10": {
+              "dir": "UP",
+              "rank": 4
+            },
+            "CXCL11": {
+              "dir": "UP",
+              "rank": 46
+            },
+            "GBP1": {
+              "dir": "UP",
+              "rank": 13
+            },
+            "ISG15": {
+              "dir": "UP",
+              "rank": 84
+            },
+            "IDO1": {
+              "dir": "UP",
+              "rank": 5
+            }
+          },
+          "top5_up": [
+            "IFI30",
+            "HLA-DRB5",
+            "CXCL9",
+            "CXCL10",
+            "IDO1"
+          ],
+          "top5_down": [
+            "CCL18",
+            "MT-ND3",
+            "HSPA1A",
+            "APOC1",
+            "MT-ATP6"
+          ]
+        },
+        "TGFB1": {
+          "compartment": "TAM_SPP1_GPNMB",
+          "condition": "TGFB1",
+          "n_up": 11,
+          "n_down": 0,
+          "markers": {},
+          "top5_up": [
+            "C1QL1",
+            "SDSL",
+            "NPRL3",
+            "CYP2E1",
+            "MMP28"
+          ],
+          "top5_down": []
+        },
+        "IFNG+TGFB1": {
+          "compartment": "TAM_SPP1_GPNMB",
+          "condition": "IFNG+TGFB1",
+          "n_up": 250,
+          "n_down": 255,
+          "markers": {
+            "FN1": {
+              "dir": "DOWN",
+              "rank": 19
+            },
+            "SERPINE1": {
+              "dir": "DOWN",
+              "rank": 175
+            },
+            "TGFB1": {
+              "dir": "UP",
+              "rank": 219
+            },
+            "IRF1": {
+              "dir": "UP",
+              "rank": 97
+            },
+            "STAT1": {
+              "dir": "UP",
+              "rank": 46
+            },
+            "HLA-A": {
+              "dir": "UP",
+              "rank": 16
+            },
+            "HLA-B": {
+              "dir": "UP",
+              "rank": 20
+            },
+            "B2M": {
+              "dir": "UP",
+              "rank": 15
+            },
+            "GPNMB": {
+              "dir": "DOWN",
+              "rank": 28
+            },
+            "APOE": {
+              "dir": "DOWN",
+              "rank": 4
+            },
+            "CD163": {
+              "dir": "DOWN",
+              "rank": 37
+            },
+            "TREM2": {
+              "dir": "DOWN",
+              "rank": 155
+            },
+            "CXCL9": {
+              "dir": "UP",
+              "rank": 5
+            },
+            "CXCL10": {
+              "dir": "UP",
+              "rank": 3
+            },
+            "CXCL11": {
+              "dir": "UP",
+              "rank": 70
+            },
+            "GBP1": {
+              "dir": "UP",
+              "rank": 7
+            },
+            "ISG15": {
+              "dir": "UP",
+              "rank": 87
+            },
+            "HLA-DRA": {
+              "dir": "UP",
+              "rank": 68
+            },
+            "IDO1": {
+              "dir": "UP",
+              "rank": 2
+            }
+          },
+          "top5_up": [
+            "IFI30",
+            "IDO1",
+            "CXCL10",
+            "HLA-DRB5",
+            "CXCL9"
+          ],
+          "top5_down": [
+            "CCL18",
+            "MT-ND3",
+            "APOC1",
+            "APOE",
+            "TMSB4X"
+          ]
+        }
+      }
+    }
+  },
+  "clinical_evidence": {
+    "Afatinib": {
+      "drug_class": "Irreversible covalent dual EGFR/ERBB2 tyrosine kinase inhibitor",
+      "chembl_id": "CHEMBL1173655",
+      "targets": "EGFR (covalent Cys797, IC50 ~0.5 nM), ERBB2 (IC50 ~14 nM)",
+      "pdb_structure": "PDB 4G5J (2.80 A, Human EGFR kinase covalently bound to Afatinib at Cys797)",
+      "clinical_trials": "Phase Ib NCT02364609 (Afatinib + Pembrolizumab in EGFR-mutant NSCLC); FDA/CDSCO approved for EGFR-mutant NSCLC",
+      "ncg_nccn_guideline": "NCG India / NCCN NSCLC Guidelines: Category 1 / standard targeted TKI option for sensitizing EGFR mutations (exon 19 del, L858R, uncommon G719X/S768I/L861Q). Preclinical immunomodulatory sensitization in B2M-low non-EGFR-stratified LUAD requires wet-lab confirmation.",
+      "study2_finding": "Cleanest TKI immuno-sensitizer: +IFITM1 (7/8, p=0.0007), +IFITM3 (6/8, p=0.0035), +ISG15 (6/8), +IFI6 (5/8), +B2M (5/8), -CCND1 (6/8), 0/8 CD274 surge, 0/8 SERPINE1 escape."
+    },
+    "Binimetinib": {
+      "drug_class": "Allosteric MEK1/2 inhibitor",
+      "chembl_id": "CHEMBL3187723",
+      "targets": "MAP2K1 (MEK1, IC50 ~12 nM), MAP2K2 (MEK2)",
+      "pdb_structure": "PDB 7JUR (MEK1-KSR1-Binimetinib ternary complex)",
+      "clinical_trials": "FDA approved with Encorafenib in BRAF V600E metastatic NSCLC (PHAROS, NCT03915951); MEK+ICI combination trials active",
+      "ncg_nccn_guideline": "NCG/NCCN NSCLC: BRAF V600E targeted regimen (with encorafenib). Standalone immuno-sensitization and SMAD3 suppression are preclinical hypotheses requiring wet-lab confirmation.",
+      "study2_finding": "Top MEK immuno-sensitizer: +IFITM3 (8/8, p=8e-5), +IFITM1 (6/8), +ISG15 (6/8), +IFI6 (4/8), +B2M/+HLA-A/B (5/8), SOLE SMAD3 suppressor across all 16 drugs (4/8 vs 0/120, Fisher p=6.9e-6), 0/8 CD274 surge."
+    },
+    "Trametinib": {
+      "drug_class": "Allosteric MEK1/2 inhibitor",
+      "chembl_id": "CHEMBL2103875",
+      "targets": "MAP2K1 (MEK1, IC50 0.7-0.9 nM), MAP2K2 (MEK2)",
+      "pdb_structure": "PDB 7JUR / MEK1-KSR structural class",
+      "clinical_trials": "FDA/CDSCO approved with Dabrafenib in BRAF V600E NSCLC",
+      "ncg_nccn_guideline": "NCG/NCCN NSCLC: BRAF V600E combination standard. Orthogonal TGFB1/EGR1 suppression in non-BRAF LUAD is a preclinical hypothesis.",
+      "study2_finding": "Orthogonal MEK split vs Binimetinib: selectively suppresses -TGFB1 (6/8, p=0.0035) and -EGR1 (7/8, p=0.020) with 0/8 CD274 and 0/8 SERPINE1 escape."
+    },
+    "Tucatinib": {
+      "drug_class": "Selective reversible ERBB2 (HER2) tyrosine kinase inhibitor",
+      "chembl_id": "CHEMBL2105737",
+      "targets": "ERBB2 (IC50 = 2.0 nM), EGFR (IC50 = 449 nM; 225-fold weaker on EGFR)",
+      "pdb_structure": "PDB 8VB5 (ERBB2 kinase bound to Tucatinib)",
+      "clinical_trials": "FDA approved for HER2+ breast/colorectal; active HER2-mutant NSCLC trials",
+      "ncg_nccn_guideline": "Not interchangeable with dual EGFR/HER2 covalent Afatinib for EGFR-driven IFN/MHC-I induction.",
+      "study2_finding": "Sharp intraclass divergence vs Afatinib: suppresses -CCND1 (7/8, p=0.0007) with 0/8 Type-I IFN genes (IFITM1/IFITM3/ISG15/IFI6) and only 1/8 B2M."
+    },
+    "Abemaciclib": {
+      "drug_class": "Selective CDK4/6 inhibitor",
+      "chembl_id": "CHEMBL3301610",
+      "targets": "CDK4 (IC50 ~2 nM), CDK6 (IC50 ~10 nM)",
+      "pdb_structure": "PDB 5L2S (CDK6-Abemaciclib)",
+      "clinical_trials": "Tested in KRAS-mutant NSCLC (JUNIPER) and CDK4/6 + anti-PD-1 immuno-priming studies",
+      "ncg_nccn_guideline": "Preclinical MHC-I/immunogenic cell death (CALR) priming hypothesis in LUAD.",
+      "study2_finding": "Balanced immunogenic sensitizer: +B2M (5/8), +CALR (5/8), 0/8 CD274 surge, 0/8 SERPINE1 escape."
+    },
+    "Pitavastatin": {
+      "drug_class": "Lipophilic HMG-CoA reductase inhibitor (statin) + NR4A2 agonist",
+      "chembl_id": "CHEMBL1201753",
+      "targets": "HMGCR (IC50 ~6.8 nM); ChEMBL-confirmed human NR4A2/Nurr1 agonist (EC50 = 120 nM)",
+      "pdb_structure": "PDB 1OVL (Human NR4A2/Nurr1 ligand-binding domain)",
+      "clinical_trials": "Observational & repurposing statin+ICI NSCLC studies (no approved monotherapy indication)",
+      "ncg_nccn_guideline": "CAUTION: Translational cliff discovered between 2D A549 cell lines and real human LUAD tumors.",
+      "study2_finding": "ESCAPE ALERT: Induces +B2M (7/8) and +NR4A2 (6/8) BUT couples it to +SERPINE1/PAI-1 fibrotic escape (7/8, p=0.0007) and +COL6A3 (8/8), especially risky in STK11-low (rho=-0.729, p=0.040) and SMAD3-low (rho=-0.770, p=0.026) tumors."
+    },
+    "Ropivacaine": {
+      "drug_class": "Amide local anesthetic (voltage-gated Na+ channel blocker)",
+      "chembl_id": "CHEMBL1200459",
+      "targets": "SCN5A/SCN9A/SCN10A; ChEMBL off-target KCNH2/hERG (~13-21 uM)",
+      "pdb_structure": "Nav channel structural class",
+      "clinical_trials": "Perioperative regional analgesia in thoracic surgery; NOT an approved antineoplastic",
+      "ncg_nccn_guideline": "WARNING: Major cell-line to human-patient translational cliff.",
+      "study2_finding": "HIGH-RISK ESCAPE ALERT: Flipped from 0/20 CD274 in A549 to 7/8 (+CD274/PD-L1, p=0.0007; 14/16 pooled with Levobupivacaine, p<1e-14) with 0/8 B2M rescue in real human LUAD."
+    },
+    "Levobupivacaine": {
+      "drug_class": "Amide local anesthetic (S-enantiomer bupivacaine)",
+      "chembl_id": "CHEMBL1201246",
+      "targets": "Voltage-gated Na+ channels; KCNH2/hERG (~13-21 uM)",
+      "pdb_structure": "Nav channel structural class",
+      "clinical_trials": "Perioperative anesthesia only",
+      "ncg_nccn_guideline": "WARNING: Identical PD-L1 surge cliff as Ropivacaine (Jaccard=0.717).",
+      "study2_finding": "HIGH-RISK ESCAPE ALERT: 7/8 +CD274 (PD-L1) induction in real human LUAD with 0/8 B2M rescue."
+    },
+    "Decitabine": {
+      "drug_class": "DNA methyltransferase (DNMT1) hypomethylating agent",
+      "chembl_id": "CHEMBL1201129",
+      "targets": "DNMT1",
+      "pdb_structure": "DNMT1-DNA complex",
+      "clinical_trials": "Epigenetic priming trials in NSCLC",
+      "ncg_nccn_guideline": "DISQUALIFIED IN CELLGEMMA AUDIT: Shared non-specific Aspirin drift artifact.",
+      "study2_finding": "ARTIFACT FLAG: High Jaccard overlap with negative control Aspirin (J=0.271) and unbalanced Up/Dn drift ratio (3.60x); 0/8 B2M rescue. Disqualified from prioritized leads."
+    },
+    "Pravastatin": {
+      "drug_class": "Hydrophilic HMG-CoA reductase inhibitor",
+      "chembl_id": "CHEMBL1144",
+      "targets": "HMGCR",
+      "pdb_structure": "PDB 1HW8 (HMGCR-statin complex)",
+      "clinical_trials": "LUNGSTAR Phase III trial (negative for OS in SCLC)",
+      "ncg_nccn_guideline": "DISQUALIFIED IN CELLGEMMA AUDIT: Shared Aspirin non-specific drift.",
+      "study2_finding": "ARTIFACT FLAG: J_vs_Aspirin=0.217, Up/Dn=3.11x, SMAD3 UP in 5/8 patients, only 1/8 B2M."
+    },
+    "Tofacitinib": {
+      "drug_class": "JAK1/2/3 inhibitor",
+      "chembl_id": "CHEMBL221959",
+      "targets": "JAK1/JAK2/JAK3",
+      "pdb_structure": "PDB 3EYG (JAK3-Tofacitinib)",
+      "clinical_trials": "Autoimmune indications; JAK inhibition suppresses IFN-gamma signaling in stimulated immune cells",
+      "ncg_nccn_guideline": "HONEST MODEL CAVEAT: Do NOT recommend clinically for IFN activation without resolving unstimulated vs cytokine-stimulated biology.",
+      "study2_finding": "CAVEAT: Unexpectedly up-shifted IFITM1/B2M/ISG15 in unstimulated epithelial cells in CellGemma, contrary to known JAK-STAT inhibition under exogenous IFN-gamma. Flagged as model limitation."
+    },
+    "Aspirin": {
+      "drug_class": "COX-1/2 inhibitor (Study 2 negative specificity control)",
+      "chembl_id": "CHEMBL25",
+      "targets": "PTGS1/PTGS2",
+      "pdb_structure": "PDB 3N8Y",
+      "clinical_trials": "Negative control comparator",
+      "ncg_nccn_guideline": "Negative specificity benchmark only.",
+      "study2_finding": "Entered unbalanced drift mode (Up/Dn=4.65x, CALR+ 8/8, HLA-C+ 7/8), exposing non-specific Decitabine/Pravastatin artifacts."
+    },
+    "IDO1_Checkpoint_Biology": {
+      "drug_class": "Myeloid metabolic checkpoint (Indoleamine 2,3-dioxygenase 1)",
+      "chembl_id": "CHEMBL4685",
+      "targets": "IDO1 (tryptophan -> kynurenine immunosuppression)",
+      "pdb_structure": "PDB 6E46 (IDO1-Epacadostat)",
+      "clinical_trials": "KEYNOTE-654 / ECHO-305 (NCT03322540): Epacadostat + Pembrolizumab failed in unselected NSCLC; biomarker-selected SPP1+/TREM2+ TAM high patients were never prospectively stratified",
+      "ncg_nccn_guideline": "Explains clinical failure of unselected IDO1+PD-1 blockade and motivates SPP1+/TREM2+ TAM biomarker stratification.",
+      "study2_finding": "In 4/4 real human LUAD SPP1+/GPNMB+/TREM2+ TAMs, IFNG+TGFB1 collapses SPP1/TREM2/GPNMB/APOE and induces CXCL9/HLA-A/B2M, BUT pushes IDO1 to rank #1-#2 (4/4) and expands CD274 (1/4 -> 3/4)."
+    }
+  }
+}

@@ -1,0 +1,9 @@
+Apache License 2.0 (Code) / Creative Commons Attribution 4.0 International (Manuscript, Figures & Audit Data)
+
+Copyright (c) 2026 Pranay Nitin Mane — Stylomo AI Technologies Private Limited (Maharashtra, India)
+
+Licensed under the Apache License, Version 2.0 for source code and CC BY 4.0 for manuscript text,
+figures, and derived benchmark tables. Upstream model weights (`google/medgemma-2-E4B-it` and
+`google/cellgemma-e4b`) remain governed by Google's Health AI Developer Foundations (HAI-DEF) Terms of Use.
+Public human scRNA-seq (MSK HTAN LUAD, CZ CELLxGENE) and H&E pathology tiles (NCI GDC TCGA-LUAD)
+remain subject to their original open-access repository citations and terms.

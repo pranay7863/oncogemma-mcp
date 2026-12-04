@@ -1,0 +1,9 @@
+vignette_id,city,expected_icd10,phaseA_json_valid,phaseA_strict_fhir_r4,phaseA_elapsed_s,phaseB_json_valid,phaseB_strict_fhir_r4,phaseB_icd10,phaseB_dob,phaseB_elapsed_s,phaseB_age_ok,phaseB_stage_ok,phaseB_lobe_icd10_ok,phaseB_pdl1_ok,phaseB_city_ok
+IN_NCG_01,Pune,C34.11,0,0,102.95,1,1,C34.11,1968-01-01,34.62,1,1,1,1,1
+IN_NCG_02,Nagpur,C34.32,0,0,102.71,1,1,C34.32,1962-01-01,35.61,1,1,1,1,1
+IN_NCG_03,Mumbai,C34.90,1,0,95.62,1,1,C34.90,1974-01-01,16.04,1,1,1,1,1
+IN_NCG_04,Nashik,C34.2,0,0,103.44,1,1,C34.2,1965-01-01,14.97,1,1,1,1,1
+IN_NCG_05,Aurangabad,C34.12,1,0,91.37,1,1,C34.12,1982-01-01,41.26,1,1,1,1,1
+IN_NCG_06,Thane,C34.90,1,0,102.97,1,1,C34.90,1970-01-01,40.96,1,1,1,1,1
+IN_NCG_07,Solapur,C34.12,0,0,103.95,1,1,C34.12,1959-01-01,31.79,1,1,1,1,1
+IN_NCG_08,Dhule,C34.31,0,0,104.36,1,1,C34.31,1956-01-01,32.51,1,1,1,1,1

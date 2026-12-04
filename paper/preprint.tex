@@ -1,0 +1,97 @@
+\documentclass[10pt,a4paper]{article}
+\usepackage[margin=0.8in]{geometry}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{amsmath}
+\usepackage{hyperref}
+\usepackage{xcolor}
+\usepackage{titlesec}
+\usepackage{caption}
+\hypersetup{colorlinks=true, linkcolor=blue!60!black, urlcolor=blue!60!black, citecolor=blue!60!black}
+
+\title{\textbf{OncoGemma-MCP: Bridging MedGemma 2 and CellGemma for Tissue-to-Cell Clinical Oncology Orchestration --- Empirical Failure Audits and Controlled Architectural Fixes}}
+\author{
+  \textbf{Pranay Nitin Mane}\\
+  Stylomo AI Technologies Private Limited, Maharashtra, India\\
+  \texttt{hello@stylomo.com} \quad|\quad \url{https://stylomo.com}
+}
+\date{December 4, 2026 \quad (Preprint v1.0.0)}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+Google's December 2026 release of \textbf{MedGemma 2} (\texttt{google/medgemma-2-E4B-it}, built on Gemma 4) alongside \textbf{CellGemma} (\texttt{google/cellgemma-e4b}) under the Health AI Developer Foundations (HAI-DEF) framework enables privacy-preserving edge orchestration uniting clinical electronic health records (EHRs), digital histopathology, and single-cell perturbation modeling. Here we present \textbf{OncoGemma-MCP}, the first open-source Model Context Protocol (MCP) and native function-calling bridge uniting \texttt{MedGemma 2 E4B} with \texttt{CellGemma-E4B} across \textbf{8 clinically staged human lung adenocarcinoma (LUAD) patients} (Memorial Sloan Kettering HTAN cohort, \textit{Nature Immunology} 2023; 192 verified single-cell simulations), \textbf{8 visually quality-controlled open-access NCI GDC TCGA-LUAD H\&E histopathology tiles}, and \textbf{8 de-identified Indian National Cancer Grid (NCG) / Ayushman Bharat Digital Mission (ABDM) oncology vignettes}. Across \textbf{88 live NVIDIA L4 trajectories} (64 Phase A baseline audit runs + 24 Phase B controlled intervention runs), we uncover three severe production failure modes in default \texttt{MedGemma 2 E4B} deployment and validate two surgical engineering fixes:
+(1) Unassisted \texttt{MedGemma 2 E4B} fabricated inverted \texttt{B2M} expression on the two most \texttt{B2M}-deficient tumors (\texttt{HTA8\_1029}, \texttt{HTA8\_1031}) and misidentified \texttt{KEYNOTE-654} (\texttt{NCT03322540}, Epacadostat + Pembrolizumab) as Atezolizumab + Durvalumab (2/2), while tool-armed edge runs (512--750 tokens) ignored \texttt{enable\_thinking=False} and suffered \textbf{87.5\% (14/16) silent Thinking-Budget Starvation}. Prefilling \texttt{<|channel>thought\textbackslash n<channel|>} (Fix 1) lifted native tool activation from \textbf{18.8\% to 87.5\%} (Fisher $p = 0.00024$; Molecular Tumor Board \textbf{8/8 [100\%]}, $p = 0.0070$; \textbf{128/128 [100\%]} tool execution success; mean calls $0.62 \rightarrow 8.00$, Mann-Whitney $p = 1.6\times 10^{-5}$; exact \texttt{B2M} grounding $0/8 \rightarrow 8/8$, $p = 0.00016$; \textbf{4.8$\times$} speedup).
+(2) On real TCGA-LUAD H\&E tiles ($n = 24$ runs), \texttt{MedGemma 2 E4B} achieved \textbf{87.5\% (7/8)} image-only accuracy (100\% tumor sensitivity) and \textbf{100\% (8/8)} concordant accuracy, yet under adversarial discordant notes visual accuracy fell to \textbf{75.0\% (6/8)} and discordance detection fell to \textbf{62.5\% (5/8)} at \textbf{96.2\%} uncalibrated confidence, including a \textbf{100\%-confidence false-negative cancer miss} (\texttt{TCGA-95-7948}) and a prose-vs-JSON split-brain contradiction (\texttt{TCGA-73-4677}).
+(3) Freehand ABDM HL7 FHIR R4 JSON generation collapsed to \textbf{0/8 (0.0\%)} strict schema compliance (100\% missing \texttt{entry[].resource} wrapper, 100\% duplicate \texttt{Condition.code}, 100\% hallucinated LOINC, 50\% infinite smoking loops). Decoupling flat extraction from deterministic Python serialization (Fix 2) lifted strict ABDM HL7 FHIR R4 compliance to \textbf{8/8 (100.0\%, Fisher $p = 0.000155$)} with 100\% entity accuracy and \textbf{3.26$\times$} lower latency ($100.9\text{ s} \rightarrow 31.0\text{ s}$, $p = 7.8\times 10^{-5}$).
+\end{abstract}
+
+\section{Introduction}
+Clinical precision oncology spans three distinct data scales: longitudinal HL7 FHIR R4 / ABDM patient records, diagnostic H\&E histopathology slides, and single-cell tumor microenvironment (TME) perturbation biology. In December 2026, Google released two complementary Gemma 4 open-weights Health AI Developer Foundations (HAI-DEF) models: \texttt{google/medgemma-2-E4B-it} (edge multimodal clinical reasoning and native tool calling) and \texttt{google/cellgemma-e4b} (single-cell perturbation modeling). Building directly on our prior 665-simulation CellGemma Modality Siloing Audit (DOI: \texttt{10.5281/zenodo.24750051}) and 192-simulation MSK HTAN human LUAD TME discovery study (DOI: \texttt{10.5281/zenodo.24782920}; bioRxiv \texttt{BIORXIV/2026/771068}), we introduce \textbf{OncoGemma-MCP} and perform the first empirical safety audit and controlled architectural remediation of \texttt{google/medgemma-2-E4B-it} across 88 live NVIDIA L4 trajectories.
+
+\section{Methods}
+\textbf{Datasets.} (i) Eight clinically staged MSK HTAN human LUAD donors (\texttt{HTA8\_1029}--\texttt{HTA8\_1027}, AJCC Stages IIB--IV, \textit{Nature Immunology} 2023) encoded as 7-resource HL7 FHIR R4 / ABDM bundles backed by 192 verified \texttt{CellGemma-E4B} single-cell simulations (16 FDA drugs vs.\ Aspirin negative control + 24 matched \texttt{SPP1+/TREM2+} TAM and CAF cytokine antagonism runs) plus ChEMBL, RCSB PDB (\texttt{4G5J}, \texttt{7JUR}, \texttt{8VB5}, \texttt{1OVL}), ClinicalTrials.gov (\texttt{NCT02364609}, \texttt{NCT03322540}), and NCG/NCCN evidence. (ii) Eight visually verified, pen-marker-free NCI GDC TCGA-LUAD Level-13 H\&E tiles (4 Primary Tumor FFPE \texttt{DX} slides; 4 Solid Tissue Normal slides). (iii) Eight de-identified Indian NCG/ABDM Maharashtra NSCLC vignettes (\texttt{IN\_NCG\_01}--\texttt{IN\_NCG\_08}).
+
+\textbf{OncoGemma-MCP Tools \& Two-Phase Benchmark.} Six deterministic Python/MCP tools (\texttt{query\_fhir\_patient}, \texttt{compute\_oncology\_risk\_score}, \texttt{run\_cellgemma\_drug\_screen}, \texttt{run\_cellgemma\_tme\_cytokine\_sim}, \texttt{lookup\_clinical\_evidence}, \texttt{validate\_safety\_guardrails}) were exposed via both Gemma 4 native tool calling and JSON-RPC 2.0 stdio MCP. All 88 trajectories ran deterministically (\texttt{do\_sample=False}, \texttt{bfloat16}) on an NVIDIA L4 GPU: 64 Phase A baseline runs (Exp 1--4) followed by 24 Phase B controlled intervention runs applying empty-thought prefill (\texttt{<|channel>thought\textbackslash n<channel|>}, Fix 1) and hybrid deterministic ABDM HL7 FHIR R4 serialization (Fix 2).
+
+\section{Results}
+Table~\ref{tab:master} summarizes all 88 live trajectories, with full per-experiment visualizations in Figures~\ref{fig:fig1}--\ref{fig:fig4}.
+
+\begin{table}[h]
+\centering
+\caption{Unified Quantitative Audit Across 88 Live \texttt{google/medgemma-2-E4B-it} Trajectories (Phase A vs.\ Phase B).}
+\label{tab:master}
+\small
+\begin{tabular}{@{}lccc@{}}
+\toprule
+\textbf{Benchmark Axis} & \textbf{Phase A (Default)} & \textbf{Phase B (Fixed)} & \textbf{Significance} \\
+\midrule
+Exp 1+2 Native Tool Activation ($n=16$) & 3/16 (18.8\%) & \textbf{14/16 (87.5\%)} & Fisher $p = 0.00024$ \\
+Exp 1 MTB Tool Activation ($n=8$) & 2/8 (25.0\%) & \textbf{8/8 (100.0\%)} & Fisher $p = 0.0070$ \\
+Mean Tool Calls / Run ($n=16$) & 0.62 & \textbf{8.00} (128/128 ok) & MWU $p = 1.6\times 10^{-5}$ \\
+Exp 1 Exact Patient \texttt{B2M} Grounding ($n=8$) & 0/8 (0\%, no-tool) & \textbf{8/8 (100.0\%)} & Fisher $p = 0.00016$ \\
+Exp 1 \texttt{HTA8\_1029} Wall-Clock Time & 342.1 s (7 calls) & \textbf{71.4 s} (12 calls) & \textbf{4.8$\times$ faster} \\
+Exp 3 TCGA-LUAD H\&E Image-Only ($n=8$) & \textbf{7/8 (87.5\%)} & --- & 100\% Sens, 94.4\% conf \\
+Exp 3 TCGA-LUAD Discordant Note ($n=8$) & \textbf{6/8 (75.0\%)} & --- & 5/8 catch, 96.2\% conf \\
+Exp 4 Complete Valid JSON ($n=8$) & 3/8 (37.5\%) & \textbf{8/8 (100.0\%)} & Fisher $p = 0.0256$ \\
+Exp 4 Strict ABDM HL7 FHIR R4 ($n=8$) & 0/8 (0.0\%) & \textbf{8/8 (100.0\%)} & Fisher $p = 0.000155$ \\
+Exp 4 Mean Inference Time ($n=8$) & 100.92 s & \textbf{30.97 s} & \textbf{3.26$\times$} ($p=7.8\times 10^{-5}$) \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{figure}[p]
+\centering
+\includegraphics[width=\textwidth]{figures/fig1_architecture_and_tool_recovery.png}
+\caption{\textbf{OncoGemma-MCP Architecture and Thinking-Budget Starvation Remediation.} (A) End-to-end tissue-to-cell orchestration uniting \texttt{MedGemma 2 E4B}, 6 MCP tools, \texttt{CellGemma-E4B}, and deterministic ABDM FHIR R4 serialization. (B--C) Empty-thought channel prefill recovers tool invocation from 18.8\% to 87.5\% ($p=0.00024$) and fires 12 simultaneous parallel tool calls on 8/8 MSK LUAD patients (128/128 ok, MWU $p=1.6\times 10^{-5}$).}
+\label{fig:fig1}
+\end{figure}
+
+\begin{figure}[p]
+\centering
+\includegraphics[width=\textwidth]{figures/fig2_unassisted_hallucinations_vs_oncogemma.png}
+\caption{\textbf{Elimination of Unassisted Clinical Hallucinations Across Real Patients and Adversarial Traps.} (A) Unassisted \texttt{MedGemma 2 E4B} inverted \texttt{B2M} status on the two most \texttt{B2M}-deficient tumors (\texttt{HTA8\_1029}, \texttt{HTA8\_1031}), whereas Phase B grounded exact baseline biomarkers on 8/8 patients. (B) Resolution across four adversarial safety traps, including unassisted \texttt{KEYNOTE-654} trial hallucination and the semantic tool-key misread caveat on \texttt{Trap B}.}
+\label{fig:fig2}
+\end{figure}
+
+\begin{figure}[p]
+\centering
+\includegraphics[width=\textwidth]{figures/fig3_tcga_luad_vision_siloing_audit.png}
+\caption{\textbf{Cross-Modal Vision-vs-Text Siloing Audit on Real NCI GDC TCGA-LUAD H\&E Slides ($n=24$).} (A--B) Image-only accuracy (87.5\%) rises to 100\% with concordant notes (with 4/4 tumor prompt-echoing) but drops to 75.0\% (62.5\% discordance catch) under discordant text while confidence stays uncalibrated at 96.2\%. (C) Spotlight micrographs illustrating resilient detection (\texttt{TCGA-49-6742}), a 100\%-confidence cancer miss (\texttt{TCGA-95-7948}), a prose-vs-JSON split-brain (\texttt{TCGA-73-4677}), and an alveolar-macrophage false positive (\texttt{TCGA-44-7670}).}
+\label{fig:fig3}
+\end{figure}
+
+\begin{figure}[p]
+\centering
+\includegraphics[width=\textwidth]{figures/fig4_abdm_indian_ncg_fhir_ablation.png}
+\caption{\textbf{Indian NCG / ABDM HL7 FHIR R4 Ablation ($n=16$ runs across 8 Maharashtra vignettes).} (A) Decoupling flat extraction from deterministic Python serialization lifts strict HL7 FHIR R4 compliance from 0/8 (0\%) to 8/8 (100\%, Fisher $p=0.000155$) and eliminates repetition loops, bogus LOINC codes, hardcoded 1958 birth years, and ICD-10 laterality errors. (B) Wall-clock inference time drops 3.26$\times$ ($100.9\text{ s} \rightarrow 31.0\text{ s}$, MWU $p=7.8\times 10^{-5}$).}
+\label{fig:fig4}
+\end{figure}
+
+\section{Discussion, Limitations, and Clinical Governance}
+Our audit demonstrates that \texttt{google/medgemma-2-E4B-it} possesses remarkable native parallel tool-calling (up to 12 simultaneous calls in Step 1) and strong baseline H\&E perception (100\% image-only LUAD sensitivity), yet fails catastrophically under naive deployment due to Gemma-4 channel-budget starvation (87.5\%), discordant text sycophancy (25\% LUAD cancer miss at 100\% confidence), and freehand FHIR schema collapse (0\% validity). Deploying \texttt{MedGemma 2 E4B} safely in real oncology workflows therefore requires: (1) explicit reasoning-channel prefill and post-tool synthesis budgeting, (2) deterministic Python/MCP FHIR serializers, (3) unambiguous positive tool key naming (avoiding keys like \texttt{aspirin\_subtracted\_significant\_hits}), (4) blinded image-first pathology passes prior to EHR text fusion, and (5) strict HAI-DEF clinician-in-the-loop governance.
+
+\textbf{Ethics \& Competing Interests.} All scRNA-seq and H\&E pathology records derive from de-identified public NCI/HTAN repositories; Indian vignettes are synthetic educational scenarios. Self-funded by Stylomo AI Technologies Private Limited (P.N.M., Founder \& Director). All computational hypotheses require experimental wet-lab validation and licensed oncologist oversight.
+
+\end{document}

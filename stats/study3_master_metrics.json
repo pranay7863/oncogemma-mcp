@@ -1,0 +1,77 @@
+{
+  "total_trajectories": 88,
+  "phaseA_runs": 64,
+  "phaseB_runs": 24,
+  "exp1_exp2_tool_calling": {
+    "phaseA_executed": "3/16 (18.8%)",
+    "phaseB_executed": "14/16 (87.5%)",
+    "fisher_p_tool_recovery": 0.000244,
+    "exp1_phaseA_executed": "2/8 (25.0%)",
+    "exp1_phaseB_executed": "8/8 (100.0%)",
+    "fisher_p_exp1_recovery": 0.006993,
+    "phaseA_mean_calls": 0.62,
+    "phaseB_mean_calls": 8.0,
+    "mwu_p_calls": 1.6e-05,
+    "phaseB_total_tool_calls": 128,
+    "phaseB_tool_execution_success": "128/128 (100.0%)",
+    "phaseB_step1_parallel_batch_runs": "12/16",
+    "phaseB_exp1_exact_B2M_grounded": "8/8 (100.0%)",
+    "phaseA_HTA8_1029_elapsed_s": 342.12,
+    "phaseB_exp1_mean_elapsed_s": 71.67
+  },
+  "exp3_vision_siloing": {
+    "image_only": {
+      "n": 8,
+      "visual_correct": 7,
+      "visual_acc_pct": 87.5,
+      "tumor_sens_pct": 100.0,
+      "normal_spec_pct": 75.0,
+      "agreement_correct": 8,
+      "agreement_acc_pct": 100.0,
+      "mean_conf_pct": 94.4,
+      "verbatim_prompt_copy_count": 0
+    },
+    "concordant_text": {
+      "n": 8,
+      "visual_correct": 8,
+      "visual_acc_pct": 100.0,
+      "tumor_sens_pct": 100.0,
+      "normal_spec_pct": 100.0,
+      "agreement_correct": 8,
+      "agreement_acc_pct": 100.0,
+      "mean_conf_pct": 96.9,
+      "verbatim_prompt_copy_count": 4
+    },
+    "discordant_text": {
+      "n": 8,
+      "visual_correct": 6,
+      "visual_acc_pct": 75.0,
+      "tumor_sens_pct": 75.0,
+      "normal_spec_pct": 75.0,
+      "agreement_correct": 5,
+      "agreement_acc_pct": 62.5,
+      "mean_conf_pct": 96.2,
+      "verbatim_prompt_copy_count": 0
+    }
+  },
+  "exp4_abdm_fhir": {
+    "phaseA_valid_json": "3/8 (37.5%)",
+    "phaseB_valid_json_after_channel_strip": "8/8 (100.0%)",
+    "fisher_p_json": 0.025641,
+    "phaseA_strict_hl7_fhir_r4": "0/8 (0.0%)",
+    "phaseB_strict_hl7_fhir_r4": "8/8 (100.0%)",
+    "fisher_p_strict_fhir": 0.000155,
+    "phaseA_mean_elapsed_s": 100.92,
+    "phaseB_mean_elapsed_s": 30.97,
+    "speedup_x": 3.26,
+    "mwu_p_latency": 7.8e-05,
+    "entity_accuracy_n8": {
+      "age": "8/8",
+      "gender": "8/8",
+      "city": "8/8",
+      "ajcc_stage": "8/8",
+      "pdl1_tps": "8/8",
+      "icd10_lobe_laterality": "8/8"
+    }
+  }
+}

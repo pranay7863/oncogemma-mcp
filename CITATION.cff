@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+title: "OncoGemma-MCP: Bridging MedGemma 2 and CellGemma for Tissue-to-Cell Clinical Oncology Orchestration — Empirical Failure Audits and Controlled Architectural Fixes"
+message: "If you use OncoGemma-MCP, the 88-trajectory MedGemma 2 E4B audit dataset, or the deterministic ABDM HL7 FHIR R4 serializer, please cite this work."
+type: software
+authors:
+  - family-names: "Mane"
+    given-names: "Pranay Nitin"
+    affiliation: "Stylomo AI Technologies Private Limited, Maharashtra, India"
+    email: "hello@stylomo.com"
+version: "1.0.0"
+date-released: "2026-12-04"
+license: "Apache-2.0"
+repository-code: "https://github.com/pranay7863/oncogemma-mcp"
+keywords:
+  - MedGemma 2
+  - CellGemma
+  - HAI-DEF
+  - Model Context Protocol
+  - HL7 FHIR R4
+  - ABDM
+  - Lung Adenocarcinoma
+  - Digital Pathology
+  - Clinical AI Safety

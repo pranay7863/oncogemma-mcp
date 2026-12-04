@@ -1,0 +1,354 @@
+{
+  "resourceType": "Bundle",
+  "id": "fhir-abdm-bundle-HTA8_1023",
+  "meta": {
+    "profile": [
+      "http://hl7.org/fhir/StructureDefinition/Bundle",
+      "https://nrces.in/ndhm/fhir/r4/StructureDefinition/DiagnosticReportRecord"
+    ],
+    "source": "MSK-HTAN-LUAD-NatureImmunology-2023-CELLxGENE-d41f45c1"
+  },
+  "type": "collection",
+  "timestamp": "2026-12-04T08:40:00+05:30",
+  "entry": [
+    {
+      "resource": {
+        "resourceType": "Patient",
+        "id": "HTA8_1023",
+        "identifier": [
+          {
+            "system": "https://humantumoratlas.org/donor",
+            "value": "HTA8_1023"
+          },
+          {
+            "system": "https://mskcc.org/sample",
+            "value": "1262C"
+          }
+        ],
+        "gender": "female",
+        "active": true
+      }
+    },
+    {
+      "resource": {
+        "resourceType": "Condition",
+        "id": "cond-luad-HTA8_1023",
+        "subject": {
+          "reference": "Patient/HTA8_1023"
+        },
+        "clinicalStatus": {
+          "coding": [
+            {
+              "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+              "code": "active"
+            }
+          ]
+        },
+        "code": {
+          "coding": [
+            {
+              "system": "http://snomed.info/sct",
+              "code": "254626006",
+              "display": "Adenocarcinoma of lung"
+            },
+            {
+              "system": "http://hl7.org/fhir/sid/icd-10",
+              "code": "C34.90",
+              "display": "Malignant neoplasm of unspecified part of bronchus or lung"
+            }
+          ],
+          "text": "Lung Adenocarcinoma (LUAD), AJCC Stage IIB (Primary)"
+        },
+        "stage": [
+          {
+            "summary": {
+              "text": "AJCC Stage IIB"
+            },
+            "type": {
+              "text": "Primary"
+            }
+          }
+        ],
+        "note": [
+          {
+            "text": "Prior systemic treatment status: Treated. Smoking status: Former (7.5 pack-years)."
+          }
+        ]
+      }
+    },
+    {
+      "resource": {
+        "resourceType": "Specimen",
+        "id": "spec-HTA8_1023",
+        "subject": {
+          "reference": "Patient/HTA8_1023"
+        },
+        "accessionIdentifier": {
+          "value": "1262C"
+        },
+        "type": {
+          "text": "Human LUAD Primary Biospecimen (scRNA-seq profiled, n=3795 cells)"
+        },
+        "note": [
+          {
+            "text": "Pure malignant epithelial cells: 1355; CAFs: 312; SPP1+ TAMs: 44; CXCL9+ TAMs: 8; CD8+ T cells: 227; Tregs: 49."
+          }
+        ]
+      }
+    },
+    {
+      "resource": {
+        "resourceType": "Observation",
+        "id": "obs-smoking-HTA8_1023",
+        "status": "final",
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "72166-2",
+              "display": "Tobacco smoking status"
+            }
+          ]
+        },
+        "subject": {
+          "reference": "Patient/HTA8_1023"
+        },
+        "valueString": "Former smoker (7.5 pack-years)"
+      }
+    },
+    {
+      "resource": {
+        "resourceType": "Observation",
+        "id": "obs-biomarkers-HTA8_1023",
+        "status": "final",
+        "category": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+                "code": "laboratory"
+              }
+            ]
+          }
+        ],
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "81247-9",
+              "display": "Single-cell malignant epithelial immune & escape biomarker panel (log1p CP10K)"
+            }
+          ]
+        },
+        "subject": {
+          "reference": "Patient/HTA8_1023"
+        },
+        "component": [
+          {
+            "code": {
+              "text": "B2M_baseline"
+            },
+            "valueQuantity": {
+              "value": 2.97,
+              "unit": "log1p_CP10K"
+            },
+            "interpretation": [
+              {
+                "text": "PRESERVED"
+              }
+            ]
+          },
+          {
+            "code": {
+              "text": "HLA-A_baseline"
+            },
+            "valueQuantity": {
+              "value": 1.958,
+              "unit": "log1p_CP10K"
+            }
+          },
+          {
+            "code": {
+              "text": "CD274_PDL1_baseline"
+            },
+            "valueQuantity": {
+              "value": 0.023,
+              "unit": "log1p_CP10K"
+            }
+          },
+          {
+            "code": {
+              "text": "STK11_baseline"
+            },
+            "valueQuantity": {
+              "value": 0.264,
+              "unit": "log1p_CP10K"
+            },
+            "interpretation": [
+              {
+                "text": "MODERATE_PRESERVED"
+              }
+            ]
+          },
+          {
+            "code": {
+              "text": "SMAD3_baseline"
+            },
+            "valueQuantity": {
+              "value": 0.474,
+              "unit": "log1p_CP10K"
+            }
+          },
+          {
+            "code": {
+              "text": "SERPINE1_baseline"
+            },
+            "valueQuantity": {
+              "value": 0.01,
+              "unit": "log1p_CP10K"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "resource": {
+        "resourceType": "Observation",
+        "id": "obs-tme-composition-HTA8_1023",
+        "status": "final",
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "94726-7",
+              "display": "Tumor microenvironment single-cell compartment cytometry"
+            }
+          ]
+        },
+        "subject": {
+          "reference": "Patient/HTA8_1023"
+        },
+        "component": [
+          {
+            "code": {
+              "text": "CD8_to_Epithelial_Ratio"
+            },
+            "valueQuantity": {
+              "value": 0.168,
+              "unit": "ratio"
+            },
+            "interpretation": [
+              {
+                "text": "IMMUNE_EXCLUDED_COLD"
+              }
+            ]
+          },
+          {
+            "code": {
+              "text": "n_malignant_epithelial"
+            },
+            "valueQuantity": {
+              "value": 1355,
+              "unit": "cells"
+            }
+          },
+          {
+            "code": {
+              "text": "n_CAF_fibroblasts"
+            },
+            "valueQuantity": {
+              "value": 312,
+              "unit": "cells"
+            }
+          },
+          {
+            "code": {
+              "text": "n_TAM_SPP1_GPNMB"
+            },
+            "valueQuantity": {
+              "value": 44,
+              "unit": "cells"
+            }
+          },
+          {
+            "code": {
+              "text": "n_TAM_CXCL9"
+            },
+            "valueQuantity": {
+              "value": 8,
+              "unit": "cells"
+            }
+          },
+          {
+            "code": {
+              "text": "SPP1_to_CXCL9_TAM_Ratio"
+            },
+            "valueQuantity": {
+              "value": 5.24,
+              "unit": "ratio"
+            }
+          },
+          {
+            "code": {
+              "text": "n_CD8_T_cells"
+            },
+            "valueQuantity": {
+              "value": 227,
+              "unit": "cells"
+            }
+          },
+          {
+            "code": {
+              "text": "n_Tregs"
+            },
+            "valueQuantity": {
+              "value": 49,
+              "unit": "cells"
+            }
+          },
+          {
+            "code": {
+              "text": "CAF_COL1A1_expr"
+            },
+            "valueQuantity": {
+              "value": 3.928,
+              "unit": "log1p_CP10K"
+            }
+          },
+          {
+            "code": {
+              "text": "TAM_SPP1_expr"
+            },
+            "valueQuantity": {
+              "value": 0.409,
+              "unit": "log1p_CP10K"
+            }
+          },
+          {
+            "code": {
+              "text": "CD8_GZMB_expr"
+            },
+            "valueQuantity": {
+              "value": 1.565,
+              "unit": "log1p_CP10K"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "resource": {
+        "resourceType": "DiagnosticReport",
+        "id": "dr-molecular-tb-HTA8_1023",
+        "status": "final",
+        "subject": {
+          "reference": "Patient/HTA8_1023"
+        },
+        "code": {
+          "text": "Molecular Tumor Board Pre-Perturbation Summary"
+        },
+        "conclusion": "Patient HTA8_1023 (female, Former smoker, 7.5 py): Stage IIB Primary LUAD (Treated). Baseline malignant B2M=2.970 (PRESERVED), STK11=0.264 (MODERATE_PRESERVED), SMAD3=0.474, CD274=0.023. TME phenotype: IMMUNE_EXCLUDED_COLD (CD8:Epi=0.168, SPP1+ TAMs=44, CXCL9+ TAMs=8, CAFs=312). CellGemma malignant 16-drug perturbation screen available: YES. Matched CAF/TAM cytokine simulation available: YES."
+      }
+    }
+  ]
+}
