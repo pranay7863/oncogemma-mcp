@@ -1,5 +1,6 @@
 # OncoGemma-MCP: Bridging `MedGemma 2` and `CellGemma` for Tissue-to-Cell Clinical Oncology Orchestration
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24815441.svg)](https://doi.org/10.5281/zenodo.24815441)
 [![Preprint PDF](https://img.shields.io/badge/Preprint-PDF%20(4%20pages)-b31b1b.svg)](paper/preprint.pdf)
 [![Study 2 DOI](https://img.shields.io/badge/Study%202%20DOI-10.5281%2Fzenodo.24782920-blue.svg)](https://doi.org/10.5281/zenodo.24782920)
 [![Study 1 DOI](https://img.shields.io/badge/Study%201%20DOI-10.5281%2Fzenodo.24750051-blue.svg)](https://doi.org/10.5281/zenodo.24750051)

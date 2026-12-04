@@ -3,7 +3,7 @@
 **Pranay Nitin Mane**  
 *Stylomo AI Technologies Private Limited, Maharashtra, India*  
 Correspondence: `hello@stylomo.com` | [https://stylomo.com](https://stylomo.com)  
-Date: December 4, 2026 | Version: `v1.0.0`  
+Date: December 4, 2026 | Version: `v1.0.0` | Permanent Zenodo DOI: [10.5281/zenodo.24815441](https://doi.org/10.5281/zenodo.24815441)  
 Code & Data Archive: `https://github.com/pranay7863/oncogemma-mcp`  
 Prior Foundational Studies: CellGemma Modality Siloing Audit ([DOI: 10.5281/zenodo.24750051](https://doi.org/10.5281/zenodo.24750051)); Human LUAD TME Immuno-Sensitization & Reprogramming ([DOI: 10.5281/zenodo.24782920](https://doi.org/10.5281/zenodo.24782920), bioRxiv MS `BIORXIV/2026/771068`).
 
