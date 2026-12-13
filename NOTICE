@@ -1,0 +1,13 @@
+Copyright (c) 2026 Pranay Nitin Mane - Stylomo AI Technologies Private Limited (Maharashtra, India)
+
+Source code in this repository is licensed under the Apache License, Version 2.0 (see LICENSE).
+
+Manuscript text, figures, and derived benchmark tables are licensed under the
+Creative Commons Attribution 4.0 International License (CC BY 4.0).
+
+Third-Party Models & Public Data Notices:
+- Upstream model weights (google/medgemma-2-E4B-it and google/cellgemma-e4b) remain governed by
+  Google's Health AI Developer Foundations (HAI-DEF) Terms of Use.
+- Public human scRNA-seq (MSK HTAN LUAD, CZ CELLxGENE), bulk clinical cohorts (TCGA-LUAD, NCBI GEO),
+  wet-lab perturbation atlases (Tahoe-100M), and H&E pathology tiles (NCI GDC TCGA-LUAD) remain
+  subject to their original open-access repository citations and terms.
